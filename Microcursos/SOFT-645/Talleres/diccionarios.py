@@ -1,8 +1,7 @@
 # nombre del diccionario = { clave1: valor1, clave2: valor 2}
 
 """
-
-Datos personales (clave)    |   dato
+Datos personales (clave)    |   dato (valor)
 nombre                      |   Mateo                                   
 celular                     |   84848484    
 edad                        |   42

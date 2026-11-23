@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio: Ventas de un distribuidor de bebidas</title>
+    <!-- Font Awesome 6 (CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <!-- ============ TARJETA PRINCIPAL ============ -->
+    <section
+        style="background: #ffffff; border-radius: 20px; padding: 28px 30px; margin: 20px auto; width: 100%; box-sizing: border-box; box-shadow: 0 8px 30px rgba(22, 74, 152, 0.12); border-left: 6px solid #00928d; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;"
+        aria-labelledby="ejercicio-ventas-pandas">
+
+        <!-- ENCABEZADO -->
+        <div
+            style="display: flex; align-items: center; gap: 14px; margin-bottom: 18px; border-bottom: 3px solid #9CC8FF; padding-bottom: 14px; flex-wrap: wrap;">
+            <span
+                style="display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; background: linear-gradient(135deg, #00928d, #006AEA); border-radius: 12px; color: #ffffff; font-size: 24px; flex-shrink: 0; box-shadow: 0 4px 10px rgba(0, 146, 141, 0.35);"
+                aria-hidden="true">
+                <i class="fa-solid fa-table"></i>
+            </span>
+            <h3 id="ejercicio-ventas-pandas"
+                style="margin: 0; color: #164a98; font-size: 26px; font-weight: bold; letter-spacing: -0.3px;">
+                Ventas de un distribuidor de bebidas
+            </h3>
+        </div>
+
+        <!-- OBJETIVO -->
+        <div
+            style="background: #eef5ff; border-left: 5px solid #00928d; padding: 16px 18px; margin: 0 0 25px 0; border-radius: 8px; color: #1a3a6b; font-size: 16px; line-height: 1.6;">
+            <strong>Objetivo:</strong>
+            Cargar una tabla de <strong>más de 307 mil filas</strong> con <strong>Pandas</strong>, <strong>limpiar</strong> sus
+            errores y valores faltantes, y <strong>agrupar, filtrar y resumir</strong> los datos para responder las preguntas de un
+            gerente.
+        </div>
+
+        <!-- CONTEXTO -->
+        <div style="background: #fafcff; border: 2px solid #c8d1df; border-radius: 14px; padding: 22px; margin-bottom: 28px;">
+            <h4 style="margin: 0 0 14px 0; color: #164a98; font-size: 20px; display: flex; align-items: center; gap: 10px;">
+                <i class="fa-solid fa-users" style="color: #00928d; font-size: 22px;" aria-hidden="true"></i>
+                Contexto
+            </h4>
+            <p style="color: #1c3b64; font-size: 15px; margin: 0 0 16px 0; line-height: 1.6;">Un distribuidor de bebidas registra cada mes cuántas unidades de cada producto vende en sus tiendas y desde su almacén. El archivo tiene <strong>más de 307 mil filas</strong> de 34 mil productos y, como casi todos los datos reales, tiene <strong>errores de escritura, celdas vacías y registros que no son productos</strong>.</p>
+            <p style="color: #1c3b64; font-size: 15px; margin: 0 0 16px 0; line-height: 1.6;">El gerente quiere saber: <strong>¿qué tipos de bebida y qué proveedores venden más, y en qué año se vendió más?</strong></p>
+            <p style="color: #1c3b64; font-size: 15px; margin: 0 0 16px 0; line-height: 1.6;">Use el archivo <code>Warehouse_and_Retail_Sales.csv</code>. Estas son sus columnas y el nombre en español que deben tener después de renombrarlas:</p>
+            <div style="overflow-x: auto; margin-bottom: 4px;" tabindex="0" role="region" aria-label="Columnas del archivo, desplazable">
+                <table style="border-collapse: collapse; width: 100%; min-width: 560px; font-size: 14px; color: #1c3b64;">
+                    <caption style="text-align: left; padding-bottom: 8px; font-weight: 600; color: #164a98;">Columnas de Warehouse_and_Retail_Sales.csv</caption>
+                    <thead>
+                        <tr><th scope="col" style="text-align: left; padding: 10px; border: 1px solid #c8d1df; background: #164a98; color: #ffffff;">Columna original</th><th scope="col" style="text-align: left; padding: 10px; border: 1px solid #c8d1df; background: #164a98; color: #ffffff;">Nombre nuevo</th><th scope="col" style="text-align: left; padding: 10px; border: 1px solid #c8d1df; background: #164a98; color: #ffffff;">Contenido</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>YEAR</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>anio</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Año</td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>MONTH</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>mes</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Mes (1 a 12)</td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>SUPPLIER</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>proveedor</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Proveedor del producto</td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>ITEM CODE</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>codigo</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Código del producto</td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>ITEM DESCRIPTION</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>descripcion</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Descripción del producto</td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>ITEM TYPE</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>tipo</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Tipo: WINE (vino), LIQUOR (licor), BEER (cerveza), KEGS (barriles), etc.</td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>RETAIL SALES</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>venta_tienda</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Unidades vendidas en tiendas</td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>RETAIL TRANSFERS</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>traslado_tienda</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Unidades trasladadas a tiendas</td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>WAREHOUSE SALES</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>venta_almacen</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Unidades vendidas desde el almacén</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div style="background: #fffbea; border-left: 5px solid #C7AC19; border-radius: 8px; padding: 14px 16px; margin-top: 18px;">
+                <p style="margin: 0; color: #1c3b64; font-size: 14px; line-height: 1.7;">
+                    <strong>Nota:</strong> los valores negativos de las ventas son <strong>devoluciones</strong>: no son errores y no se eliminan.
+                </p>
+            </div>
+        </div>
+
+        <!-- ===================== PARTE 1 ===================== -->
+        <div style="background: #fafcff; border: 2px solid #c8d1df; border-radius: 14px; padding: 22px; margin-bottom: 28px;">
+            <h4 style="margin: 0 0 14px 0; color: #164a98; font-size: 20px; display: flex; align-items: center; gap: 10px;">
+                <i class="fa-solid fa-1" style="color: #c7ac19; font-size: 24px;" aria-hidden="true"></i>
+                Cargar, explorar y renombrar
+            </h4>
+            <p style="color: #1c3b64; font-size: 15px; margin: 0 0 16px 0; line-height: 1.6;">Cree el archivo <code>ejercicio_pandas_ventas.py</code> en la carpeta del curso, junto a la carpeta <code>datos</code>. Esta es la estructura sugerida; complete las partes marcadas con <code>…</code>:</p>
+            <pre tabindex="0" aria-label="Estructura sugerida del script" style="background: #1b2a41; color: #f1f5fb; padding: 16px 18px; border-radius: 10px; overflow-x: auto; font-size: 14px; line-height: 1.55; font-family: Consolas, 'Courier New', monospace; margin: 0 0 16px 0; white-space: pre;"><code>import pandas as pd
+pd.set_option(&quot;display.max_columns&quot;, None)
+
+# ---------- 1. Cargar ----------
+df = pd.read_csv(&quot;Warehouse_and_Retail_Sales.csv&quot;)
+print(&quot;Filas y columnas:&quot;, …)
+df.info()          # info() imprime por sí mismo
+print(…)           # primeras filas
+
+# ---------- 2. Renombrar ----------
+nombres = {&quot;YEAR&quot;: &quot;anio&quot;, &quot;MONTH&quot;: &quot;mes&quot;, …}    # las 9 columnas
+df = df.rename(columns=nombres)
+print(list(df.columns))</code></pre>
+            <div style="background: #f4f9ff; border: 2px solid #9CC8FF; border-radius: 10px; padding: 16px 18px; margin-top: 18px;">
+                <p style="margin: 0 0 10px 0; font-weight: 600; color: #164a98;">
+                    <i class="fa-solid fa-list-check" style="color: #00928d; margin-right: 6px;" aria-hidden="true"></i>
+                    Requisitos
+                </p>
+                <ul style="margin: 0; padding-left: 24px; color: #1c3b64; font-size: 14px; line-height: 1.8;">
+                    <li>Leer el archivo con <code>pd.read_csv</code>.</li>
+                    <li>Mostrar la forma de la tabla con <code>shape</code>, la información con <code>info()</code> y las primeras filas con <code>head()</code>.</li>
+                    <li>Renombrar las <strong>9 columnas</strong> con los nombres de la tabla del contexto.</li>
+                    <li>Anotar en un comentario qué columnas tienen menos valores no nulos que filas tiene la tabla.</li>
+                </ul>
+            </div>
+            <div style="background: #fffbea; border-left: 5px solid #C7AC19; border-radius: 8px; padding: 14px 16px; margin-top: 18px;">
+                <p style="margin: 0; color: #1c3b64; font-size: 14px; line-height: 1.7;">
+                    <strong>Importante:</strong> <code>rename()</code> no cambia la tabla original: devuelve una tabla nueva. Por eso se escribe <code>df = df.rename(…)</code>.
+                </p>
+            </div>
+        </div>
+
+        <!-- ===================== PARTE 2 ===================== -->
+        <div style="background: #fafcff; border: 2px solid #c8d1df; border-radius: 14px; padding: 22px; margin-bottom: 28px;">
+            <h4 style="margin: 0 0 14px 0; color: #164a98; font-size: 20px; display: flex; align-items: center; gap: 10px;">
+                <i class="fa-solid fa-2" style="color: #00928d; font-size: 24px;" aria-hidden="true"></i>
+                Limpiar los datos
+            </h4>
+            <p style="color: #1c3b64; font-size: 15px; margin: 0 0 16px 0; line-height: 1.6;">Revise los problemas del archivo y corríjalos uno por uno. Corecciones obligatorias:</p>
+            <div style="overflow-x: auto; margin-bottom: 4px;" tabindex="0" role="region" aria-label="Plantilla del registro de limpieza, desplazable">
+                <table style="border-collapse: collapse; width: 100%; min-width: 680px; font-size: 14px; color: #1c3b64;">
+                    <caption style="text-align: left; padding-bottom: 8px; font-weight: 600; color: #164a98;">Registro de limpieza</caption>
+                    <thead>
+                        <tr><th scope="col" style="text-align: left; padding: 10px; border: 1px solid #c8d1df; background: #164a98; color: #ffffff;">Problema</th><th scope="col" style="text-align: left; padding: 10px; border: 1px solid #c8d1df; background: #164a98; color: #ffffff;">Columna</th><th scope="col" style="text-align: left; padding: 10px; border: 1px solid #c8d1df; background: #164a98; color: #ffffff;">Cantidad encontrada</th><th scope="col" style="text-align: left; padding: 10px; border: 1px solid #c8d1df; background: #164a98; color: #ffffff;">Acción</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Celdas vacías</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>anio</code>, <code>mes</code>, <code>tipo</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">…</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Eliminar las filas <br> <pre># Sin año, mes o tipo la fila no se puede analizar: se elimina
+df = df.dropna(subset=["anio", "mes", "tipo"])</pre></td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Celdas vacías</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>proveedor</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">…</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Llenar con "SIN PROVEEDOR" <br> <pre># El proveedor faltante se llena con un texto
+df["proveedor"] = df["proveedor"].fillna("SIN PROVEEDOR")</pre></td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Celdas vacías</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>descripcion</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">…</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Llenar con "SIN DESCRIPCIÓN"</td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Celdas vacías</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>venta_tienda</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">…</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Llenar con 0 <br> <pre># La venta en tienda faltante se llena con 0
+df["venta_tienda"] = df["venta_tienda"].fillna(0)</pre></td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Mismo tipo escrito de varias formas</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>tipo</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">…</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">…</td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Registros que no son bebidas</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>tipo</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">…</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Excluir STR_SUPPLIES, REF y DUNNAGE <br>
+                            <pre># STR_SUPPLIES, REF y DUNNAGE no son bebidas: se excluyen
+df = df[~df["tipo"].isin(["STR_SUPPLIES", "REF", "DUNNAGE"])]</pre></td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Año y mes con decimales</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>anio</code>, <code>mes</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">—</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Convertir a entero <br> <pre># Año y mes como números enteros
+df["anio"] = df["anio"].astype(int)
+df["mes"] = df["mes"].astype(int)</pre></td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div style="background: #fffbea; border-left: 5px solid #C7AC19; border-radius: 8px; padding: 14px 16px; margin-top: 18px;">
+                <p style="margin: 0; color: #1c3b64; font-size: 14px; line-height: 1.7;">
+                    <strong>Nota:</strong> elimine las filas solo cuando el dato faltante impide usarlas. Si se puede completar con un valor razonable, es mejor llenarlo que perder la fila.
+                </p>
+            </div>
+        </div>
+
+        <!-- ===================== PARTE 3 ===================== -->
+        <div style="background: #fafcff; border: 2px solid #c8d1df; border-radius: 14px; padding: 22px; margin-bottom: 28px;">
+            <h4 style="margin: 0 0 14px 0; color: #164a98; font-size: 20px; display: flex; align-items: center; gap: 10px;">
+                <i class="fa-solid fa-3" style="color: #c81f66; font-size: 24px;" aria-hidden="true"></i>
+                Analizar y responder
+            </h4>
+            <p style="color: #1c3b64; font-size: 15px; margin: 0 0 16px 0; line-height: 1.6;">Con los datos limpios, responda las preguntas del gerente. Anote sus respuestas en una tabla como esta:</p>
+            <div style="overflow-x: auto; margin-bottom: 4px;" tabindex="0" role="region" aria-label="Plantilla de respuestas, desplazable">
+                <table style="border-collapse: collapse; width: 100%; min-width: 560px; font-size: 14px; color: #1c3b64;">
+                    <caption style="text-align: left; padding-bottom: 8px; font-weight: 600; color: #164a98;">Respuestas del análisis</caption>
+                    <thead>
+                        <tr><th scope="col" style="text-align: left; padding: 10px; border: 1px solid #c8d1df; background: #164a98; color: #ffffff;">Pregunta</th><th scope="col" style="text-align: left; padding: 10px; border: 1px solid #c8d1df; background: #164a98; color: #ffffff;">Respuesta</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">¿Qué tipo de bebida vende más unidades en total? ¿Y en las tiendas?</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">…</td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">¿Cuáles son los 3 proveedores con más unidades vendidas?</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">…</td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">¿Cuántos registros hay de vinos de 2019 con más de 100 unidades vendidas en tienda?</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">…</td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">¿Qué año tiene más ventas en tienda? ¿Se puede comparar con el total de cada año?</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">…</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div style="background: #f4f9ff; border: 2px solid #9CC8FF; border-radius: 10px; padding: 16px 18px; margin-top: 18px;">
+                <p style="margin: 0 0 10px 0; font-weight: 600; color: #164a98;">
+                    <i class="fa-solid fa-list-check" style="color: #00928d; margin-right: 6px;" aria-hidden="true"></i>
+                    Requisitos
+                </p>
+                <ul style="margin: 0; padding-left: 24px; color: #1c3b64; font-size: 14px; line-height: 1.8;">
+                    <li>Crear la columna <code>total</code>, con la suma de <code>venta_tienda</code> y <code>venta_almacen</code>.</li>
+                    <li>Calcular con <code>groupby</code> el total de unidades por tipo, ordenado de mayor a menor.</li>
+                    <li>Obtener los 10 proveedores con más unidades vendidas con <code>groupby</code> y <code>nlargest(10)</code>.</li>
+                    <li>Filtrar los vinos de 2019 con más de 100 unidades en tienda, combinando condiciones con <code>&amp;</code>.</li>
+                    <li>Contar cuántos meses tiene cada año con <code>groupby("anio")["mes"].nunique()</code> y, con <code>pd.crosstab</code>, mostrar las ventas en tienda por año de vino, licor y cerveza.</li>
+                    <li>Guardar con <code>to_csv</code> los resultados por tipo y de los 10 proveedores en <code>ventas_por_tipo.csv</code> y <code>top10_proveedores.csv</code>.</li>
+                    <li>Escribir al final del script, como comentario, la respuesta a la pregunta del gerente en dos o tres oraciones.</li>
+                </ul>
+            </div>
+            <div style="background: #fffbea; border-left: 5px solid #C7AC19; border-radius: 8px; padding: 14px 16px; margin-top: 18px;">
+                <p style="margin: 0; color: #1c3b64; font-size: 14px; line-height: 1.7;">
+                    <strong>Importante:</strong> antes de comparar los totales de cada año, revise cuántos meses de datos tiene cada uno. Si un año tiene menos meses, su total será menor aunque se haya vendido igual.
+                </p>
+            </div>
+            <p style="color: #1c3b64; font-size: 15px; margin: 0 0 16px 0; line-height: 1.6; margin-top: 22px;">Si algo falla, revise esta tabla:</p>
+            <div style="overflow-x: auto; margin-bottom: 4px;" tabindex="0" role="region" aria-label="Errores frecuentes, desplazable">
+                <table style="border-collapse: collapse; width: 100%; min-width: 680px; font-size: 14px; color: #1c3b64;">
+                    <caption style="text-align: left; padding-bottom: 8px; font-weight: 600; color: #164a98;">Errores frecuentes y su causa</caption>
+                    <thead>
+                        <tr><th scope="col" style="text-align: left; padding: 10px; border: 1px solid #c8d1df; background: #164a98; color: #ffffff;">Mensaje o síntoma</th><th scope="col" style="text-align: left; padding: 10px; border: 1px solid #c8d1df; background: #164a98; color: #ffffff;">Causa probable</th><th scope="col" style="text-align: left; padding: 10px; border: 1px solid #c8d1df; background: #164a98; color: #ffffff;">Solución</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>KeyError: 'tipo'</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Se usa el nombre nuevo antes de renombrar, o el nombre no coincide</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Revisar con <code>print(list(df.columns))</code></td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>The truth value of a Series is ambiguous</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Se usó <code>and</code> u <code>or</code> entre condiciones</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Usar <code>&amp;</code> y <code>|</code>, con cada condición entre paréntesis</td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>IntCastingNaNError: Cannot convert non-finite values (NA or inf) to integer</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Se convirtió a entero antes de eliminar los faltantes</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Hacer primero el <code>dropna</code> y después el <code>astype(int)</code></td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Siguen apareciendo "wine" o "liquour"</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Se limpió la columna, pero no se guardó el resultado</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Asignar: <code>df["tipo"] = df["tipo"].str.upper()…</code></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- ===================== PARTE 4 ===================== -->
+        <div style="background: #fafcff; border: 2px solid #c8d1df; border-radius: 14px; padding: 22px; margin-bottom: 28px;">
+            <h4 style="margin: 0 0 14px 0; color: #164a98; font-size: 20px; display: flex; align-items: center; gap: 10px;">
+                <i class="fa-solid fa-4" style="color: #006AEA; font-size: 24px;" aria-hidden="true"></i>
+                Comprobar y entregar
+            </h4>
+            <p style="color: #1c3b64; font-size: 15px; margin: 0 0 16px 0; line-height: 1.6;">Si su programa está bien, debe obtener estos valores: forma inicial <code>(307645, 9)</code>, <code>307015</code> filas después de limpiar, <code>0</code> faltantes al final y <code>309</code> registros de vinos de 2019 con más de 100 unidades en tienda.</p>
+            <div style="background: #f4f9ff; border: 2px solid #9CC8FF; border-radius: 10px; padding: 16px 18px; margin-top: 18px;">
+                <p style="margin: 0 0 10px 0; font-weight: 600; color: #164a98;">
+                    <i class="fa-solid fa-list-check" style="color: #00928d; margin-right: 6px;" aria-hidden="true"></i>
+                    Requisitos
+                </p>
+                <ul style="margin: 0; padding-left: 24px; color: #1c3b64; font-size: 14px; line-height: 1.8;">
+                    <li>Subir a <strong>Moodle</strong>, en la sección <strong>Evaluación</strong>, en <strong>Laboratorio 2</strong>, el script <code>ejercicio_pandas_ventas.py</code> .</li>
+                    <li>Incluir en el script, como comentarios las respuestas de la parte 3.</li>
+                    <li>Verificar antes de subir que el script se ejecuta completo y sin errores, y que cada resultado se imprime con un texto que explica qué es.</li>
+                </ul>
+            </div>
+            <div style="background: #fffbea; border-left: 5px solid #C7AC19; border-radius: 8px; padding: 14px 16px; margin-top: 18px;">
+                <p style="margin: 0; color: #1c3b64; font-size: 14px; line-height: 1.7;">
+                    <strong>Nota:</strong> no abra ni guarde el CSV con Excel, porque puede cambiar el formato de los números y los resultados dejarían de coincidir.
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+</body>
+
+</html>
