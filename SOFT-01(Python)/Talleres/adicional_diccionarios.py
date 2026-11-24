@@ -44,7 +44,7 @@ print("Datos personales:", datosPersonales)
 # ----------------------------------------------------------------------------
 # Acceso directo con corchetes (KeyError si la clave no existe)
 print("\nNombre:", datosPersonales["Nombre"])
-print("Primer correo:", datosPersonales["Correos"])
+print("Primer correo:", datosPersonales["Correos"][0])
 
 # Acceso seguro con get(): devuelve None o un valor por defecto si no existe
 print("Teléfono (get):", datosPersonales.get("Teléfono"))
