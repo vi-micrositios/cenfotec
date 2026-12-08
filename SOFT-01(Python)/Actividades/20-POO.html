@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programación orientada a objetos: rovers exploradores</title>
+    <!-- Font Awesome 6 (CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <section aria-labelledby="poo-rovers"
+        style="background: #ffffff; border-radius: 20px; padding: 28px 30px; margin: 0 auto; width: 100%; box-sizing: border-box; box-shadow: 0 8px 30px rgba(22, 74, 152, 0.12); border-left: 6px solid #00928d; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+
+        <!-- ENCABEZADO -->
+        <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 18px; border-bottom: 3px solid #9CC8FF; padding-bottom: 14px; flex-wrap: wrap;">
+            <span style="display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; background: linear-gradient(135deg, #00928d, #164a98); border-radius: 12px; color: #ffffff; font-size: 24px; flex-shrink: 0; box-shadow: 0 4px 10px rgba(22, 74, 152, 0.35);" aria-hidden="true">
+                <i class="fa-solid fa-cubes" aria-hidden="true"></i>
+            </span>
+            <h3 id="poo-rovers" style="margin: 0; color: #164a98; font-size: 26px; font-weight: 700; letter-spacing: -0.3px;">
+                Programación orientada a objetos: rovers exploradores
+            </h3>
+        </div>
+
+        <!-- OBJETIVO -->
+        <div style="background: #eef5ff; border-left: 5px solid #00928d; padding: 16px 18px; margin: 0 0 18px 0; border-radius: 8px; color: #1a3a6b; font-size: 16px; line-height: 1.6;">
+            <strong>Objetivo:</strong> aplicar la <strong>abstracción</strong> mediante la programación orientada a objetos en Python, definiendo una <strong>clase</strong> con atributos y métodos, creando <strong>objetos</strong> y comprobando su funcionamiento con pruebas unitarias y casos de prueba.
+        </div>
+
+        <!-- INSTRUCCIONES -->
+        <p style="color: #1c3b64; font-size: 15px; line-height: 1.7; margin: 0 0 22px 0;">En esta actividad programará una clase que representa a los rovers de una misión de exploración: lea el repaso y la situación, programe la clase (Parte 1), pruébela método por método (Parte 2), programe el programa principal con una lista de objetos (Parte 3) y responda las preguntas (Parte 4). Si termina antes, resuelva el reto opcional de herencia.</p>
+
+<div style="background: #f8fbff; border: 2px solid #9CC8FF; border-radius: 14px; padding: 22px; margin-bottom: 28px;">
+<h4 style="margin: 0 0 14px 0; color: #164a98; font-size: 20px; display: flex; align-items: center; gap: 10px;"><i class="fa-solid fa-book-open" style="color: #006AEA; font-size: 22px;" aria-hidden="true"></i> Antes de empezar</h4>
+<p style="color: #1c3b64; font-size: 15px; line-height: 1.7; margin: 0 0 12px 0;">Una <strong>clase</strong> es el molde y cada <strong>objeto</strong> es un elemento creado con ese molde. Los <strong>atributos</strong> son los datos de cada objeto y los <strong>métodos</strong> son las funciones que trabajan con esos datos.</p><div style="overflow-x: auto; margin: 12px 0;">
+<table style="border-collapse: collapse; width: 100%; min-width: 480px;">
+<tr><th style="background: #164a98; color: #ffffff; padding: 10px 12px; text-align: left; font-size: 14px;">Elemento</th><th style="background: #164a98; color: #ffffff; padding: 10px 12px; text-align: left; font-size: 14px;">En Python</th><th style="background: #164a98; color: #ffffff; padding: 10px 12px; text-align: left; font-size: 14px;">En esta actividad</th></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;">Clase</td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>class Rover:</code></td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;">El molde de todos los rovers.</td></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;">Constructor</td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>def __init__(self, nombre, bateria):</code></td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;">Asigna los atributos al crear cada rover.</td></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;">Objeto</td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>curiosidad = Rover("Curiosidad", 80)</code></td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;">Un rover concreto.</td></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;">Atributo</td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>self.bateria</code></td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;">La batería de ese rover.</td></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;">Método</td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>curiosidad.avanzar(300)</code></td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;">Una acción que realiza ese rover.</td></tr>
+</table></div>
+</div>
+
+<div style="background: #fff5f7; border: 2px solid #f3b3c6; border-radius: 14px; padding: 22px; margin-bottom: 28px;">
+<h4 style="margin: 0 0 14px 0; color: #164a98; font-size: 20px; display: flex; align-items: center; gap: 10px;"><i class="fa-solid fa-shuttle-space" style="color: #c81f66; font-size: 22px;" aria-hidden="true"></i> Situación: los rovers exploradores</h4>
+<p style="color: #1c3b64; font-size: 15px; line-height: 1.7; margin: 0 0 12px 0;">El centro de control de la misión envía <strong>rovers</strong> (vehículos exploradores) a recorrer la superficie de un planeta. Cada rover tiene un nombre, una batería, la distancia que ha recorrido y las muestras que ha recolectado. Avanzar consume batería: <strong>cada 10 metros consumen 1 punto de batería</strong>, y un rover solo avanza si su batería alcanza.</p><p style="color: #1c3b64; font-size: 15px; line-height: 1.7; margin: 0 0 12px 0;">Cree el archivo <code>rovers.py</code> y declare estas constantes al inicio:</p><pre style="background: #272822; color: #f8f8f2; padding: 18px; border-radius: 10px; overflow-x: auto; font-family: Consolas, 'Courier New', monospace; font-size: 14px; line-height: 1.7; margin: 12px 0 0 0;"><code>METROS_POR_PUNTO = 10       # cada 10 metros consumen 1 punto de batería
+BATERIA_MAXIMA = 100        # batería con la carga completa
+CAPACIDAD_MUESTRAS = 3      # muestras que puede guardar cada rover
+BATERIA_CRITICA = 20        # menos de 20: estado «Crítica»
+BATERIA_BAJA = 50           # menos de 50: estado «Baja»</code></pre>
+</div>
+
+<div style="background: #f1f9f2; border: 2px solid #a5d6a7; border-radius: 14px; padding: 22px; margin-bottom: 28px;">
+<h4 style="margin: 0 0 14px 0; color: #164a98; font-size: 20px; display: flex; align-items: center; gap: 10px;"><i class="fa-solid fa-cube" style="color: #00734a; font-size: 22px;" aria-hidden="true"></i> Parte 1: Programe la clase Rover</h4>
+<p style="color: #1c3b64; font-size: 15px; line-height: 1.7; margin: 0 0 12px 0;">Programe la clase <code>Rover</code> con el constructor y los métodos de la tabla, con estos nombres y parámetros exactos. Los métodos <strong>no</strong> usan <code>input()</code> ni <code>print()</code>: trabajan con los atributos del objeto y sus parámetros. Cada método que devuelve un valor tiene <strong>un único <code>return</code></strong>, como última instrucción.</p><div style="overflow-x: auto; margin: 12px 0;">
+<table style="border-collapse: collapse; width: 100%; min-width: 480px;">
+<tr><th style="background: #164a98; color: #ffffff; padding: 10px 12px; text-align: left; font-size: 14px;">Atributo</th><th style="background: #164a98; color: #ffffff; padding: 10px 12px; text-align: left; font-size: 14px;">Valor inicial</th></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>self.nombre</code></td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;">El parámetro <code>nombre</code>.</td></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>self.bateria</code></td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;">El parámetro <code>bateria</code>.</td></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>self.distancia</code></td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>0</code></td></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>self.muestras</code></td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;">Una lista vacía <code>[]</code>.</td></tr>
+</table></div><div style="overflow-x: auto; margin: 12px 0;">
+<table style="border-collapse: collapse; width: 100%; min-width: 560px;">
+<tr><th style="background: #164a98; color: #ffffff; padding: 10px 12px; text-align: left; font-size: 14px;">Método</th><th style="background: #164a98; color: #ffffff; padding: 10px 12px; text-align: left; font-size: 14px;">Devuelve</th><th style="background: #164a98; color: #ffffff; padding: 10px 12px; text-align: left; font-size: 14px;">Qué hace</th></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>__init__(self, nombre, bateria)</code></td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;">—</td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;">Asigna los cuatro atributos de la tabla anterior.</td></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>calcular_consumo(self, metros)</code></td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;">int</td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;">Devuelve <code>metros // METROS_POR_PUNTO</code>.</td></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>avanzar(self, metros)</code></td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;">bool</td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;">Calcula el consumo con <code>calcular_consumo</code>. Si el consumo es menor o igual que la batería, resta el consumo a la batería, suma los metros a la distancia y devuelve <code>True</code>. Si no, no cambia nada y devuelve <code>False</code>.</td></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>recolectar_muestra(self, muestra)</code></td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;">bool</td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;">Si la lista de muestras tiene menos de <code>CAPACIDAD_MUESTRAS</code> elementos, agrega la muestra y devuelve <code>True</code>. Si no, devuelve <code>False</code>.</td></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>recargar(self)</code></td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;">—</td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;">Asigna <code>BATERIA_MAXIMA</code> a la batería.</td></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>obtener_estado(self)</code></td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;">str</td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;">Devuelve «Crítica» si la batería es menor que <code>BATERIA_CRITICA</code>, «Baja» si es menor que <code>BATERIA_BAJA</code> y «Normal» en los demás casos.</td></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>__str__(self)</code></td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;">str</td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;">Devuelve el texto «&lt;nombre&gt; | Batería: &lt;bateria&gt; | Distancia: &lt;distancia&gt; m | Muestras: &lt;cantidad de muestras&gt;».</td></tr>
+</table></div><button type="button" id="btn-sol-poo-clase" style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; background: #00734a; color: #ffffff; border: none; border-radius: 8px; font-size: 14px; font-weight: 600; font-family: inherit; cursor: pointer; margin-top: 14px;"><i class="fa-solid fa-eye" aria-hidden="true"></i> Ver solución</button>
+<div id="sol-poo-clase" style="display: none; margin-top: 10px;">
+<p style="color: #1c3b64; font-size: 15px; line-height: 1.7; margin: 0 0 12px 0;"><strong>Clase Rover:</strong></p><pre style="background: #272822; color: #f8f8f2; padding: 18px; border-radius: 10px; overflow-x: auto; font-family: Consolas, 'Courier New', monospace; font-size: 14px; line-height: 1.7; margin: 12px 0 0 0;"><code>class Rover:
+    def __init__(self, nombre, bateria):
+        self.nombre = nombre
+        self.bateria = bateria
+        self.distancia = 0
+        self.muestras = []
+
+    def calcular_consumo(self, metros):
+        consumo = metros // METROS_POR_PUNTO
+        return consumo
+
+    def avanzar(self, metros):
+        consumo = self.calcular_consumo(metros)
+        pudo_avanzar = False
+        if consumo &lt;= self.bateria:
+            self.bateria = self.bateria - consumo
+            self.distancia = self.distancia + metros
+            pudo_avanzar = True
+        return pudo_avanzar
+
+    def recolectar_muestra(self, muestra):
+        guardada = False
+        if len(self.muestras) &lt; CAPACIDAD_MUESTRAS:
+            self.muestras.append(muestra)
+            guardada = True
+        return guardada
+
+    def recargar(self):
+        self.bateria = BATERIA_MAXIMA
+
+    def obtener_estado(self):
+        if self.bateria &lt; BATERIA_CRITICA:
+            estado = "Crítica"
+        elif self.bateria &lt; BATERIA_BAJA:
+            estado = "Baja"
+        else:
+            estado = "Normal"
+        return estado
+
+    def __str__(self):
+        texto = (f"{self.nombre} | Batería: {self.bateria} | "
+                 f"Distancia: {self.distancia} m | Muestras: {len(self.muestras)}")
+        return texto</code></pre>
+</div>
+</div>
+
+<div style="background: #f7f1fa; border: 2px solid #c9a6d5; border-radius: 14px; padding: 22px; margin-bottom: 28px;">
+<h4 style="margin: 0 0 14px 0; color: #164a98; font-size: 20px; display: flex; align-items: center; gap: 10px;"><i class="fa-solid fa-vial" style="color: #712c86; font-size: 22px;" aria-hidden="true"></i> Parte 2: Pruebe la clase (pruebas unitarias)</h4>
+<p style="color: #1c3b64; font-size: 15px; line-height: 1.7; margin: 0 0 12px 0;">Antes de programar <code>main()</code>, compruebe que cada método funciona por separado. Copie estas pruebas después de la clase y ejecute el archivo:</p><pre style="background: #272822; color: #f8f8f2; padding: 18px; border-radius: 10px; overflow-x: auto; font-family: Consolas, 'Courier New', monospace; font-size: 14px; line-height: 1.7; margin: 12px 0 0 0;"><code># ---------- Pruebas unitarias ----------
+prueba = Rover("Prueba", 50)
+print(prueba.calcular_consumo(125))
+print(prueba.avanzar(200))
+print(prueba.bateria, prueba.distancia)
+print(prueba.avanzar(400))
+print(prueba.bateria, prueba.distancia)
+print(prueba.recolectar_muestra("Roca"))
+print(prueba.recolectar_muestra("Arena"))
+print(prueba.recolectar_muestra("Hielo"))
+print(prueba.recolectar_muestra("Polvo"))
+print(prueba.obtener_estado())
+print(prueba)
+prueba.recargar()
+print(prueba.bateria, prueba.obtener_estado())</code></pre><p style="color: #1c3b64; font-size: 15px; line-height: 1.7; margin: 0 0 12px 0; margin-top: 14px;">Compare lo que aparece en la terminal con el resultado esperado, línea por línea. Si una línea no coincide, corrija el método antes de continuar.</p><div style="overflow-x: auto; margin: 12px 0;">
+<table style="border-collapse: collapse; width: 100%; min-width: 480px;">
+<tr><th style="background: #164a98; color: #ffffff; padding: 10px 12px; text-align: left; font-size: 14px;">Prueba</th><th style="background: #164a98; color: #ffffff; padding: 10px 12px; text-align: left; font-size: 14px;">Resultado esperado</th></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>print(prueba.calcular_consumo(125))</code></td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>12</code></td></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>print(prueba.avanzar(200))</code></td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>True</code></td></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>print(prueba.bateria, prueba.distancia)</code></td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>30 200</code></td></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>print(prueba.avanzar(400))</code></td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>False</code></td></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>print(prueba.bateria, prueba.distancia)</code></td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>30 200</code></td></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>print(prueba.recolectar_muestra("Roca"))</code></td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>True</code></td></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>print(prueba.recolectar_muestra("Arena"))</code></td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>True</code></td></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>print(prueba.recolectar_muestra("Hielo"))</code></td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>True</code></td></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>print(prueba.recolectar_muestra("Polvo"))</code></td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>False</code></td></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>print(prueba.obtener_estado())</code></td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>Baja</code></td></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>print(prueba)</code></td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>Prueba | Batería: 30 | Distancia: 200 m | Muestras: 3</code></td></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>print(prueba.bateria, prueba.obtener_estado())</code></td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;"><code>100 Normal</code></td></tr>
+</table></div><div style="background: #eef5ff; border-left: 5px solid #00928d; padding: 12px 16px; margin: 14px 0 0 0; border-radius: 8px; color: #1a3a6b; font-size: 14px; line-height: 1.6;"><strong>¿Por qué el segundo <code>avanzar</code> devuelve False?</strong> Avanzar 400 m consume 40 puntos y al rover solo le quedan 30: no avanza y su batería y distancia no cambian.</div>
+</div>
+
+<div style="background: #f1f9f2; border: 2px solid #a5d6a7; border-radius: 14px; padding: 22px; margin-bottom: 28px;">
+<h4 style="margin: 0 0 14px 0; color: #164a98; font-size: 20px; display: flex; align-items: center; gap: 10px;"><i class="fa-solid fa-play" style="color: #00734a; font-size: 22px;" aria-hidden="true"></i> Parte 3: Programe el programa principal</h4>
+<ol style="color: #1c3b64; font-size: 15px; line-height: 1.7; margin: 0 0 12px 0; padding-left: 24px;"><li style="margin-bottom: 6px;">Programe <code>main()</code>: cree la lista <code>flota</code> con tres objetos: <code>Rover("Curiosidad", 80)</code>, <code>Rover("Tico-1", 35)</code> y <code>Rover("Pionero", 15)</code>.</li><li style="margin-bottom: 6px;">Muestre «=== Misión de exploración ===». Luego, con un ciclo <code>for</code> sobre la flota, para cada rover:<ul style="color: #1c3b64; font-size: 15px; line-height: 1.7; margin: 0 0 12px 0; padding-left: 24px;"><li style="margin-bottom: 6px;">Lea los metros como entero con el mensaje «Metros que avanza &lt;nombre&gt;: ».</li><li style="margin-bottom: 6px;">Si <code>avanzar</code> devuelve <code>True</code>, muestre «&lt;nombre&gt; avanzó &lt;metros&gt; m.»; si no, muestre «&lt;nombre&gt; no tiene batería suficiente.».</li><li style="margin-bottom: 6px;">Lea una muestra con el mensaje «Muestra que recolecta &lt;nombre&gt;: » y guárdela con <code>recolectar_muestra</code>.</li></ul></li><li style="margin-bottom: 6px;">Muestre «=== Reporte ===». Con otro ciclo, muestre cada rover con <code>print</code> seguido de « | Estado: &lt;estado&gt;» (use <code>obtener_estado</code>).</li><li style="margin-bottom: 6px;">En ese mismo ciclo, encuentre el rover con mayor distancia y al final muestre «Rover que llegó más lejos: &lt;nombre&gt;». Si hay empate, se muestra el primero de la lista.</li><li style="margin-bottom: 6px;">Deje las pruebas unitarias de la Parte 2 antes de la llamada a <code>main()</code>. La última línea del archivo es <code>main()</code>.</li></ol><p style="color: #1c3b64; font-size: 15px; line-height: 1.7; margin: 0 0 12px 0; margin-top: 14px;"><strong>Casos de prueba</strong> (se muestra solo el reporte; las muestras pueden ser cualquier texto):</p><div style="overflow-x: auto; margin: 12px 0;">
+<table style="border-collapse: collapse; width: 100%; min-width: 560px;">
+<tr><th style="background: #164a98; color: #ffffff; padding: 10px 12px; text-align: left; font-size: 14px;">Metros (Curiosidad, Tico-1, Pionero)</th><th style="background: #164a98; color: #ffffff; padding: 10px 12px; text-align: left; font-size: 14px;">Reporte esperado</th></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;">300, 100, 50</td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;"><pre style="margin: 0; white-space: pre-wrap; font-family: Consolas, 'Courier New', monospace; font-size: 13px;">=== Reporte ===
+Curiosidad | Batería: 50 | Distancia: 300 m | Muestras: 1 | Estado: Normal
+Tico-1 | Batería: 25 | Distancia: 100 m | Muestras: 1 | Estado: Baja
+Pionero | Batería: 10 | Distancia: 50 m | Muestras: 1 | Estado: Crítica
+Rover que llegó más lejos: Curiosidad</pre></td></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;">900, 300, 0</td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;"><pre style="margin: 0; white-space: pre-wrap; font-family: Consolas, 'Courier New', monospace; font-size: 13px;">=== Reporte ===
+Curiosidad | Batería: 80 | Distancia: 0 m | Muestras: 1 | Estado: Normal
+Tico-1 | Batería: 5 | Distancia: 300 m | Muestras: 1 | Estado: Crítica
+Pionero | Batería: 15 | Distancia: 0 m | Muestras: 1 | Estado: Crítica
+Rover que llegó más lejos: Tico-1</pre></td></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;">0, 400, 150</td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;"><pre style="margin: 0; white-space: pre-wrap; font-family: Consolas, 'Courier New', monospace; font-size: 13px;">=== Reporte ===
+Curiosidad | Batería: 80 | Distancia: 0 m | Muestras: 1 | Estado: Normal
+Tico-1 | Batería: 35 | Distancia: 0 m | Muestras: 1 | Estado: Baja
+Pionero | Batería: 0 | Distancia: 150 m | Muestras: 1 | Estado: Crítica
+Rover que llegó más lejos: Pionero</pre></td></tr>
+</table></div><button type="button" id="btn-sol-poo-programa" style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; background: #00734a; color: #ffffff; border: none; border-radius: 8px; font-size: 14px; font-weight: 600; font-family: inherit; cursor: pointer; margin-top: 14px;"><i class="fa-solid fa-eye" aria-hidden="true"></i> Ver solución</button>
+<div id="sol-poo-programa" style="display: none; margin-top: 10px;">
+<p style="color: #1c3b64; font-size: 15px; line-height: 1.7; margin: 0 0 12px 0;"><strong>Programa completo:</strong></p><pre style="background: #272822; color: #f8f8f2; padding: 18px; border-radius: 10px; overflow-x: auto; font-family: Consolas, 'Courier New', monospace; font-size: 14px; line-height: 1.7; margin: 12px 0 0 0;"><code># ============================================================
+# Archivo: rovers.py
+# Descripción: Registra los rovers exploradores de una misión
+#              usando una clase con atributos y métodos.
+# ============================================================
+METROS_POR_PUNTO = 10       # cada 10 metros consumen 1 punto de batería
+BATERIA_MAXIMA = 100        # batería con la carga completa
+CAPACIDAD_MUESTRAS = 3      # muestras que puede guardar cada rover
+BATERIA_CRITICA = 20        # menos de 20: estado «Crítica»
+BATERIA_BAJA = 50           # menos de 50: estado «Baja»
+
+
+class Rover:
+    def __init__(self, nombre, bateria):
+        self.nombre = nombre
+        self.bateria = bateria
+        self.distancia = 0
+        self.muestras = []
+
+    def calcular_consumo(self, metros):
+        consumo = metros // METROS_POR_PUNTO
+        return consumo
+
+    def avanzar(self, metros):
+        consumo = self.calcular_consumo(metros)
+        pudo_avanzar = False
+        if consumo &lt;= self.bateria:
+            self.bateria = self.bateria - consumo
+            self.distancia = self.distancia + metros
+            pudo_avanzar = True
+        return pudo_avanzar
+
+    def recolectar_muestra(self, muestra):
+        guardada = False
+        if len(self.muestras) &lt; CAPACIDAD_MUESTRAS:
+            self.muestras.append(muestra)
+            guardada = True
+        return guardada
+
+    def recargar(self):
+        self.bateria = BATERIA_MAXIMA
+
+    def obtener_estado(self):
+        if self.bateria &lt; BATERIA_CRITICA:
+            estado = "Crítica"
+        elif self.bateria &lt; BATERIA_BAJA:
+            estado = "Baja"
+        else:
+            estado = "Normal"
+        return estado
+
+    def __str__(self):
+        texto = (f"{self.nombre} | Batería: {self.bateria} | "
+                 f"Distancia: {self.distancia} m | Muestras: {len(self.muestras)}")
+        return texto
+
+
+def main():
+    flota = [Rover("Curiosidad", 80), Rover("Tico-1", 35), Rover("Pionero", 15)]
+
+    print("=== Misión de exploración ===")
+    for rover in flota:
+        metros = int(input(f"Metros que avanza {rover.nombre}: "))
+        if rover.avanzar(metros):
+            print(f"{rover.nombre} avanzó {metros} m.")
+        else:
+            print(f"{rover.nombre} no tiene batería suficiente.")
+        muestra = input(f"Muestra que recolecta {rover.nombre}: ")
+        rover.recolectar_muestra(muestra)
+
+    print("=== Reporte ===")
+    mas_lejos = flota[0]
+    for rover in flota:
+        print(f"{rover} | Estado: {rover.obtener_estado()}")
+        if rover.distancia &gt; mas_lejos.distancia:
+            mas_lejos = rover
+    print(f"Rover que llegó más lejos: {mas_lejos.nombre}")
+
+
+main()</code></pre><p style="color: #1c3b64; font-size: 15px; line-height: 1.7; margin: 0 0 12px 0; margin-top: 14px;"><strong>Ejecución del primer caso de prueba (sin las pruebas unitarias):</strong></p><pre style="background: #272822; color: #f8f8f2; padding: 18px; border-radius: 10px; overflow-x: auto; font-family: Consolas, 'Courier New', monospace; font-size: 14px; line-height: 1.7; margin: 12px 0 0 0;"><code>=== Misión de exploración ===
+Metros que avanza Curiosidad: 300
+Curiosidad avanzó 300 m.
+Muestra que recolecta Curiosidad: Roca
+Metros que avanza Tico-1: 100
+Tico-1 avanzó 100 m.
+Muestra que recolecta Tico-1: Arena
+Metros que avanza Pionero: 50
+Pionero avanzó 50 m.
+Muestra que recolecta Pionero: Hielo
+=== Reporte ===
+Curiosidad | Batería: 50 | Distancia: 300 m | Muestras: 1 | Estado: Normal
+Tico-1 | Batería: 25 | Distancia: 100 m | Muestras: 1 | Estado: Baja
+Pionero | Batería: 10 | Distancia: 50 m | Muestras: 1 | Estado: Crítica
+Rover que llegó más lejos: Curiosidad</code></pre>
+</div>
+</div>
+
+<div style="background: #f7f1fa; border: 2px solid #c9a6d5; border-radius: 14px; padding: 22px; margin-bottom: 28px;">
+<h4 style="margin: 0 0 14px 0; color: #164a98; font-size: 20px; display: flex; align-items: center; gap: 10px;"><i class="fa-solid fa-circle-question" style="color: #712c86; font-size: 22px;" aria-hidden="true"></i> Parte 4: Compruebe lo que aprendió</h4>
+<p style="color: #1c3b64; font-size: 15px; line-height: 1.7; margin: 0 0 12px 0;">Responda cada pregunta y presione <strong>Revisar</strong>.</p><fieldset style="background: #ffffff; border: 1px solid #c8d1df; border-radius: 10px; padding: 14px 16px; margin-top: 12px;">
+<legend style="color: #1c3b64; font-size: 15px; line-height: 1.7; padding: 0 4px;">1. Se ejecuta <code>r1 = Rover("A", 60)</code>, luego <code>r2 = Rover("B", 60)</code> y después <code>r1.avanzar(100)</code>. ¿Cuál es la batería de <code>r2</code>?</legend>
+<div style="display: flex; flex-direction: column; gap: 4px; margin: 10px 0;">
+<label style="display: flex; gap: 8px; align-items: center; cursor: pointer; color: #1c3b64; font-size: 15px; line-height: 1.7;"><input type="radio" name="poo-q1" value="a"> <span><strong>A)</strong> 50</span></label>
+<label style="display: flex; gap: 8px; align-items: center; cursor: pointer; color: #1c3b64; font-size: 15px; line-height: 1.7;"><input type="radio" name="poo-q1" value="b"> <span><strong>B)</strong> 60</span></label>
+<label style="display: flex; gap: 8px; align-items: center; cursor: pointer; color: #1c3b64; font-size: 15px; line-height: 1.7;"><input type="radio" name="poo-q1" value="c"> <span><strong>C)</strong> Se produce un error, porque los dos objetos comparten la batería.</span></label>
+</div>
+<button type="button" id="btn-rev-poo-q1" style="padding: 8px 14px; background: #006AEA; color: #ffffff; border: none; border-radius: 8px; font-size: 14px; font-weight: 600; font-family: inherit; cursor: pointer;">Revisar</button> <button type="button" id="btn-ver-poo-q1" style="padding: 8px 14px; background: #7c7b75; color: #ffffff; border: none; border-radius: 8px; font-size: 14px; font-weight: 600; font-family: inherit; cursor: pointer;">Ver respuesta</button>
+<p id="fb-poo-q1" aria-live="polite" style="margin: 8px 0 0 0; font-size: 14px; line-height: 1.6; color: #7c7b75;">Elija una opción y presione Revisar.</p>
+</fieldset>
+<fieldset style="background: #ffffff; border: 1px solid #c8d1df; border-radius: 10px; padding: 14px 16px; margin-top: 12px;">
+<legend style="color: #1c3b64; font-size: 15px; line-height: 1.7; padding: 0 4px;">2. Dentro del método <code>avanzar</code>, ¿qué representa <code>self</code>?</legend>
+<div style="display: flex; flex-direction: column; gap: 4px; margin: 10px 0;">
+<label style="display: flex; gap: 8px; align-items: center; cursor: pointer; color: #1c3b64; font-size: 15px; line-height: 1.7;"><input type="radio" name="poo-q2" value="a"> <span><strong>A)</strong> La clase Rover completa.</span></label>
+<label style="display: flex; gap: 8px; align-items: center; cursor: pointer; color: #1c3b64; font-size: 15px; line-height: 1.7;"><input type="radio" name="poo-q2" value="b"> <span><strong>B)</strong> El objeto con el que se llamó el método (por ejemplo, r1 en r1.avanzar(100)).</span></label>
+<label style="display: flex; gap: 8px; align-items: center; cursor: pointer; color: #1c3b64; font-size: 15px; line-height: 1.7;"><input type="radio" name="poo-q2" value="c"> <span><strong>C)</strong> Una variable global que guarda el último rover creado.</span></label>
+</div>
+<button type="button" id="btn-rev-poo-q2" style="padding: 8px 14px; background: #006AEA; color: #ffffff; border: none; border-radius: 8px; font-size: 14px; font-weight: 600; font-family: inherit; cursor: pointer;">Revisar</button> <button type="button" id="btn-ver-poo-q2" style="padding: 8px 14px; background: #7c7b75; color: #ffffff; border: none; border-radius: 8px; font-size: 14px; font-weight: 600; font-family: inherit; cursor: pointer;">Ver respuesta</button>
+<p id="fb-poo-q2" aria-live="polite" style="margin: 8px 0 0 0; font-size: 14px; line-height: 1.6; color: #7c7b75;">Elija una opción y presione Revisar.</p>
+</fieldset>
+<fieldset style="background: #ffffff; border: 1px solid #c8d1df; border-radius: 10px; padding: 14px 16px; margin-top: 12px;">
+<legend style="color: #1c3b64; font-size: 15px; line-height: 1.7; padding: 0 4px;">3. ¿Qué muestra <code>print(Rover("Luna", 90))</code>?</legend>
+<div style="display: flex; flex-direction: column; gap: 4px; margin: 10px 0;">
+<label style="display: flex; gap: 8px; align-items: center; cursor: pointer; color: #1c3b64; font-size: 15px; line-height: 1.7;"><input type="radio" name="poo-q3" value="a"> <span><strong>A)</strong> Luna | Batería: 90 | Distancia: 0 m | Muestras: 0</span></label>
+<label style="display: flex; gap: 8px; align-items: center; cursor: pointer; color: #1c3b64; font-size: 15px; line-height: 1.7;"><input type="radio" name="poo-q3" value="b"> <span><strong>B)</strong> &lt;__main__.Rover object at 0x...&gt;</span></label>
+<label style="display: flex; gap: 8px; align-items: center; cursor: pointer; color: #1c3b64; font-size: 15px; line-height: 1.7;"><input type="radio" name="poo-q3" value="c"> <span><strong>C)</strong> Nada, porque __str__ no se llama en ninguna parte.</span></label>
+</div>
+<button type="button" id="btn-rev-poo-q3" style="padding: 8px 14px; background: #006AEA; color: #ffffff; border: none; border-radius: 8px; font-size: 14px; font-weight: 600; font-family: inherit; cursor: pointer;">Revisar</button> <button type="button" id="btn-ver-poo-q3" style="padding: 8px 14px; background: #7c7b75; color: #ffffff; border: none; border-radius: 8px; font-size: 14px; font-weight: 600; font-family: inherit; cursor: pointer;">Ver respuesta</button>
+<p id="fb-poo-q3" aria-live="polite" style="margin: 8px 0 0 0; font-size: 14px; line-height: 1.6; color: #7c7b75;">Elija una opción y presione Revisar.</p>
+</fieldset>
+<fieldset style="background: #ffffff; border: 1px solid #c8d1df; border-radius: 10px; padding: 14px 16px; margin-top: 12px;">
+<legend style="color: #1c3b64; font-size: 15px; line-height: 1.7; padding: 0 4px;">4. Un rover que ya tiene 3 muestras ejecuta <code>recolectar_muestra("Polvo")</code>. ¿Qué devuelve el método?</legend>
+<div style="display: flex; flex-direction: column; gap: 4px; margin: 10px 0;">
+<label style="display: flex; gap: 8px; align-items: center; cursor: pointer; color: #1c3b64; font-size: 15px; line-height: 1.7;"><input type="radio" name="poo-q4" value="a"> <span><strong>A)</strong> True</span></label>
+<label style="display: flex; gap: 8px; align-items: center; cursor: pointer; color: #1c3b64; font-size: 15px; line-height: 1.7;"><input type="radio" name="poo-q4" value="b"> <span><strong>B)</strong> False</span></label>
+<label style="display: flex; gap: 8px; align-items: center; cursor: pointer; color: #1c3b64; font-size: 15px; line-height: 1.7;"><input type="radio" name="poo-q4" value="c"> <span><strong>C)</strong> 4</span></label>
+</div>
+<button type="button" id="btn-rev-poo-q4" style="padding: 8px 14px; background: #006AEA; color: #ffffff; border: none; border-radius: 8px; font-size: 14px; font-weight: 600; font-family: inherit; cursor: pointer;">Revisar</button> <button type="button" id="btn-ver-poo-q4" style="padding: 8px 14px; background: #7c7b75; color: #ffffff; border: none; border-radius: 8px; font-size: 14px; font-weight: 600; font-family: inherit; cursor: pointer;">Ver respuesta</button>
+<p id="fb-poo-q4" aria-live="polite" style="margin: 8px 0 0 0; font-size: 14px; line-height: 1.6; color: #7c7b75;">Elija una opción y presione Revisar.</p>
+</fieldset>
+<fieldset style="background: #ffffff; border: 1px solid #c8d1df; border-radius: 10px; padding: 14px 16px; margin-top: 12px;">
+<legend style="color: #1c3b64; font-size: 15px; line-height: 1.7; padding: 0 4px;">5. ¿Por qué es mejor escribir <code>rover.avanzar(150)</code> en <code>main()</code> que <code>rover.distancia = rover.distancia + 150</code>?</legend>
+<div style="display: flex; flex-direction: column; gap: 4px; margin: 10px 0;">
+<label style="display: flex; gap: 8px; align-items: center; cursor: pointer; color: #1c3b64; font-size: 15px; line-height: 1.7;"><input type="radio" name="poo-q5" value="a"> <span><strong>A)</strong> Porque es más corto de escribir.</span></label>
+<label style="display: flex; gap: 8px; align-items: center; cursor: pointer; color: #1c3b64; font-size: 15px; line-height: 1.7;"><input type="radio" name="poo-q5" value="b"> <span><strong>B)</strong> Porque avanzar() valida la batería y actualiza la batería y la distancia juntas (encapsulamiento).</span></label>
+<label style="display: flex; gap: 8px; align-items: center; cursor: pointer; color: #1c3b64; font-size: 15px; line-height: 1.7;"><input type="radio" name="poo-q5" value="c"> <span><strong>C)</strong> Porque Python no permite modificar atributos fuera de la clase.</span></label>
+</div>
+<button type="button" id="btn-rev-poo-q5" style="padding: 8px 14px; background: #006AEA; color: #ffffff; border: none; border-radius: 8px; font-size: 14px; font-weight: 600; font-family: inherit; cursor: pointer;">Revisar</button> <button type="button" id="btn-ver-poo-q5" style="padding: 8px 14px; background: #7c7b75; color: #ffffff; border: none; border-radius: 8px; font-size: 14px; font-weight: 600; font-family: inherit; cursor: pointer;">Ver respuesta</button>
+<p id="fb-poo-q5" aria-live="polite" style="margin: 8px 0 0 0; font-size: 14px; line-height: 1.6; color: #7c7b75;">Elija una opción y presione Revisar.</p>
+</fieldset><p id="puntaje-poo" style="color: #164a98; font-size: 15px; line-height: 1.7; margin: 14px 0 0 0;">Respuestas correctas: <strong>0 de 5</strong></p>
+</div>
+
+<div style="background: #fff5f7; border: 2px solid #f3b3c6; border-radius: 14px; padding: 22px; margin-bottom: 28px;">
+<h4 style="margin: 0 0 14px 0; color: #164a98; font-size: 20px; display: flex; align-items: center; gap: 10px;"><i class="fa-solid fa-trophy" style="color: #c81f66; font-size: 22px;" aria-hidden="true"></i> Reto opcional: herencia (si termina antes)</h4>
+<p style="color: #1c3b64; font-size: 15px; line-height: 1.7; margin: 0 0 12px 0;">Algunos rovers también perforan el suelo. Cree la clase <code>RoverPerforador</code>, que <strong>hereda</strong> de <code>Rover</code>, y agregue la constante:</p><pre style="background: #272822; color: #f8f8f2; padding: 18px; border-radius: 10px; overflow-x: auto; font-family: Consolas, 'Courier New', monospace; font-size: 14px; line-height: 1.7; margin: 12px 0 0 0;"><code>CONSUMO_POR_CM = 2          # cada centímetro perforado consume 2 puntos de batería</code></pre><ol style="color: #1c3b64; font-size: 15px; line-height: 1.7; margin: 0 0 12px 0; padding-left: 24px;"><li style="margin-bottom: 6px;"><code>__init__(self, nombre, bateria, profundidad_maxima)</code>: llama a <code>super().__init__(nombre, bateria)</code> y guarda <code>self.profundidad_maxima</code>.</li><li style="margin-bottom: 6px;"><code>perforar(self, profundidad)</code>: el consumo es <code>profundidad * CONSUMO_POR_CM</code>. Si la profundidad es menor o igual que la profundidad máxima y el consumo es menor o igual que la batería, resta el consumo y guarda la muestra «Núcleo de &lt;profundidad&gt; cm» con <code>recolectar_muestra</code>; devuelve lo que devuelva <code>recolectar_muestra</code>. Si no, devuelve <code>False</code>.</li><li style="margin-bottom: 6px;"><code>__str__(self)</code>: devuelve el texto de <code>super().__str__()</code> seguido de « | Perfora hasta &lt;profundidad_maxima&gt; cm».</li><li style="margin-bottom: 6px;">En <code>main()</code>, agregue a la flota <code>RoverPerforador("Taladro", 90, 30)</code>. Después del primer ciclo, lea «Centímetros que perfora Taladro: » y muestre «Taladro perforó &lt;profundidad&gt; cm.» o «Taladro no pudo perforar.».</li></ol><p style="color: #1c3b64; font-size: 15px; line-height: 1.7; margin: 0 0 12px 0; margin-top: 14px;"><strong>Casos de prueba</strong> (metros 300, 100, 50 y 200 para los cuatro rovers):</p><div style="overflow-x: auto; margin: 12px 0;">
+<table style="border-collapse: collapse; width: 100%; min-width: 560px;">
+<tr><th style="background: #164a98; color: #ffffff; padding: 10px 12px; text-align: left; font-size: 14px;">Centímetros que perfora Taladro</th><th style="background: #164a98; color: #ffffff; padding: 10px 12px; text-align: left; font-size: 14px;">Reporte esperado</th></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;">20</td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #ffffff; font-size: 14px; color: #1c3b64; vertical-align: top;"><pre style="margin: 0; white-space: pre-wrap; font-family: Consolas, 'Courier New', monospace; font-size: 13px;">Taladro perforó 20 cm.
+=== Reporte ===
+Curiosidad | Batería: 50 | Distancia: 300 m | Muestras: 1 | Estado: Normal
+Tico-1 | Batería: 25 | Distancia: 100 m | Muestras: 1 | Estado: Baja
+Pionero | Batería: 10 | Distancia: 50 m | Muestras: 1 | Estado: Crítica
+Taladro | Batería: 30 | Distancia: 200 m | Muestras: 2 | Perfora hasta 30 cm | Estado: Baja
+Rover que llegó más lejos: Curiosidad</pre></td></tr>
+<tr><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;">35</td><td style="padding: 9px 12px; border: 1px solid #d2d2d2; background: #f4f8fd; font-size: 14px; color: #1c3b64; vertical-align: top;"><pre style="margin: 0; white-space: pre-wrap; font-family: Consolas, 'Courier New', monospace; font-size: 13px;">Taladro no pudo perforar.
+=== Reporte ===
+Curiosidad | Batería: 50 | Distancia: 300 m | Muestras: 1 | Estado: Normal
+Tico-1 | Batería: 25 | Distancia: 100 m | Muestras: 1 | Estado: Baja
+Pionero | Batería: 10 | Distancia: 50 m | Muestras: 1 | Estado: Crítica
+Taladro | Batería: 70 | Distancia: 200 m | Muestras: 1 | Perfora hasta 30 cm | Estado: Normal
+Rover que llegó más lejos: Curiosidad</pre></td></tr>
+</table></div><div style="background: #eef5ff; border-left: 5px solid #00928d; padding: 12px 16px; margin: 14px 0 0 0; border-radius: 8px; color: #1a3a6b; font-size: 14px; line-height: 1.6;">Observe que el ciclo del reporte no cambió: <code>print(rover)</code> usa el <code>__str__</code> de cada clase. Esto es <strong>polimorfismo</strong>.</div><button type="button" id="btn-sol-poo-reto" style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; background: #00734a; color: #ffffff; border: none; border-radius: 8px; font-size: 14px; font-weight: 600; font-family: inherit; cursor: pointer; margin-top: 14px;"><i class="fa-solid fa-eye" aria-hidden="true"></i> Ver solución</button>
+<div id="sol-poo-reto" style="display: none; margin-top: 10px;">
+<p style="color: #1c3b64; font-size: 15px; line-height: 1.7; margin: 0 0 12px 0;"><strong>Programa con el reto:</strong></p><pre style="background: #272822; color: #f8f8f2; padding: 18px; border-radius: 10px; overflow-x: auto; font-family: Consolas, 'Courier New', monospace; font-size: 14px; line-height: 1.7; margin: 12px 0 0 0;"><code># ============================================================
+# Archivo: rovers.py
+# Descripción: Registra los rovers exploradores de una misión
+#              usando una clase con atributos y métodos.
+# ============================================================
+METROS_POR_PUNTO = 10       # cada 10 metros consumen 1 punto de batería
+BATERIA_MAXIMA = 100        # batería con la carga completa
+CAPACIDAD_MUESTRAS = 3      # muestras que puede guardar cada rover
+BATERIA_CRITICA = 20        # menos de 20: estado «Crítica»
+BATERIA_BAJA = 50           # menos de 50: estado «Baja»
+CONSUMO_POR_CM = 2          # cada centímetro perforado consume 2 puntos de batería
+
+
+class Rover:
+    def __init__(self, nombre, bateria):
+        self.nombre = nombre
+        self.bateria = bateria
+        self.distancia = 0
+        self.muestras = []
+
+    def calcular_consumo(self, metros):
+        consumo = metros // METROS_POR_PUNTO
+        return consumo
+
+    def avanzar(self, metros):
+        consumo = self.calcular_consumo(metros)
+        pudo_avanzar = False
+        if consumo &lt;= self.bateria:
+            self.bateria = self.bateria - consumo
+            self.distancia = self.distancia + metros
+            pudo_avanzar = True
+        return pudo_avanzar
+
+    def recolectar_muestra(self, muestra):
+        guardada = False
+        if len(self.muestras) &lt; CAPACIDAD_MUESTRAS:
+            self.muestras.append(muestra)
+            guardada = True
+        return guardada
+
+    def recargar(self):
+        self.bateria = BATERIA_MAXIMA
+
+    def obtener_estado(self):
+        if self.bateria &lt; BATERIA_CRITICA:
+            estado = "Crítica"
+        elif self.bateria &lt; BATERIA_BAJA:
+            estado = "Baja"
+        else:
+            estado = "Normal"
+        return estado
+
+    def __str__(self):
+        texto = (f"{self.nombre} | Batería: {self.bateria} | "
+                 f"Distancia: {self.distancia} m | Muestras: {len(self.muestras)}")
+        return texto
+
+
+class RoverPerforador(Rover):
+    def __init__(self, nombre, bateria, profundidad_maxima):
+        super().__init__(nombre, bateria)
+        self.profundidad_maxima = profundidad_maxima
+
+    def perforar(self, profundidad):
+        consumo = profundidad * CONSUMO_POR_CM
+        perforo = False
+        if profundidad &lt;= self.profundidad_maxima and consumo &lt;= self.bateria:
+            self.bateria = self.bateria - consumo
+            perforo = self.recolectar_muestra(f"Núcleo de {profundidad} cm")
+        return perforo
+
+    def __str__(self):
+        texto = f"{super().__str__()} | Perfora hasta {self.profundidad_maxima} cm"
+        return texto
+
+
+def main():
+    flota = [Rover("Curiosidad", 80), Rover("Tico-1", 35), Rover("Pionero", 15),
+             RoverPerforador("Taladro", 90, 30)]
+
+    print("=== Misión de exploración ===")
+    for rover in flota:
+        metros = int(input(f"Metros que avanza {rover.nombre}: "))
+        if rover.avanzar(metros):
+            print(f"{rover.nombre} avanzó {metros} m.")
+        else:
+            print(f"{rover.nombre} no tiene batería suficiente.")
+        muestra = input(f"Muestra que recolecta {rover.nombre}: ")
+        rover.recolectar_muestra(muestra)
+
+    profundidad = int(input("Centímetros que perfora Taladro: "))
+    if flota[3].perforar(profundidad):
+        print(f"Taladro perforó {profundidad} cm.")
+    else:
+        print("Taladro no pudo perforar.")
+
+    print("=== Reporte ===")
+    mas_lejos = flota[0]
+    for rover in flota:
+        print(f"{rover} | Estado: {rover.obtener_estado()}")
+        if rover.distancia &gt; mas_lejos.distancia:
+            mas_lejos = rover
+    print(f"Rover que llegó más lejos: {mas_lejos.nombre}")
+
+
+main()</code></pre>
+</div>
+</div>
+
+        <!-- CIERRE -->
+        <div style="display: flex; align-items: flex-start; gap: 10px; background: #e8f5e9; border-radius: 10px; padding: 14px 16px; color: #00734a; font-size: 14px; line-height: 1.6;">
+            <i class="fa-solid fa-circle-check" aria-hidden="true" style="font-size: 20px; margin-top: 2px;"></i>
+            <span><strong>Recuerde:</strong> la clase se escribe una vez y de ella se crean todos los objetos que se necesiten. Cada objeto guarda sus propios atributos, y los métodos son la forma segura de cambiarlos, porque aplican las reglas (como la batería) en un solo lugar.</span>
+        </div>
+
+    </section>
+
+    <script>
+        (function () {
+            // Revisión de preguntas y botones de solución: todo se conecta por id (sin atributos de evento en el HTML).
+            var preguntas = {"poo-q1": {"tipo": "radio", "ok": ["b"], "pista": "piense en a qué objeto se refiere self cuando se llama r1.avanzar(100).", "resp": "B) 60", "explica": "Cada objeto guarda sus propios atributos: avanzar con r1 solo cambia self.bateria de r1. La batería de r2 sigue en 60."}, "poo-q2": {"tipo": "radio", "ok": ["b"], "pista": "en r1.avanzar(100), ¿qué objeto está antes del punto?", "resp": "B) El objeto con el que se llamó el método (por ejemplo, r1 en r1.avanzar(100))", "explica": "self es el objeto que está antes del punto en la llamada. Por eso self.bateria es la batería de ese rover en particular."}, "poo-q3": {"tipo": "radio", "ok": ["a"], "pista": "revise qué hace print() cuando la clase tiene el método __str__.", "resp": "A) Luna | Batería: 90 | Distancia: 0 m | Muestras: 0", "explica": "print() usa automáticamente el método __str__ del objeto. Un rover recién creado tiene distancia 0 y la lista de muestras vacía."}, "poo-q4": {"tipo": "radio", "ok": ["b"], "pista": "compare len(self.muestras) con CAPACIDAD_MUESTRAS.", "resp": "B) False", "explica": "CAPACIDAD_MUESTRAS es 3: como len(self.muestras) no es menor que 3, la muestra no se guarda y el método devuelve False."}, "poo-q5": {"tipo": "radio", "ok": ["b"], "pista": "¿qué otras instrucciones ejecuta avanzar() además de sumar la distancia?", "resp": "B) Porque avanzar() valida la batería y actualiza la batería y la distancia juntas (encapsulamiento)", "explica": "Al modificar la distancia directamente, el rover podría avanzar sin batería y la batería no bajaría. El método protege esa regla en un solo lugar."}};
+            var correctas = {};
+            function respuesta(id) {
+                var radios = document.getElementsByName(id);
+                for (var i = 0; i < radios.length; i++) if (radios[i].checked) return radios[i].value;
+                return '';
+            }
+            function mostrar(id, color, contenido) {
+                var fb = document.getElementById('fb-' + id);
+                if (!fb) return;
+                fb.style.color = color;
+                fb.innerHTML = contenido;
+            }
+            function actualizarPuntaje() {
+                var total = 0, buenas = 0;
+                for (var id in preguntas) { total++; if (correctas[id]) buenas++; }
+                var marcador = document.getElementById('puntaje-poo');
+                if (marcador) marcador.innerHTML = 'Respuestas correctas: <strong>' + buenas + ' de ' + total + '</strong>';
+            }
+            function revisar(id) {
+                var p = preguntas[id], r = respuesta(id);
+                if (r === '') { mostrar(id, '#7c7b75', 'Elija una opción antes de revisar.'); return; }
+                var ok = p.ok.indexOf(r) > -1;
+                correctas[id] = ok;
+                if (ok) mostrar(id, '#00734a', '<strong>&#10004; Correcto.</strong> ' + p.explica);
+                else mostrar(id, '#d2232a', '<strong>&#10008; Revise su respuesta.</strong> Pista: ' + p.pista);
+                actualizarPuntaje();
+            }
+            function conectar(id) {
+                var b = document.getElementById('btn-rev-' + id);
+                if (b) b.addEventListener('click', function (e) { e.preventDefault(); revisar(id); });
+                var v = document.getElementById('btn-ver-' + id);
+                if (v) v.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    mostrar(id, '#164a98', '<strong>Respuesta:</strong> ' + preguntas[id].resp + '. ' + preguntas[id].explica);
+                });
+            }
+            for (var id in preguntas) conectar(id);
+            var botones = document.querySelectorAll('[id^="btn-sol-"]');
+            for (var k = 0; k < botones.length; k++) {
+                botones[k].addEventListener('click', function (e) {
+                    e.preventDefault();
+                    var bloque = document.getElementById(this.id.substring(4));
+                    if (!bloque) return;
+                    var abierto = bloque.style.display !== 'none';
+                    bloque.style.display = abierto ? 'none' : 'block';
+                    this.innerHTML = abierto ? '<i class="fa-solid fa-eye" aria-hidden="true"></i> Ver solución'
+                                             : '<i class="fa-solid fa-eye-slash" aria-hidden="true"></i> Ocultar solución';
+                    // Al abrir, desplaza la ventana hasta la solución para que Moodle no la recorte.
+                    if (!abierto && bloque.scrollIntoView) bloque.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                });
+            }
+            actualizarPuntaje();
+        })();
+    </script>
+
+</body>
+
+</html>

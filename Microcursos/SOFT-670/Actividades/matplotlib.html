@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio: Tablero de ventas de un distribuidor de bebidas</title>
+    <!-- Font Awesome 6 (CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <!-- ============ TARJETA PRINCIPAL ============ -->
+    <section
+        style="background: #ffffff; border-radius: 20px; padding: 28px 30px; margin: 20px auto; width: 100%; box-sizing: border-box; box-shadow: 0 8px 30px rgba(22, 74, 152, 0.12); border-left: 6px solid #4aa147; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;"
+        aria-labelledby="ejercicio-tablero-ventas">
+
+        <!-- ENCABEZADO -->
+        <div
+            style="display: flex; align-items: center; gap: 14px; margin-bottom: 18px; border-bottom: 3px solid #9CC8FF; padding-bottom: 14px; flex-wrap: wrap;">
+            <span
+                style="display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; background: linear-gradient(135deg, #4aa147, #006AEA); border-radius: 12px; color: #ffffff; font-size: 24px; flex-shrink: 0; box-shadow: 0 4px 10px rgba(0, 146, 141, 0.35);"
+                aria-hidden="true">
+                <i class="fa-solid fa-chart-column"></i>
+            </span>
+            <h3 id="ejercicio-tablero-ventas"
+                style="margin: 0; color: #164a98; font-size: 26px; font-weight: bold; letter-spacing: -0.3px;">
+                Tablero de ventas de un distribuidor de bebidas
+            </h3>
+        </div>
+
+        <!-- OBJETIVO -->
+        <div
+            style="background: #eef5ff; border-left: 5px solid #00928d; padding: 16px 18px; margin: 0 0 25px 0; border-radius: 8px; color: #1a3a6b; font-size: 16px; line-height: 1.6;">
+            <strong>Objetivo:</strong>
+            A partir de un archivo real de más de 300 mil filas, ya limpio, <strong>resumir</strong> los datos con Pandas y
+            construir con Matplotlib un <strong>tablero de cuatro gráficos</strong> (2 filas y 2 columnas) que permita
+            responder preguntas sobre las ventas.
+        </div>
+
+        <!-- CONTEXTO -->
+        <div style="background: #fafcff; border: 2px solid #c8d1df; border-radius: 14px; padding: 22px; margin-bottom: 28px;">
+            <h4 style="margin: 0 0 14px 0; color: #164a98; font-size: 20px; display: flex; align-items: center; gap: 10px;">
+                <i class="fa-solid fa-users" style="color: #00928d; font-size: 22px;" aria-hidden="true"></i>
+                Contexto
+            </h4>
+            <p style="color: #1c3b64; font-size: 15px; margin: 0 0 16px 0; line-height: 1.6;">
+                En el taller se limpiaron y graficaron los datos de vehículos eléctricos. Ahora se aplica el mismo
+                proceso a otro conjunto de datos: las <strong>ventas mensuales de un distribuidor de bebidas</strong>
+                (vino, licor, cerveza y otros), con <strong>307 645 filas</strong>. La gerencia quiere un tablero que
+                responda: <strong>¿cómo se comportan las ventas en el tiempo, qué proveedores y qué tipos de producto
+                venden más, y cómo se distribuyen las ventas de los productos?</strong>
+            </p>
+            <p style="color: #1c3b64; font-size: 15px; margin: 0 0 16px 0; line-height: 1.6;">
+                Use el archivo <code>Warehouse_and_Retail_Sales.csv</code>, de la carpeta <code>datos</code>. Tiene estas columnas:
+            </p>
+            <div style="overflow-x: auto; margin-bottom: 4px;" tabindex="0" role="region" aria-label="Columnas del archivo, desplazable">
+                <table style="border-collapse: collapse; width: 100%; min-width: 600px; font-size: 14px; color: #1c3b64;">
+                    <caption style="text-align: left; padding-bottom: 8px; font-weight: 600; color: #164a98;">Columnas de Warehouse_and_Retail_Sales.csv</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col" style="text-align: left; padding: 10px; border: 1px solid #c8d1df; background: #164a98; color: #ffffff;">Columna original</th>
+                            <th scope="col" style="text-align: left; padding: 10px; border: 1px solid #c8d1df; background: #164a98; color: #ffffff;">Nombre nuevo</th>
+                            <th scope="col" style="text-align: left; padding: 10px; border: 1px solid #c8d1df; background: #164a98; color: #ffffff;">Contenido</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df;"><code>YEAR</code>, <code>MONTH</code></td><td style="padding: 10px; border: 1px solid #c8d1df;"><code>anio</code>, <code>mes</code></td><td style="padding: 10px; border: 1px solid #c8d1df;">Año y mes de la venta</td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df;"><code>SUPPLIER</code></td><td style="padding: 10px; border: 1px solid #c8d1df;"><code>proveedor</code></td><td style="padding: 10px; border: 1px solid #c8d1df;">Proveedor del producto</td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df;"><code>ITEM CODE</code>, <code>ITEM DESCRIPTION</code></td><td style="padding: 10px; border: 1px solid #c8d1df;"><code>codigo</code>, <code>descripcion</code></td><td style="padding: 10px; border: 1px solid #c8d1df;">Código y nombre del producto</td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df;"><code>ITEM TYPE</code></td><td style="padding: 10px; border: 1px solid #c8d1df;"><code>tipo</code></td><td style="padding: 10px; border: 1px solid #c8d1df;">Tipo de producto: WINE, LIQUOR, BEER, KEGS…</td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df;"><code>RETAIL SALES</code></td><td style="padding: 10px; border: 1px solid #c8d1df;"><code>venta_tienda</code></td><td style="padding: 10px; border: 1px solid #c8d1df;">Unidades vendidas en tiendas</td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df;"><code>RETAIL TRANSFERS</code></td><td style="padding: 10px; border: 1px solid #c8d1df;"><code>traslado_tienda</code></td><td style="padding: 10px; border: 1px solid #c8d1df;">Unidades trasladadas a tiendas</td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df;"><code>WAREHOUSE SALES</code></td><td style="padding: 10px; border: 1px solid #c8d1df;"><code>venta_almacen</code></td><td style="padding: 10px; border: 1px solid #c8d1df;">Unidades vendidas desde el almacén</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div style="background: #fffbea; border-left: 5px solid #C7AC19; border-radius: 8px; padding: 14px 16px; margin-top: 18px;">
+                <p style="margin: 0; color: #1c3b64; font-size: 14px; line-height: 1.7;">
+                    <strong>Nota:</strong> el archivo tiene errores reales, como pasa con los datos del trabajo: tipos escritos de varias formas, celdas vacías, filas sin año o sin mes y ventas negativas (devoluciones). La limpieza ya está resuelta en la parte 1: cópiela al inicio de su script y empiece el ejercicio en la parte 2.
+                </p>
+            </div>
+        </div>
+
+        <!-- ===================== PARTE 1 ===================== -->
+        <div style="background: #fafcff; border: 2px solid #c8d1df; border-radius: 14px; padding: 22px; margin-bottom: 28px;">
+            <h4 style="margin: 0 0 14px 0; color: #164a98; font-size: 20px; display: flex; align-items: center; gap: 10px;">
+                <i class="fa-solid fa-1" style="color: #c7ac19; font-size: 24px;" aria-hidden="true"></i>
+                Limpieza de los datos (código dado)
+            </h4>
+            <p style="color: #1c3b64; font-size: 15px; margin: 0 0 16px 0; line-height: 1.6;">Cree el archivo <code>ejercicio_tablero_ventas.py</code> y copie este código al inicio. <strong>Esta parte no se programa</strong>: léala para entender qué problemas tenía el archivo y cómo se resolvió cada uno. Ajuste solo la ruta del archivo a su carpeta.</p>
+            <pre tabindex="0" aria-label="Código de limpieza de los datos" style="background: #1b2a41; color: #f1f5fb; padding: 16px 18px; border-radius: 10px; overflow-x: auto; font-size: 14px; line-height: 1.55; font-family: Consolas, 'Courier New', monospace; margin: 0 0 16px 0; white-space: pre;"><code># Pandas para leer, limpiar y resumir los datos
+import pandas as pd
+# pyplot para graficar
+import matplotlib.pyplot as plt
+
+# =========================================================================
+# LIMPIEZA DE LOS DATOS
+# =========================================================================
+
+# Lee el archivo (ajuste la ruta a su carpeta)
+df = pd.read_csv(&quot;datos/Warehouse_and_Retail_Sales.csv&quot;)
+# Muestra cuántas filas tiene antes de limpiar: 307645
+print(&quot;Filas al inicio:&quot;, len(df))
+
+# 1. Nombres cortos en español, sin espacios y en el mismo orden del archivo
+#    (los nombres originales, como &quot;RETAIL SALES&quot;, tienen espacios y son largos)
+df.columns = [&quot;anio&quot;, &quot;mes&quot;, &quot;proveedor&quot;, &quot;codigo&quot;, &quot;descripcion&quot;, &quot;tipo&quot;,
+              &quot;venta_tienda&quot;, &quot;traslado_tienda&quot;, &quot;venta_almacen&quot;]
+
+# 2. Revisa cuántas celdas vacías tiene cada columna:
+#    hay vacíos en año, mes, proveedor, descripción, tipo y venta_tienda
+print(&quot;Faltantes por columna:\n&quot;, df.isna().sum())
+
+# 3. El tipo de producto está escrito de varias formas: &quot;WINE&quot; y &quot;wine&quot;,
+#    &quot;LIQUOR&quot; y &quot;liquour&quot;. Si no se corrige, el gráfico mostraría tipos repetidos.
+print(&quot;Tipos antes de limpiar:&quot;, df[&quot;tipo&quot;].unique().tolist())
+# Pasa todo a mayúsculas y corrige el error de escritura &quot;LIQUOUR&quot;
+df[&quot;tipo&quot;] = df[&quot;tipo&quot;].str.upper().replace({&quot;LIQUOUR&quot;: &quot;LIQUOR&quot;})
+
+# 4. Tipo y proveedor vacíos: no se eliminan las filas porque sus ventas sí
+#    son válidas; se llenan con un texto para que queden en su propio grupo
+df[&quot;tipo&quot;] = df[&quot;tipo&quot;].fillna(&quot;SIN TIPO&quot;)
+df[&quot;proveedor&quot;] = df[&quot;proveedor&quot;].fillna(&quot;SIN PROVEEDOR&quot;)
+print(&quot;Tipos después de limpiar:&quot;, df[&quot;tipo&quot;].unique().tolist())
+
+# 5. Una venta sin año o sin mes no se puede ubicar en el tiempo:
+#    se eliminan esas filas (son solo 3)
+df = df.dropna(subset=[&quot;anio&quot;, &quot;mes&quot;])
+
+# 6. Las ventas negativas son devoluciones. Este tablero analiza ventas,
+#    así que los negativos se cambian por 0 con clip(lower=0).
+#    fillna(0): las 3 ventas en tienda vacías se toman como 0 unidades.
+print(&quot;Ventas negativas:\n&quot;, (df[[&quot;venta_tienda&quot;, &quot;venta_almacen&quot;]] &lt; 0).sum())
+df[&quot;venta_tienda&quot;] = df[&quot;venta_tienda&quot;].fillna(0).clip(lower=0)
+df[&quot;venta_almacen&quot;] = df[&quot;venta_almacen&quot;].clip(lower=0)
+
+# 7. Columna nueva: total de unidades vendidas (tiendas + almacén)
+df[&quot;total&quot;] = df[&quot;venta_tienda&quot;] + df[&quot;venta_almacen&quot;]
+
+# 8. Columna nueva: fecha del primer día del mes, a partir del año y el mes.
+#    Se necesita para ordenar y graficar las ventas en el tiempo.
+#    astype(int) quita el decimal: 2017.0 pasa a 2017
+df[&quot;fecha&quot;] = pd.to_datetime(dict(year=df[&quot;anio&quot;].astype(int),
+                                  month=df[&quot;mes&quot;].astype(int), day=1))
+
+# Muestra cuántas filas quedaron: 307642
+print(&quot;Filas después de limpiar:&quot;, len(df))</code></pre>
+            <div style="background: #fffbea; border-left: 5px solid #C7AC19; border-radius: 8px; padding: 14px 16px; margin-top: 18px;">
+                <p style="margin: 0; color: #1c3b64; font-size: 14px; line-height: 1.7;">
+                    <strong>Importante:</strong> ejecute esta parte antes de seguir y revise que diga <code>307645</code> filas al inicio y <code>307642</code> después de limpiar. Si no coincide, revise la ruta y el nombre del archivo.
+                </p>
+            </div>
+        </div>
+
+        <!-- ===================== PARTE 2 ===================== -->
+        <div style="background: #fafcff; border: 2px solid #c8d1df; border-radius: 14px; padding: 22px; margin-bottom: 28px;">
+            <h4 style="margin: 0 0 14px 0; color: #164a98; font-size: 20px; display: flex; align-items: center; gap: 10px;">
+                <i class="fa-solid fa-2" style="color: #00928d; font-size: 24px;" aria-hidden="true"></i>
+                Crear el tablero de cuatro gráficos
+            </h4>
+            <p style="color: #1c3b64; font-size: 15px; margin: 0 0 16px 0; line-height: 1.6;">Debajo del código de limpieza, calcule con Pandas el resumen de cada gráfico y después cree una <strong>figura con 2 filas y 2 columnas</strong>. Cada posición <code>ejes[fila, columna]</code> lleva este gráfico:</p>
+            <div style="overflow-x: auto; margin-bottom: 4px;" tabindex="0" role="region" aria-label="Gráficos del tablero, desplazable">
+                <table style="border-collapse: collapse; width: 100%; min-width: 700px; font-size: 14px; color: #1c3b64;">
+                    <caption style="text-align: left; padding-bottom: 8px; font-weight: 600; color: #164a98;">Contenido del tablero</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col" style="text-align: left; padding: 10px; border: 1px solid #c8d1df; background: #164a98; color: #ffffff;">Posición</th>
+                            <th scope="col" style="text-align: left; padding: 10px; border: 1px solid #c8d1df; background: #164a98; color: #ffffff;">Gráfico</th>
+                            <th scope="col" style="text-align: left; padding: 10px; border: 1px solid #c8d1df; background: #164a98; color: #ffffff;">Resumen con Pandas</th>
+                            <th scope="col" style="text-align: left; padding: 10px; border: 1px solid #c8d1df; background: #164a98; color: #ffffff;">Pregunta que responde</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>ejes[0, 0]</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Líneas (<code>plot</code>) con un punto por mes</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>df.groupby("fecha")["total"].sum()</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">¿Cómo cambian las ventas de un mes a otro?</td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>ejes[0, 1]</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Barras horizontales (<code>barh</code>) con el valor de cada barra</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>df.groupby("proveedor")["total"].sum().nlargest(10)</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">¿Cuáles son los 10 proveedores que más venden?</td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>ejes[1, 0]</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Barras (<code>bar</code>) con el valor de cada barra</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>df.groupby("tipo")["total"].sum()</code>, de mayor a menor</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">¿Qué tipo de producto vende más?</td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>ejes[1, 1]</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Histograma (<code>hist</code>) con escala logarítmica en Y y una línea en la mediana</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>venta_tienda</code> mayores que 0</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">¿Cuánto vende un producto típico en un mes?</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+                     <div style="background: #f4f9ff; border: 2px solid #9CC8FF; border-radius: 10px; padding: 16px 18px; margin: 18px 0;">
+                <p style="margin: 0 0 10px 0; font-weight: 600; color: #164a98;">
+                    <i class="fa-solid fa-life-ring" style="color: #00928d; margin-right: 6px;" aria-hidden="true"></i>
+                    Funciones de Pandas que puede usar
+                </p>
+                <p style="margin: 0 0 12px 0; color: #1c3b64; font-size: 14px; line-height: 1.6;">Los ejemplos usan otras columnas para que vea cómo funciona cada función; adáptelos a lo que pide cada gráfico. Las funciones se pueden encadenar: cada una trabaja sobre el resultado de la anterior.</p>
+                <div style="overflow-x: auto;" tabindex="0" role="region" aria-label="Funciones de Pandas de ayuda, desplazable">
+                    <table style="border-collapse: collapse; width: 100%; min-width: 700px; font-size: 14px; color: #1c3b64; background: #ffffff;">
+                        <thead>
+                            <tr><th scope="col" style="text-align: left; padding: 10px; border: 1px solid #c8d1df; background: #164a98; color: #ffffff;">Función</th><th scope="col" style="text-align: left; padding: 10px; border: 1px solid #c8d1df; background: #164a98; color: #ffffff;">Para qué sirve</th><th scope="col" style="text-align: left; padding: 10px; border: 1px solid #c8d1df; background: #164a98; color: #ffffff;">Ejemplo</th></tr>
+                        </thead>
+                        <tbody>
+<tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>groupby("col")["valor"].sum()</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Suma una columna para cada grupo. El resultado es una Series: el índice son los grupos y los valores, las sumas.</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>df.groupby("tipo")["venta_tienda"].sum()</code> suma las ventas en tiendas de cada tipo</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>.nlargest(n)</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Se queda con los n valores más altos, de mayor a menor.</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>df.groupby("proveedor")["venta_tienda"].sum().nlargest(5)</code> da los 5 proveedores con más ventas en tiendas</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>.sort_values()</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Ordena de menor a mayor. Con <code>ascending=False</code>, de mayor a menor.</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>serie.sort_values()</code> deja el valor más alto al final: en <code>barh</code> queda arriba</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>df.loc[condición, "col"]</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Filtra las filas que cumplen una condición y toma una columna.</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>df.loc[df["venta_almacen"] &gt; 0, "venta_almacen"]</code> toma solo las ventas del almacén mayores que 0</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>.index</code> y <code>.values</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Separan una Series en sus etiquetas y sus números, que es lo que reciben <code>plot</code>, <code>bar</code> y <code>barh</code>.</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>ax.bar(serie.index, serie.values)</code></td></tr>
+<tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>.idxmax()</code> y <code>.max()</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Dan la etiqueta del valor más alto y el valor más alto.</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>porMes.idxmax()</code> da la fecha del mes con más ventas</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>.median()</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Mediana: el valor del centro, que no se deja afectar por los extremos.</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>df["venta_almacen"].median()</code></td></tr>
+<tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>.value_counts()</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Cuenta cuántos registros hay de cada valor (no suma ventas).</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>df["tipo"].value_counts()</code> cuenta los registros de cada tipo</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>.sum()</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Suma todos los valores de una Series.</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>serie.nlargest(3).sum() / serie.sum() * 100</code> da el porcentaje que aportan los 3 primeros</td></tr>
+<tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>[t[:25] for t in serie.index]</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Recorta cada texto del índice a 25 caracteres (es una lista por comprensión de Python).</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Nombres de proveedores más cortos para el eje Y</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p style="margin: 12px 0 0 0; color: #1c3b64; font-size: 14px; line-height: 1.6;"><strong>Cómo leer una línea encadenada:</strong> <code>df.groupby("proveedor")["total"].sum().nlargest(10)</code> se lee de izquierda a derecha: agrupa por proveedor → toma la columna total → la suma en cada grupo → se queda con los 10 más altos.</p>
+            </div>
+
+            <pre tabindex="0" aria-label="Estructura sugerida del tablero" style="background: #1b2a41; color: #f1f5fb; padding: 16px 18px; border-radius: 10px; overflow-x: auto; font-size: 14px; line-height: 1.55; font-family: Consolas, 'Courier New', monospace; margin: 18px 0 16px 0; white-space: pre;"><code># ---------- Resúmenes ----------
+porMes = df.groupby(&quot;fecha&quot;)[&quot;total&quot;].sum()
+topProveedores = …          # ordénelo de menor a mayor para las barras horizontales
+porTipo = …
+ventasPositivas = …
+
+# ---------- Figura con 2 filas y 2 columnas ----------
+fig, ejes = plt.subplots(2, 2, figsize=(15, 9))
+
+ejes[0, 0].plot(porMes.index, porMes.values, marker=&quot;o&quot;)
+ejes[0, 0].set_title(…)
+# … ejes[0, 1], ejes[1, 0] y ejes[1, 1]
+
+fig.suptitle(…)                               # título general del tablero
+plt.tight_layout()
+plt.savefig(&quot;tablero_ventas.png&quot;, dpi=150)   # antes de show()
+plt.show()</code></pre>
+
+            <div style="background: #fffbea; border-left: 5px solid #C7AC19; border-radius: 8px; padding: 14px 16px; margin-top: 18px;">
+                <p style="margin: 0; color: #1c3b64; font-size: 14px; line-height: 1.7;">
+                    <strong>Nota:</strong> en el histograma, unos pocos productos venden mucho y la mayoría vende muy poco. Con <code>set_yscale("log")</code> se ven también las barras pequeñas.
+                </p>
+            </div>
+        </div>
+
+        <!-- ===================== PARTE 3 ===================== -->
+        <div style="background: #fafcff; border: 2px solid #c8d1df; border-radius: 14px; padding: 22px; margin-bottom: 28px;">
+            <h4 style="margin: 0 0 14px 0; color: #164a98; font-size: 20px; display: flex; align-items: center; gap: 10px;">
+                <i class="fa-solid fa-3" style="color: #c81f66; font-size: 24px;" aria-hidden="true"></i>
+                Interpretar el tablero
+            </h4>
+            <p style="color: #1c3b64; font-size: 15px; margin: 0 0 16px 0; line-height: 1.6;">Un tablero sirve para tomar decisiones. Responda estas preguntas en comentarios al final del script, apoyándose en los gráficos:</p>
+            <div style="background: #f4f9ff; border: 2px solid #9CC8FF; border-radius: 10px; padding: 16px 18px; margin-top: 18px;">
+                <p style="margin: 0 0 10px 0; font-weight: 600; color: #164a98;">
+                    <i class="fa-solid fa-list-check" style="color: #00928d; margin-right: 6px;" aria-hidden="true"></i>
+                    Preguntas
+                </p>
+                <ul style="margin: 0; padding-left: 24px; color: #1c3b64; font-size: 14px; line-height: 1.8;">
+                    <li>¿En qué mes se vendió más? En la línea hay un tramo recto muy largo entre 2018 y 2019: ¿se vendió de forma constante o faltan meses en el archivo?</li>
+                    <li>¿Qué tipo de producto vende más unidades? ¿Coincide con el tipo que tiene más registros (<code>value_counts()</code>)? Explique la diferencia.</li>
+                    <li>¿Cuánto venden juntos los 3 proveedores principales en comparación con los demás?</li>
+                    <li>Según el histograma, ¿cuánto vende en un mes un producto típico? ¿Por qué es mejor usar la mediana que el promedio?</li>
+                </ul>
+            </div>
+            <p style="color: #1c3b64; font-size: 15px; margin: 22px 0 16px 0; line-height: 1.6;">Si algo falla, revise esta tabla:</p>
+            <div style="overflow-x: auto; margin-bottom: 4px;" tabindex="0" role="region" aria-label="Errores frecuentes, desplazable">
+                <table style="border-collapse: collapse; width: 100%; min-width: 680px; font-size: 14px; color: #1c3b64;">
+                    <caption style="text-align: left; padding-bottom: 8px; font-weight: 600; color: #164a98;">Errores frecuentes y su causa</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col" style="text-align: left; padding: 10px; border: 1px solid #c8d1df; background: #164a98; color: #ffffff;">Mensaje o síntoma</th>
+                            <th scope="col" style="text-align: left; padding: 10px; border: 1px solid #c8d1df; background: #164a98; color: #ffffff;">Causa probable</th>
+                            <th scope="col" style="text-align: left; padding: 10px; border: 1px solid #c8d1df; background: #164a98; color: #ffffff;">Solución</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>KeyError: 'total'</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">No se copió o no se ejecutó el código de limpieza</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Copie la parte 1 al inicio del script, antes de los resúmenes</td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>TypeError: 'Axes' object is not subscriptable</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Se creó la figura con <code>plt.subplots()</code> sin indicar 2 filas y 2 columnas</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Use <code>fig, ejes = plt.subplots(2, 2)</code></td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Los nombres de los proveedores se enciman o se cortan</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Nombres largos en un gráfico pequeño</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Recórtelos a 25 caracteres y use <code>plt.tight_layout()</code></td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Los números de las barras se salen del gráfico</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">El eje termina en la barra más larga</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Amplíe el eje: <code>set_xlim(0, maximo * 1.2)</code></td></tr>
+                        <tr><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">La imagen guardada queda en blanco</td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;"><code>savefig()</code> está después de <code>show()</code></td><td style="padding: 10px; border: 1px solid #c8d1df; vertical-align: top;">Escriba <code>savefig()</code> antes de <code>show()</code></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- ===================== PARTE 4 ===================== -->
+        <div style="background: #fafcff; border: 2px solid #c8d1df; border-radius: 14px; padding: 22px; margin-bottom: 28px;">
+            <h4 style="margin: 0 0 14px 0; color: #164a98; font-size: 20px; display: flex; align-items: center; gap: 10px;">
+                <i class="fa-solid fa-4" style="color: #006AEA; font-size: 24px;" aria-hidden="true"></i>
+                Comprobar y entregar 
+            </h4>
+            <p style="color: #1c3b64; font-size: 15px; margin: 0 0 16px 0; line-height: 1.6;">Si sus resúmenes están bien, en el tablero debe ver: el mes con más ventas es <strong>julio de 2020</strong> (515 104 unidades); el proveedor con más ventas es <strong>CROWN IMPORTS</strong> (1 736 309); el tipo que más vende es <strong>BEER</strong> (7 102 216); y la mediana de las ventas en tiendas es <strong>2</strong> unidades.</p>
+            <div style="background: #f4f9ff; border: 2px solid #9CC8FF; border-radius: 10px; padding: 16px 18px; margin-top: 18px;">
+                <p style="margin: 0 0 10px 0; font-weight: 600; color: #164a98;">
+                    <i class="fa-solid fa-list-check" style="color: #00928d; margin-right: 6px;" aria-hidden="true"></i>
+                    Requisito
+                </p>
+                <p style="margin: 0; padding-left: 24px; color: #1c3b64; font-size: 14px; line-height: 1.8;">
+Subir a <strong>Moodle</strong> el script <code>ejercicio_tablero_ventas.py</code> y la imagen <code>tablero_ventas.png</code>.
+                </p>
+
+            </div>
+        </div>
+
+    </section>
+
+</body>
+
+</html>

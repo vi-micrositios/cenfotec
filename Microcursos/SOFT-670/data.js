@@ -4,7 +4,7 @@ const data = {
     welcome: {
         title: 'SOFT-670 <br> Python para el Análisis de Datos',
         image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Microcursos/SOFT-670/imgs/logo.png',
-        description: 'Python es el lenguaje más utilizado para transformar datos en información para la toma de decisiones. El curso aborda los primeros pasos en Python, el trabajo con Data Frames, el análisis descriptivo y resumen de datos, y los métodos avanzados de analítica de datos con NumPy, Pandas, Matplotlib y TensorFlow.',
+        description: 'Python es el lenguaje más utilizado para transformar datos en información para la toma de decisiones. En el curso se aprende a preparar el entorno de trabajo, a calcular con datos numéricos, a limpiar, transformar y resumir datos, a comunicar los resultados con gráficos y a predecir con modelos de Machine Learning, desde los primeros pasos en Python hasta los métodos avanzados de analítica de datos. Cierra con un proyecto que va de los datos sin limpiar a una predicción.',
         instruction: 'Seleccione cada pestaña para acceder a la información'
     },
     // Temas, subtemas y pasos
@@ -197,7 +197,7 @@ python --version
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
                             En macOS y Linux el comando suele ser <code>python3 --version</code>.</p>
                             <p class="nota">
-                            <i class="fa-solid fa-triangle-exclamation" style="color: #d2232a;" aria-hidden="true"></i>
+                            <i class="fa-solid fa-triangle-exclamation" style="color: #c81f66;" aria-hidden="true"></i>
                             TensorFlow se publica solo para algunas versiones de Python. Antes de instalar Python, revise en <strong>tensorflow.org/install</strong> cuáles versiones son compatibles, para evitar errores al instalar las bibliotecas del curso.</p>
                             `,
                             nextButton: 'Siguiente: Crear el proyecto e instalar las bibliotecas'
@@ -288,7 +288,7 @@ df = pd.read_csv(DATOS / "ventas.csv")
 </pre>
                             
                             <p class="nota">
-                            <i class="fa-solid fa-triangle-exclamation" style="color: #d2232a;" aria-hidden="true"></i>
+                            <i class="fa-solid fa-triangle-exclamation" style="color: #c81f66;" aria-hidden="true"></i>
                             Evite rutas escritas a mano con barras invertidas, como <code>"datos\\ventas.csv"</code>: en Python la barra invertida tiene un significado especial y la ruta solo funciona en Windows.</p>
                             `,
                             image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Microcursos/SOFT-670/imgs/vscode.png',
@@ -357,7 +357,7 @@ print(y)                         # [ 3  5  7  9 11]
                             
                             <p class="nota">
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
-                            La regresión lineal, que se estudia en la sección TensorFlow, busca la recta que mejor se ajusta a los datos: encuentra la pendiente y el intercepto a partir de ejemplos.</p>
+                            La regresión lineal, que se estudia en la sección Predicción de datos, busca la recta que mejor se ajusta a los datos: encuentra la pendiente y el intercepto a partir de ejemplos.</p>
                             `,
                             nextButton: 'Siguiente: Vectores y matrices'
                         },
@@ -483,7 +483,7 @@ print(np.corrcoef(horas, notas)[0, 1].round(3))   # 0.986
 </pre>
                             
                             <p class="nota">
-                            <i class="fa-solid fa-triangle-exclamation" style="color: #d2232a;" aria-hidden="true"></i>
+                            <i class="fa-solid fa-triangle-exclamation" style="color: #c81f66;" aria-hidden="true"></i>
                             Correlación no significa causa: que dos variables cambien juntas no prueba que una provoque la otra.</p>
                             `,
                             nextButton: ''
@@ -493,11 +493,11 @@ print(np.corrcoef(horas, notas)[0, 1].round(3))   # 0.986
             ]
         },
         // =====================================================================
-        // SECCIÓN 2. NUMPY
+        // SECCIÓN 2. CÁLCULO CON DATOS NUMÉRICOS (NumPy)
         // =====================================================================
         {
             id: 'tema_002',
-            label: 'NumPy',
+            label: 'Cálculo con datos numéricos',
             subtemas: [
                 {
                     id: 'np-arreglos',
@@ -660,7 +660,7 @@ print((unidades * precios).sum())   # ingreso total
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
                             <code>np.loadtxt()</code> también lee archivos, pero se detiene con un error si hay celdas vacías o texto.</p>
                             <p class="nota">
-                            <i class="fa-solid fa-triangle-exclamation" style="color: #d2232a;" aria-hidden="true"></i>
+                            <i class="fa-solid fa-triangle-exclamation" style="color: #c81f66;" aria-hidden="true"></i>
                             <code>genfromtxt</code> no maneja bien los textos entre comillas que contienen comas. Para archivos con texto y números mezclados se usa Pandas, en la siguiente sección.</p>
                             `,
                             nextButton: 'Siguiente: Valores faltantes en NumPy'
@@ -736,11 +736,11 @@ np.savetxt("ventas_caras.csv", caras, delimiter=",", fmt="%.2f",
             ]
         },
         // =====================================================================
-        // SECCIÓN 3. PANDAS
+        // SECCIÓN 3. MANIPULACIÓN Y ANÁLISIS DE DATOS (Pandas)
         // =====================================================================
         {
             id: 'tema_003',
-            label: 'Pandas',
+            label: 'Manipulación y análisis de datos',
             subtemas: [
                 {
                     id: 't1-importacion',
@@ -953,7 +953,7 @@ df = df.drop(columns=["producto"])
 </pre>
                             
                             <p class="nota">
-                            <i class="fa-solid fa-triangle-exclamation" style="color: #d2232a;" aria-hidden="true"></i>
+                            <i class="fa-solid fa-triangle-exclamation" style="color: #c81f66;" aria-hidden="true"></i>
                             La mayoría de los métodos de Pandas <strong>devuelven un DataFrame nuevo</strong> y no modifican el original. Para conservar el cambio, asigne el resultado: <code>df = df.rename(...)</code>.</p>
                             `,
                             nextButton: 'Siguiente: Exportar resultados'
@@ -1048,6 +1048,31 @@ print(pd.crosstab(df["sucursal"], df["categoria"]))
 </pre>
                             
                             `,
+                            nextButton: 'Siguiente: Porcentajes y primeros lugares'
+                        },
+                        {
+                            title: 'Porcentajes y primeros lugares',
+                            content: `<p>Muchas preguntas de análisis piden <strong>porcentajes</strong> o los <strong>primeros lugares</strong>, no solo sumas.</p>
+                            
+<pre class="codigo">
+# Porcentaje por grupo: con una columna 0/1, el promedio es la proporción
+df["es_devolucion"] = (df["estado"] == "Devuelto").astype(int)
+print(df.groupby("sucursal")["es_devolucion"].mean() * 100)
+
+# Porcentaje por fila en una tabla de dos categorías
+print(pd.crosstab(df["sucursal"], df["categoria"], normalize="index") * 100)
+
+# Los 10 proveedores con más ventas y las 5 categorías con menos
+top10 = df.groupby("proveedor")["total"].sum().nlargest(10)
+ultimas5 = df.groupby("categoria")["total"].sum().nsmallest(5)
+print(top10)
+print(ultimas5)
+</pre>
+                            
+                            <p class="nota">
+                            <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
+                            <code>nlargest(10)</code> equivale a ordenar de mayor a menor con <code>sort_values(ascending=False)</code> y tomar los 10 primeros con <code>head(10)</code>.</p>
+                            `,
                             nextButton: 'Siguiente: Ejemplo guiado'
                         },
                         {
@@ -1136,7 +1161,7 @@ print(df["sucursal"].unique())    # ¿hay valores mal escritos?
                             </table>
                             </div>
                             <p class="nota">
-                            <i class="fa-solid fa-triangle-exclamation" style="color: #d2232a;" aria-hidden="true"></i>
+                            <i class="fa-solid fa-triangle-exclamation" style="color: #c81f66;" aria-hidden="true"></i>
                             Rellenar valores cambia los resultados. Documente qué estrategia usó y por qué.</p>
                             `,
                             nextButton: 'Siguiente: Duplicados y tipos de datos'
@@ -1272,7 +1297,7 @@ print(df.iloc[:, 0:3])              # todas las filas, primeras 3 columnas
 </pre>
                             
                             <p class="nota">
-                            <i class="fa-solid fa-triangle-exclamation" style="color: #d2232a;" aria-hidden="true"></i>
+                            <i class="fa-solid fa-triangle-exclamation" style="color: #c81f66;" aria-hidden="true"></i>
                             En <code>loc</code> el rango <strong>incluye</strong> el final (<code>0:4</code> son 5 filas); en <code>iloc</code> <strong>no lo incluye</strong> (<code>0:5</code> son 5 filas).</p>
                             `,
                             image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Microcursos/SOFT-670/imgs/locIloc.png',
@@ -1297,7 +1322,7 @@ print(df.query("sucursal == 'Heredia' and total &gt; 10000"))
 </pre>
                             
                             <p class="nota">
-                            <i class="fa-solid fa-triangle-exclamation" style="color: #d2232a;" aria-hidden="true"></i>
+                            <i class="fa-solid fa-triangle-exclamation" style="color: #c81f66;" aria-hidden="true"></i>
                             En Pandas no se usan <code>and</code> ni <code>or</code> entre condiciones de columnas; se usan <code>&amp;</code> y <code>|</code>, con cada condición entre paréntesis.</p>
                             `,
                             nextButton: 'Siguiente: Trabajar con el índice'
@@ -1316,7 +1341,7 @@ print(resumen.reset_index())               # el índice vuelve a ser una columna
                             
                             <p class="nota">
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
-                            Usar la fecha como índice simplifica los análisis de series temporales de la sección TensorFlow.</p>
+                            Usar la fecha como índice simplifica los análisis de series temporales de la sección Predicción de datos.</p>
                             `,
                             nextButton: 'Siguiente: Modificar valores seleccionados'
                         },
@@ -1330,7 +1355,7 @@ df.loc[df["total"] &gt; 50000, "tipo_venta"] = "Mayorista"
 </pre>
                             
                             <p class="nota">
-                            <i class="fa-solid fa-triangle-exclamation" style="color: #d2232a;" aria-hidden="true"></i>
+                            <i class="fa-solid fa-triangle-exclamation" style="color: #c81f66;" aria-hidden="true"></i>
                             No encadene corchetes para asignar, como en <code>df[df["unidades"] &lt; 0]["unidades"] = 0</code>: el cambio se aplica sobre una copia y el DataFrame original no cambia. Si necesita trabajar con un subconjunto aparte, cree una copia explícita con <code>.copy()</code>.</p>
                             `,
                             nextButton: ''
@@ -1381,7 +1406,7 @@ df["etiqueta"] = df.apply(lambda fila: f"{fila['sucursal']}-{fila['categoria']}"
 </pre>
                             
                             <p class="nota">
-                            <i class="fa-solid fa-triangle-exclamation" style="color: #d2232a;" aria-hidden="true"></i>
+                            <i class="fa-solid fa-triangle-exclamation" style="color: #c81f66;" aria-hidden="true"></i>
                             <code>apply</code> con <code>axis=1</code> recorre fila por fila y es lento con muchos datos. Prefiera una operación vectorizada cuando exista.</p>
                             `,
                             nextButton: 'Siguiente: Condiciones vectorizadas'
@@ -1624,7 +1649,7 @@ print(df[["unidades", "precio_unitario", "total"]].corr())
                             </table>
                             </div>
                             <p class="nota">
-                            <i class="fa-solid fa-triangle-exclamation" style="color: #d2232a;" aria-hidden="true"></i>
+                            <i class="fa-solid fa-triangle-exclamation" style="color: #c81f66;" aria-hidden="true"></i>
                             Correlación no implica causalidad: que dos variables se muevan juntas no demuestra que una cause la otra.</p>
                             `,
                             nextButton: ''
@@ -1761,11 +1786,11 @@ print(pd.crosstab(df["sucursal"], df["rango_monto"], normalize="index") * 100)
             ]
         },
         // =====================================================================
-        // SECCIÓN 4. MATPLOTLIB
+        // SECCIÓN 4. VISUALIZACIÓN DE DATOS (Matplotlib)
         // =====================================================================
         {
             id: 'tema_004',
-            label: 'Matplotlib',
+            label: 'Visualización de datos',
             subtemas: [
                 {
                     id: 't1-matplotlib',
@@ -1900,8 +1925,11 @@ plt.show()
                             </table>
                             </div>
                             <p class="nota">
-                            <i class="fa-solid fa-triangle-exclamation" style="color: #d2232a;" aria-hidden="true"></i>
+                            <i class="fa-solid fa-triangle-exclamation" style="color: #c81f66;" aria-hidden="true"></i>
                             Evite los gráficos circulares con muchas categorías y los efectos 3D: dificultan comparar los valores.</p>
+                            <p class="nota">
+                            <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
+                            Para conocer todos los tipos de gráficos que ofrece Matplotlib, con un ejemplo de cada uno, consulte la documentación oficial: <a href="https://matplotlib.org/stable/plot_types/index.html" target="_blank" rel="noopener">Plot types — Matplotlib documentation</a>.</p>
                             `,
                             nextButton: ''
                         }
@@ -1972,6 +2000,9 @@ plt.show()
                             <p class="nota">
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
                             El boxplot es ideal para comparar la distribución de una variable entre varios grupos en un solo gráfico.</p>
+                            <p class="nota">
+                            <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
+                            Los puntos que el diagrama de caja dibuja fuera de los bigotes son <strong>valores atípicos</strong>. Su detección y tratamiento se estudian en la sección <em>Predicción de datos</em>, en <em>Valores atípicos antes de entrenar</em>, porque es ahí donde más afectan los resultados.</p>
                             `,
                             image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Microcursos/SOFT-670/imgs/boxplot.png',
                             nextButton: 'Siguiente: Mapa de calor de correlaciones'
@@ -2015,125 +2046,57 @@ plt.show()
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
                             <code>tight_layout()</code> evita que los títulos se superpongan y <code>savefig()</code> guarda la figura para usarla en un informe.</p>
                             `,
-                            nextButton: ''
-                        }
-                    ]
-                },
-                {
-                    id: 't3-atipicos',
-                    label: 'Valores atípicos',
-                    steps: [
+                            nextButton: 'Siguiente: Tablero para tomar decisiones'
+                        },
                         {
-                            title: '¿Qué es un valor atípico?',
-                            content: `<p>Es un valor muy alejado del resto de los datos. Puede tener dos orígenes:</p>
+                            title: 'Tablero para tomar decisiones',
+                            content: `<p>Un <strong>tablero</strong> reúne en una figura los gráficos que responden las preguntas de un análisis, como los tableros de Power BI. Cada gráfico responde una pregunta y uno más apoya la decisión.</p>
+                            
+<pre class="codigo">
+porSucursal = df.groupby("sucursal")["total"].sum().sort_values()
+porMes = df.groupby(df["fecha"].dt.month)["total"].sum()
+porCategoria = pd.pivot_table(df, values="total", index="sucursal",
+                              columns="categoria", aggfunc="sum", fill_value=0)
+
+fig, ejes = plt.subplots(2, 2, figsize=(15, 10))       # 2 filas y 2 columnas
+
+# 1. Barras con el valor al final (set_xlim deja espacio para la etiqueta)
+barras = ejes[0, 0].barh(porSucursal.index, porSucursal.values, color="#164a98")
+ejes[0, 0].bar_label(barras, fmt="%.0f")
+ejes[0, 0].set_xlim(0, porSucursal.max() * 1.15)
+ejes[0, 0].set_title("¿Qué sucursal vende más?")
+
+# 2. Línea: evolución en el tiempo
+ejes[0, 1].plot(porMes.index, porMes.values, marker="o")
+ejes[0, 1].set_title("¿Cómo cambian las ventas durante el año?")
+
+# 3. Caja: distribución por grupo
+sucursales = sorted(df["sucursal"].unique())
+ejes[1, 0].boxplot([df.loc[df["sucursal"] == s, "total"] for s in sucursales])
+ejes[1, 0].set_xticks(range(1, len(sucursales) + 1), sucursales)
+ejes[1, 0].set_title("¿Qué tan variables son las ventas?")
+
+# 4. Mapa de calor: apoya la decisión
+imagen = ejes[1, 1].imshow(porCategoria, cmap="Blues")
+fig.colorbar(imagen, ax=ejes[1, 1])
+ejes[1, 1].set_xticks(range(len(porCategoria.columns)), porCategoria.columns)
+ejes[1, 1].set_yticks(range(len(porCategoria.index)), porCategoria.index)
+ejes[1, 1].set_title("Decisión: ¿qué categoría reforzar en cada sucursal?")
+
+fig.suptitle("Ventas: ¿dónde invertir en publicidad?", fontsize=16, fontweight="bold")
+plt.tight_layout()
+plt.savefig("tablero.png", dpi=150)
+plt.show()
+</pre>
+                            
                             <ul>
-                                <li><strong>Error</strong>: un dato mal digitado, una unidad de medida equivocada o una falla del sistema (por ejemplo, 1500 unidades en lugar de 15).</li>
-                                <li><strong>Valor real pero extraordinario</strong>: una compra mayorista o una venta en una fecha especial.</li>
+                                <li>Use un <strong>tipo de gráfico distinto</strong> según lo que cada pregunta necesita: comparar, ver una tendencia, ver una distribución o cruzar dos categorías.</li>
+                                <li>Ponga como título la <strong>pregunta</strong> que responde el gráfico, y como título general la decisión que apoya el tablero.</li>
+                                <li>Ordene las barras y deje espacio para las etiquetas, para que los números no se salgan del gráfico.</li>
                             </ul>
                             <p class="nota">
-                            <i class="fa-solid fa-triangle-exclamation" style="color: #d2232a;" aria-hidden="true"></i>
-                            Antes de eliminar un atípico, investigue su origen. Un valor extraordinario real puede ser el hallazgo más importante del análisis.</p>
-                            `,
-                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Microcursos/SOFT-670/imgs/valoresAtipicos.png',
-                            nextButton: 'Siguiente: Detección con el rango intercuartílico'
-                        },
-                        {
-                            title: 'Detección con el rango intercuartílico',
-                            content: `<p>Se consideran atípicos los valores que están a más de 1,5 veces el IQR por debajo de Q1 o por encima de Q3. Es la misma regla que usa el boxplot.</p>
-                            
-<pre class="codigo">
-q1 = df["total"].quantile(0.25)
-q3 = df["total"].quantile(0.75)
-iqr = q3 - q1
-
-limite_inferior = q1 - 1.5 * iqr
-limite_superior = q3 + 1.5 * iqr
-
-atipicos = df[(df["total"] &lt; limite_inferior) | (df["total"] &gt; limite_superior)]
-print("Atípicos:", len(atipicos))
-</pre>
-                            
-                            `,
-                            nextButton: 'Siguiente: Detección con puntaje Z'
-                        },
-                        {
-                            title: 'Detección con puntaje Z',
-                            content: `<p>El puntaje Z indica a cuántas desviaciones estándar está un valor de la media. Suele usarse el umbral |Z| &gt; 3.</p>
-                            
-<pre class="codigo">
-z = (df["total"] - df["total"].mean()) / df["total"].std()
-atipicos_z = df[z.abs() &gt; 3]
-</pre>
-                            
-                            <div style="overflow-x:auto; border:1px solid #9cc8ff; border-radius:14px; box-shadow:0 6px 20px rgba(0,110,174,.12);">
-                            <table style="width:100%; border-collapse:collapse; font-family:Arial, sans-serif;">
-                            <thead>
-                            <tr>
-                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Método</th>
-                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Ventaja</th>
-                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Limitación</th>
-                            </tr>
-                            </thead>
-                            <tbody>
-                            <tr>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">IQR</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">No depende de que los datos sean simétricos.</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Puede marcar muchos valores en distribuciones con cola larga.</td>
-                            </tr>
-                            <tr style="background:#f3f9ff;">
-                                <td style="padding:13px 12px;">Puntaje Z</td>
-                                <td style="padding:13px 12px;">Fácil de interpretar.</td>
-                                <td style="padding:13px 12px;">Supone una distribución aproximadamente normal; los propios atípicos alteran la media.</td>
-                            </tr>
-                            </tbody>
-                            </table>
-                            </div>
-                            `,
-                            nextButton: 'Siguiente: Tratamiento de los atípicos'
-                        },
-                        {
-                            title: 'Tratamiento de los atípicos',
-                            content: `<div style="overflow-x:auto; border:1px solid #9cc8ff; border-radius:14px; box-shadow:0 6px 20px rgba(0,110,174,.12);">
-                            <table style="width:100%; border-collapse:collapse; font-family:Arial, sans-serif;">
-                            <thead>
-                            <tr>
-                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Estrategia</th>
-                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Código</th>
-                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Cuándo</th>
-                            </tr>
-                            </thead>
-                            <tbody>
-                            <tr>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Corregir</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>df.loc[df["id"] == 512, "unidades"] = 15</code></td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Se conoce el valor correcto.</td>
-                            </tr>
-                            <tr style="background:#f3f9ff;">
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Eliminar</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>df = df[df["total"] &lt;= limite_superior]</code></td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Es un error y no se puede corregir.</td>
-                            </tr>
-                            <tr>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Recortar (winsorizar)</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>df["total"].clip(limite_inferior, limite_superior)</code></td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Se quiere limitar su efecto sin perder filas.</td>
-                            </tr>
-                            <tr style="background:#f3f9ff;">
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Transformar</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>np.log1p(df["total"])</code></td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Distribuciones con cola larga hacia la derecha.</td>
-                            </tr>
-                            <tr>
-                                <td style="padding:13px 12px;">Analizar por separado</td>
-                                <td style="padding:13px 12px;"><code>df["es_atipico"] = ...</code></td>
-                                <td style="padding:13px 12px;">Son valores reales con un comportamiento distinto.</td>
-                            </tr>
-                            </tbody>
-                            </table>
-                            </div>
-                            <p class="nota">
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
-                            Compare los resultados del análisis con y sin el tratamiento, y documente la decisión tomada.</p>
+                            Consulte la galería <a href="https://matplotlib.org/stable/plot_types/index.html" target="_blank" rel="noopener">Plot types de Matplotlib</a> para elegir el tipo de gráfico adecuado para cada pregunta.</p>
                             `,
                             nextButton: ''
                         }
@@ -2142,11 +2105,11 @@ atipicos_z = df[z.abs() &gt; 3]
             ]
         },
         // =====================================================================
-        // SECCIÓN 5. TENSORFLOW
+        // SECCIÓN 5. PREDICCIÓN DE DATOS (TensorFlow y Keras)
         // =====================================================================
         {
             id: 'tema_005',
-            label: 'TensorFlow',
+            label: 'Predicción de datos',
             subtemas: [
                 {
                     id: 't4-ml',
@@ -2198,7 +2161,7 @@ atipicos_z = df[z.abs() &gt; 3]
                                 <li><strong>Optimizar</strong> y, cuando el modelo sea confiable, usarlo para predecir.</li>
                             </ol>
                             <p class="nota">
-                            <i class="fa-solid fa-triangle-exclamation" style="color: #d2232a;" aria-hidden="true"></i>
+                            <i class="fa-solid fa-triangle-exclamation" style="color: #c81f66;" aria-hidden="true"></i>
                             Nunca evalúe un modelo con los mismos datos con los que aprendió: el resultado sería engañosamente bueno.</p>
                             `,
                             image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Microcursos/SOFT-670/imgs/flujoML.png',
@@ -2249,39 +2212,32 @@ atipicos_z = df[z.abs() &gt; 3]
                         },
                         {
                             title: 'Primer modelo con Keras',
-                            content: `<p>Regresión: predecir el monto de una venta a partir de variables numéricas.</p>
+                            content: `<p>La primera red neuronal aprende a convertir grados Celsius a Fahrenheit. La fórmula es F = C × 1,8 + 32, pero a la red <strong>no se le da la fórmula</strong>: solo recibe ejemplos y descubre la relación.</p>
                             
 <pre class="codigo">
-from tensorflow import keras
-from sklearn.model_selection import train_test_split
-from sklearn.preprocessing import StandardScaler
+import tensorflow as tf
+import pandas as pd
 
-X = df[["unidades", "precio_unitario", "mes"]]
-y = df["total"]
+temperaturas = pd.read_csv("datos/celsius_a_fahrenheit.csv")
+celsius = temperaturas[["Celsius"]]          # entrada (doble corchete: tabla de una columna)
+fahrenheit = temperaturas["Fahrenheit"]      # salida que se quiere predecir
 
-X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
-
-escalador = StandardScaler()
-X_train = escalador.fit_transform(X_train)
-X_test = escalador.transform(X_test)
-
-modelo = keras.Sequential([
-    keras.layers.Input(shape=(X_train.shape[1],)),
-    keras.layers.Dense(32, activation="relu"),
-    keras.layers.Dense(16, activation="relu"),
-    keras.layers.Dense(1)                      # salida: un número
+# Una sola neurona: salida = peso × entrada + sesgo
+modelo = tf.keras.Sequential([
+    tf.keras.Input(shape=(1,)),
+    tf.keras.layers.Dense(units=1)
 ])
+modelo.compile(optimizer=tf.keras.optimizers.Adam(0.1), loss="mean_squared_error")
+historial = modelo.fit(celsius, fahrenheit, epochs=500, verbose=0)
 
-modelo.compile(optimizer="adam", loss="mse", metrics=["mae"])
-historial = modelo.fit(X_train, y_train, epochs=100, validation_split=0.2, verbose=0)
-
-print(modelo.evaluate(X_test, y_test))
-predicciones = modelo.predict(X_test)
+print(modelo.predict(pd.DataFrame([100.0]), verbose=0))   # cerca de 212
+peso, sesgo = modelo.layers[0].get_weights()
+print(peso, sesgo)                                         # cerca de 1,8 y 32
 </pre>
                             
                             <p class="nota">
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
-                            El escalador se ajusta (<code>fit</code>) solo con los datos de entrenamiento y después se aplica a los de prueba. Así el modelo no recibe información de los datos de prueba.</p>
+                            <code>compile</code> indica cómo aprende la red (optimizador y pérdida) y <code>fit</code> la entrena: en cada <strong>época</strong> revisa todos los ejemplos y ajusta el peso y el sesgo para reducir el error. Grafique <code>historial.history["loss"]</code> para ver cómo baja el error.</p>
                             `,
                             nextButton: ''
                         }
@@ -2351,6 +2307,15 @@ X_train, X_test, y_train, y_test = train_test_split(
                             <p class="nota">
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
                             <code>stratify=y</code> mantiene la misma proporción de clientes que abandonan en los datos de entrenamiento y de prueba.</p>
+                            <p>Si la categoría tiene un orden natural, también se puede convertir con <code>map()</code>:</p>
+                            
+<pre class="codigo">
+df["contrato_num"] = df["contrato"].map({"Mensual": 0, "Anual": 1, "Dos años": 2})
+</pre>
+                            
+                            <p class="nota">
+                            <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
+                            <strong>Fuga de información:</strong> no use como variable predictora una columna que solo se conoce después de lo que se quiere predecir (por ejemplo, la duración de una llamada para predecir si el cliente acepta, o el estado final de una reserva para predecir si se cancela). El modelo parecería excelente, pero no serviría en la realidad.</p>
                             `,
                             nextButton: 'Siguiente: Regresión lineal con scikit-learn'
                         },
@@ -2360,6 +2325,7 @@ X_train, X_test, y_train, y_test = train_test_split(
                             
 <pre class="codigo">
 from sklearn.linear_model import LinearRegression
+from sklearn.metrics import mean_absolute_error
 
 X = df[["unidades", "precio_unitario"]]
 y = df["total"]
@@ -2370,11 +2336,50 @@ modelo.fit(X_train, y_train)
 
 print("Coeficientes:", modelo.coef_)
 print("R² en prueba:", modelo.score(X_test, y_test))
+print("MAE en prueba:", mean_absolute_error(y_test, modelo.predict(X_test)))
 </pre>
                             
                             <p class="nota">
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
                             Conviene empezar siempre con un modelo sencillo como referencia. Un modelo más complejo solo vale la pena si mejora claramente ese resultado.</p>
+                            `,
+                            nextButton: 'Siguiente: Regresión con Keras'
+                        },
+                        {
+                            title: 'Regresión con Keras',
+                            content: `<p>Una red con <strong>capas ocultas</strong> predice el monto de una venta a partir de variables numéricas. La activación <code>relu</code> le permite aprender relaciones que no son líneas rectas, y la salida es una sola neurona sin activación: un número.</p>
+                            
+<pre class="codigo">
+from tensorflow import keras
+from sklearn.model_selection import train_test_split
+from sklearn.preprocessing import StandardScaler
+
+X = df[["unidades", "precio_unitario", "mes"]]
+y = df["total"]
+
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
+
+escalador = StandardScaler()
+X_train = escalador.fit_transform(X_train)
+X_test = escalador.transform(X_test)
+
+modelo = keras.Sequential([
+    keras.layers.Input(shape=(X_train.shape[1],)),
+    keras.layers.Dense(32, activation="relu"),
+    keras.layers.Dense(16, activation="relu"),
+    keras.layers.Dense(1)                      # salida: un número
+])
+
+modelo.compile(optimizer="adam", loss="mse", metrics=["mae"])
+historial = modelo.fit(X_train, y_train, epochs=100, validation_split=0.2, verbose=0)
+
+print(modelo.evaluate(X_test, y_test))
+predicciones = modelo.predict(X_test)
+</pre>
+                            
+                            <p class="nota">
+                            <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
+                            Compare el MAE de la red con el de la regresión lineal: si la red no mejora claramente al modelo simple, no vale la pena usarla. El escalador se ajusta solo con los datos de entrenamiento.</p>
                             `,
                             nextButton: 'Siguiente: Clasificación con scikit-learn'
                         },
@@ -2463,154 +2468,179 @@ predicciones = (probabilidades &gt;= 0.5).astype(int)
                     ]
                 },
                 {
-                    id: 't4-series',
-                    label: 'Series temporales',
+                    id: 't3-atipicos',
+                    label: 'Valores atípicos antes de entrenar',
                     steps: [
                         {
-                            title: '¿Qué es una serie temporal?',
-                            content: `<p>Es una secuencia de observaciones ordenadas en el tiempo, como las ventas diarias o mensuales. Se analiza en tres componentes:</p>
+                            title: '¿Qué es un valor atípico?',
+                            content: `<p>Es un valor muy alejado del resto de los datos. En un resumen casi no afecta si se usa la mediana, pero en un modelo sí: unos pocos valores enormes aumentan mucho el error, porque el modelo intenta acercarse también a ellos. Por eso se revisan <strong>antes de entrenar</strong>. Un atípico puede tener dos orígenes:</p>
+                            <ul>
+                                <li><strong>Error</strong>: un dato mal digitado, una unidad de medida equivocada o una falla del sistema (por ejemplo, 1500 unidades en lugar de 15).</li>
+                                <li><strong>Valor real pero extraordinario</strong>: una compra mayorista o una venta en una fecha especial.</li>
+                            </ul>
+                            <p class="nota">
+                            <i class="fa-solid fa-triangle-exclamation" style="color: #c81f66;" aria-hidden="true"></i>
+                            Antes de eliminar un atípico, investigue su origen. Un valor extraordinario real puede ser el hallazgo más importante del análisis.</p>
+                            `,
+                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Microcursos/SOFT-670/imgs/valoresAtipicos.png',
+                            nextButton: 'Siguiente: Detección con el rango intercuartílico'
+                        },
+                        {
+                            title: 'Detección con el rango intercuartílico',
+                            content: `<p>Se consideran atípicos los valores que están a más de 1,5 veces el IQR por debajo de Q1 o por encima de Q3. Es la misma regla que usa el boxplot.</p>
+                            
+<pre class="codigo">
+q1 = df["total"].quantile(0.25)
+q3 = df["total"].quantile(0.75)
+iqr = q3 - q1
+
+limite_inferior = q1 - 1.5 * iqr
+limite_superior = q3 + 1.5 * iqr
+
+atipicos = df[(df["total"] &lt; limite_inferior) | (df["total"] &gt; limite_superior)]
+print("Atípicos:", len(atipicos))
+</pre>
+                            
+                            `,
+                            nextButton: 'Siguiente: Detección con puntaje Z'
+                        },
+                        {
+                            title: 'Detección con puntaje Z',
+                            content: `<p>El puntaje Z indica a cuántas desviaciones estándar está un valor de la media. Suele usarse el umbral |Z| &gt; 3.</p>
+                            
+<pre class="codigo">
+z = (df["total"] - df["total"].mean()) / df["total"].std()
+atipicos_z = df[z.abs() &gt; 3]
+</pre>
+                            
                             <div style="overflow-x:auto; border:1px solid #9cc8ff; border-radius:14px; box-shadow:0 6px 20px rgba(0,110,174,.12);">
                             <table style="width:100%; border-collapse:collapse; font-family:Arial, sans-serif;">
                             <thead>
                             <tr>
-                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Componente</th>
-                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Descripción</th>
-                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Ejemplo</th>
+                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Método</th>
+                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Ventaja</th>
+                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Limitación</th>
                             </tr>
                             </thead>
                             <tbody>
                             <tr>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Tendencia</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Dirección general a largo plazo.</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Las ventas crecen año con año.</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">IQR</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">No depende de que los datos sean simétricos.</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Puede marcar muchos valores en distribuciones con cola larga.</td>
                             </tr>
                             <tr style="background:#f3f9ff;">
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Estacionalidad</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Patrón que se repite en periodos fijos.</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Más ventas en diciembre y los fines de semana.</td>
-                            </tr>
-                            <tr>
-                                <td style="padding:13px 12px;">Ruido</td>
-                                <td style="padding:13px 12px;">Variación aleatoria que no sigue un patrón.</td>
-                                <td style="padding:13px 12px;">Un día lluvioso con pocas ventas.</td>
+                                <td style="padding:13px 12px;">Puntaje Z</td>
+                                <td style="padding:13px 12px;">Fácil de interpretar.</td>
+                                <td style="padding:13px 12px;">Supone una distribución aproximadamente normal; los propios atípicos alteran la media.</td>
                             </tr>
                             </tbody>
                             </table>
                             </div>
                             `,
-                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Microcursos/SOFT-670/imgs/seriesTemporales.png',
-                            nextButton: 'Siguiente: Preparar la serie: resample y rolling'
+                            nextButton: 'Siguiente: Efecto de los atípicos en un modelo'
                         },
                         {
-                            title: 'Preparar la serie: resample y rolling',
-                            content: `
+                            title: 'Efecto de los atípicos en un modelo',
+                            content: `<p>La forma de decidir es comparar el error del mismo modelo con distintas versiones de los datos. En este ejemplo se predicen las ventas en tiendas de un distribuidor de bebidas (<code>Warehouse_and_Retail_Sales.csv</code>), donde la mitad de los productos vende menos de 1 unidad al mes pero el máximo pasa de 2700.</p>
+                            
 <pre class="codigo">
-serie = df.set_index("fecha")["total"].sort_index()
+tope99 = bebidas["RETAIL SALES"].quantile(0.99)          # percentil 99
 
-diaria = serie.resample("D").sum()      # total por día
-mensual = serie.resample("ME").sum()    # total por mes (fin de mes)
+def errorModelo(datos):
+    X = datos[["RETAIL TRANSFERS", "WAREHOUSE SALES"]]
+    y = datos["RETAIL SALES"]
+    X_ent, X_pru, y_ent, y_pru = train_test_split(X, y, test_size=0.2, random_state=42)
+    modelo = LinearRegression().fit(X_ent, y_ent)
+    return mean_absolute_error(y_pru, modelo.predict(X_pru))
 
-# Promedio móvil de 7 días: suaviza el ruido y deja ver la tendencia
-movil = diaria.rolling(window=7).mean()
-
-ax = diaria.plot(alpha=0.4, label="Diaria", figsize=(10, 4))
-movil.plot(ax=ax, label="Promedio móvil 7 días")
-ax.legend()
-plt.show()
+print("Todos los datos:", errorModelo(bebidas))
+print("Sin mayores al percentil 99:", errorModelo(bebidas[bebidas["RETAIL SALES"] &lt;= tope99]))
+print("Sin atípicos según el IQR:", errorModelo(bebidas[bebidas["RETAIL SALES"] &lt;= limite_superior]))
 </pre>
                             
+                            <div style="overflow-x:auto; border:1px solid #9cc8ff; border-radius:14px; box-shadow:0 6px 20px rgba(0,110,174,.12);">
+                            <table style="width:100%; border-collapse:collapse; font-family:Arial, sans-serif;">
+                            <thead>
+                            <tr>
+                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Versión de los datos</th>
+                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Filas</th>
+                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">MAE</th>
+                            </tr>
+                            </thead>
+                            <tbody>
+                            <tr>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Todos los datos</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">305 803</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">1,76</td>
+                            </tr>
+                            <tr style="background:#f3f9ff;">
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Sin mayores al percentil 99</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">302 744</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">1,51</td>
+                            </tr>
+                            <tr>
+                                <td style="padding:13px 12px;">Sin atípicos según el IQR</td>
+                                <td style="padding:13px 12px;">258 184</td>
+                                <td style="padding:13px 12px;">0,96</td>
+                            </tr>
+                            </tbody>
+                            </table>
+                            </div>
+                            <p>Con el IQR el error baja más, pero se pierde el 15 % de los datos: en datos tan sesgados el IQR marca como atípicos a muchos productos normales. Con el percentil 99 se pierde solo el 1 %.</p>
                             <p class="nota">
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
-                            En versiones anteriores a Pandas 2.2, el alias mensual es <code>"M"</code> en lugar de <code>"ME"</code>.</p>
+                            El error baja también porque se quitan los casos más difíciles de predecir. Después de la decisión, el modelo <strong>solo es confiable dentro del rango</strong> de los datos con que se entrenó: aquí, para productos que venden hasta 106 unidades al mes.</p>
                             `,
-                            nextButton: 'Siguiente: Descomposición de la serie'
+                            nextButton: 'Siguiente: Tratamiento de los atípicos'
                         },
                         {
-                            title: 'Descomposición de la serie',
-                            content: `
-<pre class="codigo">
-from statsmodels.tsa.seasonal import seasonal_decompose
-
-resultado = seasonal_decompose(diaria, model="additive", period=7)
-resultado.plot()
-plt.show()
-</pre>
-                            
-                            <p class="nota">
-                            <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
-                            <code>period=7</code> indica un patrón semanal en datos diarios. Para datos mensuales con un patrón anual se usa <code>period=12</code>. Se necesitan al menos dos periodos completos de datos.</p>
-                            `,
-                            nextButton: 'Siguiente: Modelo predictivo con rezagos'
-                        },
-                        {
-                            title: 'Modelo predictivo con rezagos',
-                            content: `<p>Para predecir con un modelo supervisado, se crean variables con los valores de días anteriores (<strong>rezagos</strong>) y del calendario:</p>
-                            
-<pre class="codigo">
-datos = diaria.to_frame(name="ventas")
-datos["lag_1"] = datos["ventas"].shift(1)        # ventas de ayer
-datos["lag_7"] = datos["ventas"].shift(7)        # ventas de hace una semana
-datos["media_7"] = datos["ventas"].shift(1).rolling(7).mean()
-datos["dia_semana"] = datos.index.dayofweek
-datos = datos.dropna()
-
-# Separación temporal: entrenar con el pasado y probar con lo más reciente
-corte = int(len(datos) * 0.8)
-entrenamiento, prueba = datos.iloc[:corte], datos.iloc[corte:]
-
-X_cols = ["lag_1", "lag_7", "media_7", "dia_semana"]
-modelo = LinearRegression()
-modelo.fit(entrenamiento[X_cols], entrenamiento["ventas"])
-prueba = prueba.assign(prediccion=modelo.predict(prueba[X_cols]))
-
-prueba[["ventas", "prediccion"]].plot(figsize=(10, 4))
-plt.show()
-</pre>
-                            
-                            <p class="nota">
-                            <i class="fa-solid fa-triangle-exclamation" style="color: #d2232a;" aria-hidden="true"></i>
-                            En series temporales <strong>no se mezclan los datos al azar</strong> para separarlos: el modelo debe entrenarse con el pasado y evaluarse con el futuro, como ocurrirá en la realidad.</p>
-                            `,
-                            nextButton: 'Siguiente: Otros modelos para series temporales'
-                        },
-                        {
-                            title: 'Otros modelos para series temporales',
+                            title: 'Tratamiento de los atípicos',
                             content: `<div style="overflow-x:auto; border:1px solid #9cc8ff; border-radius:14px; box-shadow:0 6px 20px rgba(0,110,174,.12);">
                             <table style="width:100%; border-collapse:collapse; font-family:Arial, sans-serif;">
                             <thead>
                             <tr>
-                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Modelo</th>
-                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Biblioteca</th>
-                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Características</th>
+                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Estrategia</th>
+                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Código</th>
+                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Cuándo</th>
                             </tr>
                             </thead>
                             <tbody>
                             <tr>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Promedio móvil o valor de la semana anterior</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Pandas</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Referencia mínima que cualquier modelo debe superar.</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Corregir</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>df.loc[df["id"] == 512, "unidades"] = 15</code></td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Se conoce el valor correcto.</td>
                             </tr>
                             <tr style="background:#f3f9ff;">
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Regresión con rezagos</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">scikit-learn</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Sencillo e interpretable; permite agregar variables del calendario.</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Eliminar</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>df = df[df["total"] &lt;= limite_superior]</code></td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Es un error y no se puede corregir.</td>
                             </tr>
                             <tr>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">ARIMA / SARIMA</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">statsmodels</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Modelos estadísticos clásicos para tendencia y estacionalidad.</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Poner un tope con un percentil</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>df = df[df["total"] &lt;= df["total"].quantile(0.99)]</code></td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Datos muy sesgados, donde el IQR quitaría demasiadas filas.</td>
                             </tr>
                             <tr style="background:#f3f9ff;">
-                                <td style="padding:13px 12px;">Redes recurrentes (LSTM)</td>
-                                <td style="padding:13px 12px;">Keras</td>
-                                <td style="padding:13px 12px;">Capturan patrones complejos; requieren muchos datos.</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Recortar (winsorizar)</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>df["total"].clip(limite_inferior, limite_superior)</code></td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Se quiere limitar su efecto sin perder filas.</td>
+                            </tr>
+                            <tr style="background:#f3f9ff;">
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Transformar</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>np.log1p(df["total"])</code></td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Distribuciones con cola larga hacia la derecha.</td>
+                            </tr>
+                            <tr>
+                                <td style="padding:13px 12px;">Analizar por separado</td>
+                                <td style="padding:13px 12px;"><code>df["es_atipico"] = ...</code></td>
+                                <td style="padding:13px 12px;">Son valores reales con un comportamiento distinto.</td>
                             </tr>
                             </tbody>
                             </table>
                             </div>
                             <p class="nota">
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
-                            Compare siempre un modelo con una referencia simple, por ejemplo "las ventas de mañana serán iguales a las del mismo día de la semana anterior".</p>
+                            Compare los resultados con y sin el tratamiento, y documente en comentarios la decisión tomada: qué valores eran atípicos, qué hizo con ellos y por qué.</p>
                             `,
                             nextButton: ''
                         }
@@ -2701,7 +2731,7 @@ print(classification_report(y_test, predicciones))
                             </table>
                             </div>
                             <p class="nota">
-                            <i class="fa-solid fa-triangle-exclamation" style="color: #d2232a;" aria-hidden="true"></i>
+                            <i class="fa-solid fa-triangle-exclamation" style="color: #c81f66;" aria-hidden="true"></i>
                             Si solo el 5 % de los clientes abandona, un modelo que siempre responde "no abandona" tiene 95 % de exactitud y no sirve para nada. En datos desbalanceados, revise la sensibilidad y el F1.</p>
                             `,
                             image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Microcursos/SOFT-670/imgs/matrizConfusion.png',
@@ -2834,6 +2864,28 @@ print("F1 en prueba:", busqueda.score(X_test, y_test))
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
                             La búsqueda usa solo los datos de entrenamiento. Los datos de prueba se reservan para la evaluación final del mejor modelo.</p>
                             `,
+                            nextButton: 'Siguiente: Guardar y usar el modelo'
+                        },
+                        {
+                            title: 'Guardar y usar el modelo',
+                            content: `<p>Un modelo entrenado se guarda en un archivo <code>.keras</code> para usarlo después sin volver a entrenarlo. Para predecir un caso nuevo se usan las mismas variables, en el mismo orden, los mismos números de <code>map()</code> y el <strong>mismo escalador</strong>.</p>
+                            
+<pre class="codigo">
+red.save("modelo.keras")                                 # guardar
+modeloCargado = keras.models.load_model("modelo.keras")  # cargar
+
+# Caso nuevo: las mismas columnas de X, en el mismo orden
+nuevo = pd.DataFrame([X.iloc[0].to_dict()])   # se copia un cliente como base
+nuevo["reclamos"] = 3                         # y se cambian sus datos
+nuevo["meses_cliente"] = 2
+probabilidad = modeloCargado.predict(escalador.transform(nuevo[X.columns]), verbose=0)[0, 0]
+print(f"Probabilidad de abandono: {probabilidad:.0%}")
+</pre>
+                            
+                            <p class="nota">
+                            <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
+                            En clasificación, el modelo entrega una <strong>probabilidad</strong>. El umbral para decidir (0,5 u otro más bajo) depende del costo de cada error en la decisión que apoya el modelo.</p>
+                            `,
                             nextButton: 'Siguiente: Lista de verificación de un modelo'
                         },
                         {
@@ -2853,6 +2905,160 @@ print("F1 en prueba:", busqueda.score(X_test, y_test))
                             Un modelo útil no es el más complejo, sino el que resuelve el problema con un error aceptable y se puede explicar.</p>
                             `,
                             image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Microcursos/SOFT-670/imgs/checklist.png',
+                            nextButton: ''
+                        }
+                    ]
+                },
+                {
+                    id: 't4-series',
+                    label: 'Series temporales',
+                    steps: [
+                        {
+                            title: '¿Qué es una serie temporal?',
+                            content: `<p>Es una secuencia de observaciones ordenadas en el tiempo, como las ventas diarias o mensuales. Se analiza en tres componentes:</p>
+                            <div style="overflow-x:auto; border:1px solid #9cc8ff; border-radius:14px; box-shadow:0 6px 20px rgba(0,110,174,.12);">
+                            <table style="width:100%; border-collapse:collapse; font-family:Arial, sans-serif;">
+                            <thead>
+                            <tr>
+                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Componente</th>
+                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Descripción</th>
+                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Ejemplo</th>
+                            </tr>
+                            </thead>
+                            <tbody>
+                            <tr>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Tendencia</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Dirección general a largo plazo.</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Las ventas crecen año con año.</td>
+                            </tr>
+                            <tr style="background:#f3f9ff;">
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Estacionalidad</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Patrón que se repite en periodos fijos.</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Más ventas en diciembre y los fines de semana.</td>
+                            </tr>
+                            <tr>
+                                <td style="padding:13px 12px;">Ruido</td>
+                                <td style="padding:13px 12px;">Variación aleatoria que no sigue un patrón.</td>
+                                <td style="padding:13px 12px;">Un día lluvioso con pocas ventas.</td>
+                            </tr>
+                            </tbody>
+                            </table>
+                            </div>
+                            `,
+                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Microcursos/SOFT-670/imgs/seriesTemporales.png',
+                            nextButton: 'Siguiente: Preparar la serie: resample y rolling'
+                        },
+                        {
+                            title: 'Preparar la serie: resample y rolling',
+                            content: `
+<pre class="codigo">
+serie = df.set_index("fecha")["total"].sort_index()
+
+diaria = serie.resample("D").sum()      # total por día
+mensual = serie.resample("ME").sum()    # total por mes (fin de mes)
+
+# Promedio móvil de 7 días: suaviza el ruido y deja ver la tendencia
+movil = diaria.rolling(window=7).mean()
+
+ax = diaria.plot(alpha=0.4, label="Diaria", figsize=(10, 4))
+movil.plot(ax=ax, label="Promedio móvil 7 días")
+ax.legend()
+plt.show()
+</pre>
+                            
+                            <p class="nota">
+                            <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
+                            En versiones anteriores a Pandas 2.2, el alias mensual es <code>"M"</code> en lugar de <code>"ME"</code>.</p>
+                            `,
+                            nextButton: 'Siguiente: Descomposición de la serie'
+                        },
+                        {
+                            title: 'Descomposición de la serie',
+                            content: `
+<pre class="codigo">
+from statsmodels.tsa.seasonal import seasonal_decompose
+
+resultado = seasonal_decompose(diaria, model="additive", period=7)
+resultado.plot()
+plt.show()
+</pre>
+                            
+                            <p class="nota">
+                            <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
+                            <code>period=7</code> indica un patrón semanal en datos diarios. Para datos mensuales con un patrón anual se usa <code>period=12</code>. Se necesitan al menos dos periodos completos de datos.</p>
+                            `,
+                            nextButton: 'Siguiente: Modelo predictivo con rezagos'
+                        },
+                        {
+                            title: 'Modelo predictivo con rezagos',
+                            content: `<p>Para predecir con un modelo supervisado, se crean variables con los valores de días anteriores (<strong>rezagos</strong>) y del calendario:</p>
+                            
+<pre class="codigo">
+datos = diaria.to_frame(name="ventas")
+datos["lag_1"] = datos["ventas"].shift(1)        # ventas de ayer
+datos["lag_7"] = datos["ventas"].shift(7)        # ventas de hace una semana
+datos["media_7"] = datos["ventas"].shift(1).rolling(7).mean()
+datos["dia_semana"] = datos.index.dayofweek
+datos = datos.dropna()
+
+# Separación temporal: entrenar con el pasado y probar con lo más reciente
+corte = int(len(datos) * 0.8)
+entrenamiento, prueba = datos.iloc[:corte], datos.iloc[corte:]
+
+X_cols = ["lag_1", "lag_7", "media_7", "dia_semana"]
+modelo = LinearRegression()
+modelo.fit(entrenamiento[X_cols], entrenamiento["ventas"])
+prueba = prueba.assign(prediccion=modelo.predict(prueba[X_cols]))
+
+prueba[["ventas", "prediccion"]].plot(figsize=(10, 4))
+plt.show()
+</pre>
+                            
+                            <p class="nota">
+                            <i class="fa-solid fa-triangle-exclamation" style="color: #c81f66;" aria-hidden="true"></i>
+                            En series temporales <strong>no se mezclan los datos al azar</strong> para separarlos: el modelo debe entrenarse con el pasado y evaluarse con el futuro, como ocurrirá en la realidad.</p>
+                            `,
+                            nextButton: 'Siguiente: Otros modelos para series temporales'
+                        },
+                        {
+                            title: 'Otros modelos para series temporales',
+                            content: `<div style="overflow-x:auto; border:1px solid #9cc8ff; border-radius:14px; box-shadow:0 6px 20px rgba(0,110,174,.12);">
+                            <table style="width:100%; border-collapse:collapse; font-family:Arial, sans-serif;">
+                            <thead>
+                            <tr>
+                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Modelo</th>
+                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Biblioteca</th>
+                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Características</th>
+                            </tr>
+                            </thead>
+                            <tbody>
+                            <tr>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Promedio móvil o valor de la semana anterior</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Pandas</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Referencia mínima que cualquier modelo debe superar.</td>
+                            </tr>
+                            <tr style="background:#f3f9ff;">
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Regresión con rezagos</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">scikit-learn</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Sencillo e interpretable; permite agregar variables del calendario.</td>
+                            </tr>
+                            <tr>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">ARIMA / SARIMA</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">statsmodels</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Modelos estadísticos clásicos para tendencia y estacionalidad.</td>
+                            </tr>
+                            <tr style="background:#f3f9ff;">
+                                <td style="padding:13px 12px;">Redes recurrentes (LSTM)</td>
+                                <td style="padding:13px 12px;">Keras</td>
+                                <td style="padding:13px 12px;">Capturan patrones complejos; requieren muchos datos.</td>
+                            </tr>
+                            </tbody>
+                            </table>
+                            </div>
+                            <p class="nota">
+                            <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
+                            Compare siempre un modelo con una referencia simple, por ejemplo "las ventas de mañana serán iguales a las del mismo día de la semana anterior".</p>
+                            `,
                             nextButton: ''
                         }
                     ]

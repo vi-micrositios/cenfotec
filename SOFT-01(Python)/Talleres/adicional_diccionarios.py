@@ -69,6 +69,7 @@ for clave, valor in datosPersonales.items():
 # 4) Agregar / modificar / actualizar elementos
 # ----------------------------------------------------------------------------
 # Asignación directa: agrega si no existe, modifica si ya existe
+datosPersonales["Nombre"] = "Josué"
 datosPersonales["Edad"] = 46
 datosPersonales["Nacionalidad"] = "Costarricense"
 print("\nDespués de modificar/agregar:", datosPersonales)
