@@ -3,7 +3,7 @@ const data = {
     welcome: {
         title: 'Le damos la bienvenida <br> a la Universidad CENFOTEC',
         image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Primer%20ingreso/imgs/logo.png',
-        description: 'Usted inicia una etapa en la que es protagonista de su aprendizaje. Esta presentación reúne lo que necesita saber desde el primer día:  servicios, herramientas, normas académicas, uso responsable de la IA, principios éticos y claves de éxito desde el primer día.',
+        description: 'Usted inicia una etapa en la que es protagonista de su aprendizaje. Esta presentación reúne lo que necesita saber desde el primer día:  servicios, herramientas, normas académicas, uso responsable de la IA y principios éticos.',
         instruction: 'Seleccione cada pestaña para acceder a la información'
     },
     // Temas, subtemas y pasos
