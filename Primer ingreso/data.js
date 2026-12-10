@@ -2,7 +2,7 @@ const data = {
     // Pantalla de bienvenida
     welcome: {
         title: 'Le damos la bienvenida <br> a la Universidad CENFOTEC',
-        image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Primer%20ingreso/imgs/bienvenida.png',
+        image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Primer%20ingreso/imgs/logo.png',
         description: 'Usted inicia una etapa en la que es protagonista de su aprendizaje. Esta presentación reúne lo que necesita saber desde el primer día: los servicios y las herramientas a su disposición, las normas académicas, el uso responsable de la inteligencia artificial, los principios éticos de la Universidad y algunas claves para tener éxito.',
         instruction: 'Seleccione cada pestaña para acceder a la información'
     },
@@ -23,7 +23,7 @@ const data = {
                             title: 'Una frase para comenzar',
                             content: `<blockquote style="margin:6px 0 18px; padding:24px 28px; background:#f5f8fc; border-left:6px solid #c81f66; border-radius:12px; color:#164a98; font-size:1.7rem; line-height:1.4; font-weight:700;">
                             «La mejor manera de predecir el futuro es inventarlo».
-                            <span style="display:block; margin-top:14px; font-size:1rem; font-weight:500; color:#5f5e59;">Alan Kay, científico de la computación</span>
+                            <span style="display:block; margin-top:14px; font-size:1rem; font-weight:500; color:#5f5e59;">Alan Kay</span>
                             </blockquote>
                             <p>Kay lo dijo en 1971 en Xerox PARC, el centro de investigación donde su equipo trabajaba en una computadora verdaderamente personal.</p>
                             <p class="nota">
@@ -33,18 +33,7 @@ const data = {
                             image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Primer%20ingreso/imgs/futuro.png',
                             imageAlt: 'Persona que imagina el futuro rodeada de tecnología',
                             nextButton: 'Siguiente: Rompamos el hielo'
-                        },
-                        {
-                            title: 'Rompamos el hielo',
-                            content: `<p>Preséntese al grupo en menos de un minuto:</p>
-                            <ol>
-                                <li>Su nombre y cómo prefiere que le llamen.</li>
-                                <li>La carrera o el programa que inicia.</li>
-                                <li>Algo que le gustaría crear o lograr con lo que aprenda aquí.</li>
-                            </ol>
-                            
-                            `
-                        }
+                        } 
                     ]
                 },
                 {
@@ -101,9 +90,10 @@ const data = {
                             title: 'Todo su curso en un solo lugar',
                             content: `<p>Moodle es la plataforma donde encontrará cada uno de sus cursos. Ahí está el <strong>programa del curso</strong>, disponible durante todo el periodo (Reglamento Académico, art. 19), y, según el curso:</p>
                             <ul>
+                                <li>enlace de las sesioesn sincrónicas;</li>
                                 <li>los materiales y las actividades de cada semana;</li>
                                 <li>las <strong>entregas</strong> de las evaluaciones, con su fecha límite;</li>
-                                <li>sus <strong>calificaciones parciales</strong>, que usted tiene derecho a conocer (art. 21.f).</li>
+                                <li>sus <strong>calificaciones parciales</strong>.</li>
                             </ul>
                             <p class="nota">
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
@@ -120,13 +110,9 @@ const data = {
                     steps: [
                         {
                             title: 'El canal oficial de comunicación',
-                            content: `<p>Use su <strong>correo institucional</strong> para comunicarse con sus docentes. Por ese medio se presentan, por ejemplo, las justificaciones de ausencia, en un plazo máximo de <strong>7 días naturales</strong> (Reglamento Académico, art. 22.d).</p>
-                            <p>Un correo claro se responde más rápido:</p>
-                            <ol>
-                                <li><strong>Asunto:</strong> código del curso, grupo y tema. Por ejemplo: <em>[código del curso], grupo 2: justificación de ausencia del 14 de enero</em>.</li>
-                                <li><strong>Mensaje breve</strong> con la información necesaria y, si corresponde, los documentos adjuntos.</li>
-                                <li><strong>Despedida</strong> con su nombre completo.</li>
-                            </ol>
+                            content: `<p>Use su <strong>correo institucional</strong> para comunicarse con sus docentes. </p>
+                            <p>Por ese medio se presentan, por ejemplo, las justificaciones de ausencia, en un plazo máximo de <strong>7 días naturales</strong> (Reglamento Académico, art. 22.d).</p>
+
                             <p class="nota">
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
                             Revise su correo institucional con frecuencia para no perderse avisos importantes de sus cursos.</p>
@@ -186,17 +172,6 @@ const data = {
                     label: 'Clubes universitarios',
                     steps: [
                         {
-                            title: 'El Estudiadero: apoyo para sus cursos',
-                            content: `<p>El <strong>Club de Estudiadero</strong> es un espacio virtual de apoyo académico donde puede aclarar dudas, recibir ayuda con los contenidos y practicar ejercicios, con el acompañamiento de estudiantes avanzados.</p>
-                            <p>Funciona con sesiones semanales organizadas por área: Ingeniería del Software, Ciberseguridad, Tecnologías de Información y Comunicación, Fundamentos (matemática) e inglés.</p>
-                            <p class="nota">
-                            <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
-                            Asistir al Estudiadero desde las primeras semanas es una de las mejores formas de no acumular dudas.</p>
-                            <p><a href="https://centrodeasistencia.ucenfotec.ac.cr/portal/es/kb/articles/qu%C3%A9-son-los-clubes-universitarios" target="_blank" rel="noopener">Ver horarios y enlaces del Estudiadero <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a></p>
-                            `,
-                            nextButton: 'Siguiente: Clubes para todos los intereses'
-                        },
-                        {
                             title: 'Clubes para todos los intereses',
                             content: `<p>Ser parte de CENFOTEC también es hacer comunidad. Los clubes reúnen a personas que comparten el gusto por un arte, un deporte o un área de conocimiento.</p>
                             <div style="overflow-x:auto; border:1px solid #9cc8ff; border-radius:14px; box-shadow:0 6px 20px rgba(0,110,174,.12);">
@@ -225,9 +200,7 @@ const data = {
                             </div>
                             <p>Para participar, complete el formulario de clubes que aparece en el Centro de Asistencia.</p>
                             <p><a href="https://centrodeasistencia.ucenfotec.ac.cr/portal/es/kb/articles/qu%C3%A9-son-los-clubes-universitarios" target="_blank" rel="noopener">Ver los clubes y el formulario de inscripción <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a></p>
-                            `,
-                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Primer%20ingreso/imgs/clubes.png',
-                            imageAlt: 'Estudiantes que participan en las actividades de un club universitario'
+                            `
                         }
                     ]
                 },
@@ -260,11 +233,15 @@ const data = {
                             </tr>
                             <tr style="background:#f3f9ff;">
                                 <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><strong>Fechas de matrícula, retiro o suficiencia</strong></td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">El calendario académico (Reglamento Académico, arts. 15, 16 y 31).</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">El <a href="https://centrodeasistencia.ucenfotec.ac.cr/portal/es/kb/articles/c%C3%B3mo-puedo-ver-el-calendario-acad%C3%A9mico-ucenfotec" target="_blank" rel="noopener">calendario académico <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a>.</td>
                             </tr>
                             <tr>
                                 <td style="padding:13px 12px;"><strong>Libros y recursos digitales</strong></td>
                                 <td style="padding:13px 12px;">La Biblioteca, con catálogos digitales y bases de datos (art. 7.b).</td>
+                            </tr>
+                            <tr>
+                                <td style="padding:13px 12px;"><strong>Elegir materias y una carga equilibrada, optimizar o reencaminar su avance académico y comprender su malla curricular</strong></td>
+                                <td style="padding:13px 12px;"><a href="https://centrodeasistencia.ucenfotec.ac.cr/portal/es/kb/articles/la-u-brinda-asesor%C3%ADa-acad%C3%A9mica" target="_blank" rel="noopener">Asesoría académica <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a></td>
                             </tr>
                             </tbody>
                             </table>
