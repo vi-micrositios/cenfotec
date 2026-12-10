@@ -499,21 +499,6 @@ const data = {
                             Lo que sí cambia: según un estudio de la Universidad de Stanford, desde finales de 2022 ha bajado el empleo de los desarrolladores más jóvenes (de 22 a 25 años) en Estados Unidos, mientras que el de quienes tienen más experiencia se mantiene o crece. Para empezar en la profesión hoy se necesita aportar más que escribir código.</p>
                             <div style="margin-top:14px; font-size:0.9rem; line-height:1.6; color:#5f5e59;">Fuentes: <a href="https://www.bls.gov/OOH/computer-and-information-technology/software-developers.htm" target="_blank" rel="noopener">BLS <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a>; <a href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/2-jobs-outlook/" target="_blank" rel="noopener">Future of Jobs Report 2025 <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a>; <a href="https://delfino.cr/2026/03/estas-son-las-cinco-profesiones-digitales-que-mas-estan-buscando-las-empresas-en-costa-rica" target="_blank" rel="noopener">CPIC <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a>; <a href="https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/" target="_blank" rel="noopener">Stanford Digital Economy Lab <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a></div>
                             `,
-                            nextButton: 'Siguiente: ¿Conviene cambiarse a ciberseguridad?'
-                        },
-                        {
-                            title: '¿Conviene cambiarse a ciberseguridad?',
-                            content: `<p>La ciberseguridad es una excelente carrera, pero <strong>no es un refugio frente a la IA</strong>: también se está transformando.</p>
-                            <ul>
-                                <li>En Estados Unidos, el empleo de analistas de seguridad de la información crecerá un 21&nbsp;% entre 2025 y 2035. Crece más rápido en porcentaje, pero es un campo más pequeño: se proyectan unas 14&nbsp;000 vacantes por año, frente a más de 100&nbsp;000 en desarrollo de software (BLS).</li>
-                                <li>El 52&nbsp;% de los profesionales encuestados por ISC2 cree que la IA reducirá la necesidad de personal de nivel inicial en ciberseguridad, y la IA ya figura entre las habilidades más requeridas en ese campo.</li>
-                                <li>Ambas carreras comparten bases, como la programación, las redes y los sistemas, y se complementan: el software seguro necesita de las dos.</li>
-                            </ul>
-                            <p class="nota">
-                            <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
-                            Elija su carrera por lo que le apasiona y por lo que quiere construir, no por miedo a la IA. Si está valorando un cambio, converse primero con la Dirección de su Escuela.</p>
-                            <div style="margin-top:14px; font-size:0.9rem; line-height:1.6; color:#5f5e59;">Fuentes: <a href="https://www.bls.gov/OOH/computer-and-information-technology/information-security-analysts.htm" target="_blank" rel="noopener">BLS <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a>; <a href="https://www.isc2.org/insights/2025/07/2025-isc2-ai-pulse-survey" target="_blank" rel="noopener">ISC2, encuesta sobre IA 2025 <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a>; <a href="https://www.isc2.org/insights/2025/12/2025-isc2-cybersecurity-workforce-study" target="_blank" rel="noopener">ISC2, estudio de la fuerza laboral 2025 <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a></div>
-                            `,
                             nextButton: 'Siguiente: Lo que sí depende de usted'
                         },
                         {
@@ -545,7 +530,7 @@ const data = {
                             <thead>
                             <tr>
                                 <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Punto</th>
-                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">En pocas palabras</th>
+                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">En resumen</th>
                             </tr>
                             </thead>
                             <tbody>
@@ -607,7 +592,7 @@ const data = {
                             Usar IA no le exime de la integridad académica: usted es responsable de todo lo que entrega y debe comunicar con veracidad cómo lo elaboró.</p>
                             `,
                             image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Primer%20ingreso/imgs/ia.png',
-                            imageAlt: 'Estudiante que trabaja con un asistente de inteligencia artificial'
+                            imageAlt: 'Asistente de inteligencia artificial'
                         }
                     ]
                 }
