@@ -3,7 +3,7 @@ const data = {
     welcome: {
         title: 'Le damos la bienvenida <br> a la Universidad CENFOTEC',
         image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Bienvenida/imgs/bienvenida.png',
-        description: 'Usted inicia una etapa en la que es protagonista de su aprendizaje. Esta presentación reúne lo que necesita saber desde el primer día: las herramientas que usará, las normas académicas, el uso responsable de la inteligencia artificial, los principios éticos de la Universidad y algunas claves para tener éxito.',
+        description: 'Usted inicia una etapa en la que es protagonista de su aprendizaje. Esta presentación reúne lo que necesita saber desde el primer día: los servicios y las herramientas a su disposición, las normas académicas, el uso responsable de la inteligencia artificial, los principios éticos de la Universidad y algunas claves para tener éxito.',
         instruction: 'Seleccione cada pestaña para acceder a la información'
     },
     // Temas, subtemas y pasos
@@ -16,15 +16,46 @@ const data = {
             label: 'Bienvenida',
             subtemas: [
                 {
+                    id: 'bv-inicio',
+                    label: 'Para empezar',
+                    steps: [
+                        {
+                            title: 'Una frase para comenzar',
+                            content: `<blockquote style="margin:6px 0 22px; padding:24px 28px; background:#f5f8fc; border-left:6px solid #c81f66; border-radius:12px; color:#164a98; font-size:1.7rem; line-height:1.4; font-weight:700;">
+                            «La mejor manera de predecir el futuro es inventarlo».
+                            <span style="display:block; margin-top:14px; font-size:1rem; font-weight:500; color:#5f5e59;">Alan Kay, científico de la computación</span>
+                            </blockquote>
+                            <p>Kay lo dijo en 1971 en Xerox PARC, el centro de investigación donde su equipo trabajaba en una computadora verdaderamente personal.</p>
+                            <p><strong>Para conversar:</strong> ¿qué le gustaría inventar o mejorar con lo que aprenderá en la Universidad?</p>
+                            `,
+                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Bienvenida/imgs/futuro.png',
+                            imageAlt: 'Persona que imagina el futuro rodeada de tecnología',
+                            nextButton: 'Siguiente: Rompamos el hielo'
+                        },
+                        {
+                            title: 'Rompamos el hielo',
+                            content: `<p>Preséntese al grupo en menos de un minuto:</p>
+                            <ol>
+                                <li>Su nombre y cómo prefiere que le llamen.</li>
+                                <li>La carrera o el programa que inicia.</li>
+                                <li>Algo que le gustaría crear o lograr con lo que aprenda aquí.</li>
+                            </ol>
+                            <p class="nota">
+                            <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
+                            Escuche con atención: sus compañeros de hoy serán su red de apoyo durante la carrera y, más adelante, en su vida profesional.</p>
+                            `
+                        }
+                    ]
+                },
+                {
                     id: 'bv-etapa',
                     label: 'Una nueva etapa',
                     steps: [
                         {
-                            title: 'Usted es protagonista de su aprendizaje',
-                            content: `<p>Ingresar a la universidad significa asumir un papel más activo. Sus docentes guían, acompañan y retroalimentan; usted organiza su tiempo, estudia de forma constante y busca ayuda cuando la necesita.</p>
-                            <p>En esta presentación encontrará:</p>
+                            title: 'Lo que encontrará en esta presentación',
+                            content: `<p>Esta presentación reúne la información clave para empezar con buen pie en la Universidad CENFOTEC:</p>
                             <ul>
-                                <li><strong>Herramientas y canales:</strong> dónde están sus cursos y cómo comunicarse.</li>
+                                <li><strong>Servicios:</strong> dónde están sus cursos, cómo comunicarse y dónde encontrar apoyo.</li>
                                 <li><strong>Normas académicas:</strong> asistencia, evaluación, apelaciones y trámites.</li>
                                 <li><strong>Inteligencia artificial:</strong> cómo usarla de forma responsable.</li>
                                 <li><strong>Ética e integridad:</strong> los principios que guían la vida universitaria.</li>
@@ -32,44 +63,7 @@ const data = {
                             </ul>
                             `,
                             image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Bienvenida/imgs/nuevaEtapa.png',
-                            imageAlt: 'Estudiante que inicia su vida universitaria',
-                            nextButton: 'Siguiente: Lo que cambia en la universidad'
-                        },
-                        {
-                            title: 'Lo que cambia en la universidad',
-                            content: `<p>Estas son algunas de las responsabilidades que asume desde el primer día:</p>
-                            <div style="overflow-x:auto; border:1px solid #9cc8ff; border-radius:14px; box-shadow:0 6px 20px rgba(0,110,174,.12);">
-                            <table style="width:100%; border-collapse:collapse; font-family:Arial, sans-serif;">
-                            <thead>
-                            <tr>
-                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Aspecto</th>
-                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Lo que se espera de usted</th>
-                            </tr>
-                            </thead>
-                            <tbody>
-                            <tr>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><strong>Tiempo</strong></td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Organizar su horario de estudio, además de las horas de clase.</td>
-                            </tr>
-                            <tr style="background:#f3f9ff;">
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><strong>Información</strong></td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Revisar el programa de cada curso y Moodle: ahí están las fechas y las instrucciones.</td>
-                            </tr>
-                            <tr>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><strong>Estudio</strong></td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Practicar de forma constante, no solo antes de una evaluación.</td>
-                            </tr>
-                            <tr style="background:#f3f9ff;">
-                                <td style="padding:13px 12px;"><strong>Dudas</strong></td>
-                                <td style="padding:13px 12px;">Preguntar a tiempo y consultar a sus docentes por los canales oficiales.</td>
-                            </tr>
-                            </tbody>
-                            </table>
-                            </div>
-                            <p class="nota">
-                            <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
-                            Cada miembro de la comunidad universitaria es responsable de conocer, respetar y cumplir la normativa de la Universidad (Reglamento Académico, art. 2).</p>
-                            `
+                            imageAlt: 'Estudiante que inicia su vida universitaria'
                         }
                     ]
                 },
@@ -113,11 +107,11 @@ const data = {
             ]
         },
         // =====================================================================
-        // SECCIÓN 2. HERRAMIENTAS Y CANALES
+        // SECCIÓN 2. SERVICIOS
         // =====================================================================
         {
             id: 'tema_002',
-            label: 'Herramientas',
+            label: 'Servicios',
             subtemas: [
                 {
                     id: 'hc-moodle',
@@ -164,18 +158,141 @@ const data = {
                     ]
                 },
                 {
-                    id: 'hc-ayuda',
-                    label: 'Dónde encontrar respuestas',
+                    id: 'sv-bienestar',
+                    label: 'Bienestar Estudiantil',
                     steps: [
                         {
-                            title: 'Centro de Asistencia, biblioteca y calendario',
-                            content: `<p>El <strong>Centro de Asistencia</strong> reúne artículos de ayuda y las normativas institucionales, como los reglamentos y el Código de Ética.</p>
-                            <p><a href="https://centrodeasistencia.ucenfotec.ac.cr/portal/es/kb/normativas-institucionales/reglamentos-conesup" target="_blank" rel="noopener">Ver los reglamentos en el Centro de Asistencia <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a></p>
-                            <p>La <strong>Biblioteca</strong> ofrece catálogos digitales y bases de datos que apoyan sus cursos (Reglamento Académico, art. 7.b).</p>
-                            <p>El <strong>calendario académico</strong> define las fechas de los trámites: matrícula, cambio de grupo, retiro de cursos y solicitudes como la prueba de suficiencia (arts. 15, 16 y 31).</p>
+                            title: 'Un departamento para acompañarle',
+                            content: `<p>El departamento de <strong>Bienestar Estudiantil</strong> acompaña a la población estudiantil durante su vida académica, en coordinación con las escuelas. Entre sus servicios están:</p>
+                            <ul>
+                                <li><strong>Apoyo psicológico y psicoeducativo:</strong> orientación, información y herramientas que favorecen su desempeño académico.</li>
+                                <li><strong>Orientación vocacional</strong> para guiar su desarrollo académico y profesional.</li>
+                                <li><strong>Becas</strong> y actividades de <strong>cultura y deporte</strong>.</li>
+                                <li><strong>Bolsa de trabajo</strong>, que conecta a empresas con candidatos del área tecnológica.</li>
+                            </ul>
                             <p class="nota">
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
-                            Anote en su agenda las fechas límite del calendario académico: los trámites deben hacerse dentro de los plazos establecidos.</p>
+                            Para consultas, escriba a <a href="mailto:bienestarestudiantil@ucenfotec.ac.cr">bienestarestudiantil@ucenfotec.ac.cr</a> o por WhatsApp al +506 6000-8054.</p>
+                            <p><a href="https://ucenfotec.ac.cr/bienestar-estudiantil/" target="_blank" rel="noopener">Ver los servicios de Bienestar Estudiantil <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a></p>
+                            `,
+                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Bienvenida/imgs/bienestar.png',
+                            imageAlt: 'Estudiante que conversa con una persona orientadora'
+                        }
+                    ]
+                },
+                {
+                    id: 'sv-caic',
+                    label: 'Asesorías y apoyos',
+                    steps: [
+                        {
+                            title: 'Centro de Apoyo para la Inclusión (CAIC)',
+                            content: `<p>El CAIC brinda apoyo individualizado para que todas las personas estudiantes participen plenamente en la vida universitaria. Ofrece:</p>
+                            <ul>
+                                <li><strong>Asesoría académica</strong>, con técnicas de estudio y preparación de exámenes.</li>
+                                <li><strong>Asesoría educativa.</strong></li>
+                                <li><strong>Apoyo psicológico.</strong></li>
+                                <li><strong>Apoyos curriculares no significativos y de acceso</strong>, para garantizar una educación inclusiva.</li>
+                            </ul>
+                            <p><strong>¿Cómo se solicita?</strong> El apoyo emocional, la orientación vocacional y las asesorías académicas y educativas se solicitan con el Formulario de Solicitud de Apoyos. El equipo del CAIC revisa cada caso y le contacta para agendar una sesión virtual.</p>
+                            <p><a href="https://forms.zoho.com/pbrenes/form/FormulariodesolicituddeapoyoseducativosCentrodeApo/formperma/wy922Tnm9sVL-eefC9q4XC3rIgzvfiRtaXAkHpDzU3I" target="_blank" rel="noopener">Formulario de Solicitud de Apoyos <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a></p>
+                            <p class="nota">
+                            <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
+                            Si necesita apoyo, solicítelo desde el inicio del cuatrimestre: no espere a que las dificultades se acumulen.</p>
+                            `
+                        }
+                    ]
+                },
+                {
+                    id: 'sv-clubes',
+                    label: 'Clubes universitarios',
+                    steps: [
+                        {
+                            title: 'El Estudiadero: apoyo para sus cursos',
+                            content: `<p>El <strong>Club de Estudiadero</strong> es un espacio virtual de apoyo académico donde puede aclarar dudas, recibir ayuda con los contenidos y practicar ejercicios, con el acompañamiento de estudiantes avanzados.</p>
+                            <p>Funciona con sesiones semanales organizadas por área: Ingeniería del Software, Ciberseguridad, Tecnologías de Información y Comunicación, Fundamentos (matemática) e inglés.</p>
+                            <p class="nota">
+                            <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
+                            Asistir al Estudiadero desde las primeras semanas es una de las mejores formas de no acumular dudas.</p>
+                            <p><a href="https://centrodeasistencia.ucenfotec.ac.cr/portal/es/kb/articles/qu%C3%A9-son-los-clubes-universitarios" target="_blank" rel="noopener">Ver horarios y enlaces del Estudiadero <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a></p>
+                            `,
+                            nextButton: 'Siguiente: Clubes para todos los intereses'
+                        },
+                        {
+                            title: 'Clubes para todos los intereses',
+                            content: `<p>Ser parte de CENFOTEC también es hacer comunidad. Los clubes reúnen a personas que comparten el gusto por un arte, un deporte o un área de conocimiento.</p>
+                            <div style="overflow-x:auto; border:1px solid #9cc8ff; border-radius:14px; box-shadow:0 6px 20px rgba(0,110,174,.12);">
+                            <table style="width:100%; border-collapse:collapse; font-family:Arial, sans-serif;">
+                            <thead>
+                            <tr>
+                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Área</th>
+                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Clubes</th>
+                            </tr>
+                            </thead>
+                            <tbody>
+                            <tr>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><strong>Tecnología y aprendizaje</strong></td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Programación Competitiva, Quantum Computing, Inglés y Mujeres en Tecnología</td>
+                            </tr>
+                            <tr style="background:#f3f9ff;">
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><strong>Deporte y recreación</strong></td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Deportivo, Recreación, Tenis de Mesa y Ajedrez</td>
+                            </tr>
+                            <tr>
+                                <td style="padding:13px 12px;"><strong>Arte y comunidad</strong></td>
+                                <td style="padding:13px 12px;">Musical y Artístico, Baile y Voluntariado</td>
+                            </tr>
+                            </tbody>
+                            </table>
+                            </div>
+                            <p>Para participar, complete el formulario de clubes que aparece en el Centro de Asistencia.</p>
+                            <p><a href="https://centrodeasistencia.ucenfotec.ac.cr/portal/es/kb/articles/qu%C3%A9-son-los-clubes-universitarios" target="_blank" rel="noopener">Ver los clubes y el formulario de inscripción <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a></p>
+                            `,
+                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Bienvenida/imgs/clubes.png',
+                            imageAlt: 'Estudiantes que participan en las actividades de un club universitario'
+                        }
+                    ]
+                },
+                {
+                    id: 'sv-ayuda',
+                    label: 'Dónde pedir ayuda',
+                    steps: [
+                        {
+                            title: '¿A quién acudir?',
+                            content: `<div style="overflow-x:auto; border:1px solid #9cc8ff; border-radius:14px; box-shadow:0 6px 20px rgba(0,110,174,.12);">
+                            <table style="width:100%; border-collapse:collapse; font-family:Arial, sans-serif;">
+                            <thead>
+                            <tr>
+                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Si necesita...</th>
+                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Acuda a...</th>
+                            </tr>
+                            </thead>
+                            <tbody>
+                            <tr>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><strong>Resolver una duda de un curso</strong></td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Su docente, en clase o por correo institucional, y el Club de Estudiadero.</td>
+                            </tr>
+                            <tr style="background:#f3f9ff;">
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><strong>Apoyo académico, emocional o vocacional</strong></td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">El CAIC, con el <a href="https://forms.zoho.com/pbrenes/form/FormulariodesolicituddeapoyoseducativosCentrodeApo/formperma/wy922Tnm9sVL-eefC9q4XC3rIgzvfiRtaXAkHpDzU3I" target="_blank" rel="noopener">Formulario de Solicitud de Apoyos <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a>, o Bienestar Estudiantil.</td>
+                            </tr>
+                            <tr>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><strong>Información o un trámite</strong></td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">El <a href="https://centrodeasistencia.ucenfotec.ac.cr/portal/es/kb" target="_blank" rel="noopener">Centro de Asistencia <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a>: artículos de ayuda y tiquetes de atención.</td>
+                            </tr>
+                            <tr style="background:#f3f9ff;">
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><strong>Fechas de matrícula, retiro o suficiencia</strong></td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">El calendario académico (Reglamento Académico, arts. 15, 16 y 31).</td>
+                            </tr>
+                            <tr>
+                                <td style="padding:13px 12px;"><strong>Libros y recursos digitales</strong></td>
+                                <td style="padding:13px 12px;">La Biblioteca, con catálogos digitales y bases de datos (art. 7.b).</td>
+                            </tr>
+                            </tbody>
+                            </table>
+                            </div>
+                            <p class="nota">
+                            <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
+                            Bienestar Estudiantil: <a href="mailto:bienestarestudiantil@ucenfotec.ac.cr">bienestarestudiantil@ucenfotec.ac.cr</a> o WhatsApp +506 6000-8054. En el <a href="https://estudiantes.ucenfotec.ac.cr/" target="_blank" rel="noopener">Sitio de Estudiantes <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a> encontrará novedades, actividades y recursos.</p>
                             `
                         }
                     ]
@@ -369,7 +486,7 @@ const data = {
                     steps: [
                         {
                             title: 'Consulte siempre la fuente oficial',
-                            content: `<p>Esta presentación resume los puntos clave, pero no sustituye los documentos oficiales: ante cualquier diferencia, prevalece el texto oficial.</p>
+                            content: `<p>Cada miembro de la comunidad universitaria es responsable de conocer, respetar y cumplir la normativa de la Universidad (Reglamento Académico, art. 2). Esta presentación resume los puntos clave, pero no sustituye los documentos oficiales: ante cualquier diferencia, prevalece el texto oficial.</p>
                             <ul style="list-style:none; padding-left:0;">
                                 <li style="margin-bottom:10px;"><i class="fa-solid fa-book" style="color:#164a98; margin-right:8px;" aria-hidden="true"></i><a href="https://drive.google.com/file/d/1Dl1wUmtUoH4V0XJcRTRWEYzi3lM3rMq2/view" target="_blank" rel="noopener">Reglamento Académico (CONESUP, sesión ordinaria n.º 974-2024) <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a></li>
                                 <li style="margin-bottom:10px;"><i class="fa-solid fa-scale-balanced" style="color:#164a98; margin-right:8px;" aria-hidden="true"></i><a href="https://centrodeasistencia.ucenfotec.ac.cr/portal/es/kb/articles/qu%C3%A9-establece-el-reglamento-de-r%C3%A9gimen-estudiantil-16-4-2026" target="_blank" rel="noopener">Reglamento de Régimen Estudiantil <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a></li>
@@ -390,6 +507,76 @@ const data = {
             id: 'tema_004',
             label: 'Uso de la IA',
             subtemas: [
+                {
+                    id: 'ia-carrera',
+                    label: 'La IA y su futuro profesional',
+                    steps: [
+                        {
+                            title: '¿Va a desaparecer la ingeniería del software?',
+                            content: `<p>Es una de las preguntas más frecuentes. La respuesta corta: <strong>la IA está transformando el trabajo, pero los datos no indican que la profesión vaya a desaparecer.</strong></p>
+                            <div style="overflow-x:auto; border:1px solid #9cc8ff; border-radius:14px; box-shadow:0 6px 20px rgba(0,110,174,.12);">
+                            <table style="width:100%; border-collapse:collapse; font-family:Arial, sans-serif;">
+                            <thead>
+                            <tr>
+                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Fuente</th>
+                                <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Qué indica</th>
+                            </tr>
+                            </thead>
+                            <tbody>
+                            <tr>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><strong>Oficina de Estadísticas Laborales de EE. UU. (BLS)</strong></td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">El empleo en desarrollo, aseguramiento de la calidad y pruebas de software crecerá un 10&nbsp;% entre 2025 y 2035, mucho más rápido que el promedio, con más de 100&nbsp;000 vacantes por año. Parte de esa demanda viene del desarrollo de software para IA.</td>
+                            </tr>
+                            <tr style="background:#f3f9ff;">
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><strong>Foro Económico Mundial (2025)</strong></td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Los desarrolladores de software y aplicaciones están entre los empleos de más rápido crecimiento hacia 2030.</td>
+                            </tr>
+                            <tr>
+                                <td style="padding:13px 12px;"><strong>Colegio de Profesionales en Informática y Computación (2026)</strong></td>
+                                <td style="padding:13px 12px;">En Costa Rica, el desarrollo de software encabeza la demanda de talento tecnológico, junto con la IA, el análisis de datos, la ciberseguridad y la computación en la nube.</td>
+                            </tr>
+                            </tbody>
+                            </table>
+                            </div>
+                            <p class="nota">
+                            <i class="fa-solid fa-triangle-exclamation" style="color: #c81f66;" aria-hidden="true"></i>
+                            Lo que sí cambia: según un estudio de la Universidad de Stanford, desde finales de 2022 ha bajado el empleo de los desarrolladores más jóvenes (de 22 a 25 años) en Estados Unidos, mientras que el de quienes tienen más experiencia se mantiene o crece. Para empezar en la profesión hoy se necesita aportar más que escribir código.</p>
+                            <div style="margin-top:14px; font-size:0.9rem; line-height:1.6; color:#5f5e59;">Fuentes: <a href="https://www.bls.gov/OOH/computer-and-information-technology/software-developers.htm" target="_blank" rel="noopener">BLS <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a>; <a href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/2-jobs-outlook/" target="_blank" rel="noopener">Future of Jobs Report 2025 <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a>; <a href="https://delfino.cr/2026/03/estas-son-las-cinco-profesiones-digitales-que-mas-estan-buscando-las-empresas-en-costa-rica" target="_blank" rel="noopener">CPIC <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a>; <a href="https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/" target="_blank" rel="noopener">Stanford Digital Economy Lab <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a></div>
+                            `,
+                            nextButton: 'Siguiente: ¿Conviene cambiarse a ciberseguridad?'
+                        },
+                        {
+                            title: '¿Conviene cambiarse a ciberseguridad?',
+                            content: `<p>La ciberseguridad es una excelente carrera, pero <strong>no es un refugio frente a la IA</strong>: también se está transformando.</p>
+                            <ul>
+                                <li>En Estados Unidos, el empleo de analistas de seguridad de la información crecerá un 21&nbsp;% entre 2025 y 2035. Crece más rápido en porcentaje, pero es un campo más pequeño: se proyectan unas 14&nbsp;000 vacantes por año, frente a más de 100&nbsp;000 en desarrollo de software (BLS).</li>
+                                <li>El 52&nbsp;% de los profesionales encuestados por ISC2 cree que la IA reducirá la necesidad de personal de nivel inicial en ciberseguridad, y la IA ya figura entre las habilidades más requeridas en ese campo.</li>
+                                <li>Ambas carreras comparten bases, como la programación, las redes y los sistemas, y se complementan: el software seguro necesita de las dos.</li>
+                            </ul>
+                            <p class="nota">
+                            <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
+                            Elija su carrera por lo que le apasiona y por lo que quiere construir, no por miedo a la IA. Si está valorando un cambio, converse primero con la Dirección de su Escuela.</p>
+                            <div style="margin-top:14px; font-size:0.9rem; line-height:1.6; color:#5f5e59;">Fuentes: <a href="https://www.bls.gov/OOH/computer-and-information-technology/information-security-analysts.htm" target="_blank" rel="noopener">BLS <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a>; <a href="https://www.isc2.org/insights/2025/07/2025-isc2-ai-pulse-survey" target="_blank" rel="noopener">ISC2, encuesta sobre IA 2025 <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a>; <a href="https://www.isc2.org/insights/2025/12/2025-isc2-cybersecurity-workforce-study" target="_blank" rel="noopener">ISC2, estudio de la fuerza laboral 2025 <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a></div>
+                            `,
+                            nextButton: 'Siguiente: Lo que sí depende de usted'
+                        },
+                        {
+                            title: 'Lo que sí depende de usted',
+                            content: `<p>La IA hace muy bien algunas tareas, pero alguien tiene que entender el problema, decidir qué construir y responder por el resultado. Estas son las capacidades que marcan la diferencia:</p>
+                            <ul>
+                                <li><strong>Fundamentos sólidos:</strong> lógica, programación, datos, redes y sistemas.</li>
+                                <li><strong>Análisis y diseño:</strong> entender el problema antes de construir la solución.</li>
+                                <li><strong>Pensamiento crítico:</strong> verificar, probar y mejorar lo que produce la IA.</li>
+                                <li><strong>Comunicación y trabajo en equipo:</strong> el software se construye con personas y para personas.</li>
+                                <li><strong>Aprendizaje continuo:</strong> las herramientas cambian; quien sabe aprender se adapta.</li>
+                            </ul>
+                            <p class="nota">
+                            <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
+                            El mismo estudio de Stanford encontró que el empleo inicial ha caído donde la IA automatiza el trabajo, y apenas ha cambiado donde se usa para potenciarlo. Use la IA para potenciar su trabajo, no para reemplazar su aprendizaje: así lo promueve el Manifiesto de la Universidad.</p>
+                            `
+                        }
+                    ]
+                },
                 {
                     id: 'ia-manifiesto',
                     label: 'Manifiesto de la Universidad',
@@ -612,8 +799,8 @@ const data = {
                                 <li>preparar con tiempo las evaluaciones.</li>
                             </ul>
                             <p class="nota">
-                            <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
-                            Estudiar un poco todos los días rinde más que estudiar muchas horas la noche antes de una evaluación.</p>
+                            <i class="fa-regular fa-clock" style="color: #c81f66;" aria-hidden="true"></i>
+                            Como referencia, cada crédito equivale a <strong>3 horas de trabajo por semana</strong>, sumando clases y estudio independiente. Por ejemplo, un curso de 4 créditos implica unas 12 horas semanales: si tiene 4 horas de clase, le corresponden unas 8 horas extraclase.</p>
                             `
                         }
                     ]
@@ -631,6 +818,7 @@ const data = {
                                 <li style="margin-bottom:10px;"><i class="fa-solid fa-circle-check" style="color:#4aa147; margin-right:8px;" aria-hidden="true"></i>Consulte el calendario académico y anote las fechas límite de los trámites.</li>
                                 <li style="margin-bottom:10px;"><i class="fa-solid fa-circle-check" style="color:#4aa147; margin-right:8px;" aria-hidden="true"></i>Organice en su agenda las horas de clase y las horas de estudio extraclase.</li>
                                 <li style="margin-bottom:10px;"><i class="fa-solid fa-circle-check" style="color:#4aa147; margin-right:8px;" aria-hidden="true"></i>Lea los documentos oficiales: Reglamento Académico, Manifiesto sobre el uso de Inteligencia Artificial y Código de Ética.</li>
+                                <li style="margin-bottom:10px;"><i class="fa-solid fa-circle-check" style="color:#4aa147; margin-right:8px;" aria-hidden="true"></i>Conozca los servicios de Bienestar Estudiantil y los clubes, como el Estudiadero.</li>
                             </ul>
                             `,
                             image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Bienvenida/imgs/checklist.png',
@@ -648,7 +836,7 @@ const data = {
                             <ul>
                                 <li>Preséntese con sus compañeros y forme grupos de estudio.</li>
                                 <li>Consulte a sus docentes cuando lo necesite, por los canales oficiales.</li>
-                                <li>Participe en las actividades de vida estudiantil de la Universidad.</li>
+                                <li>Participe en los clubes y en las actividades de vida estudiantil (pestaña Servicios).</li>
                             </ul>
                             <p class="nota">
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
