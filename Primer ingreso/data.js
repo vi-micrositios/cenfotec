@@ -2,7 +2,7 @@ const data = {
     // Pantalla de bienvenida
     welcome: {
         title: 'Le damos la bienvenida <br> a la Universidad CENFOTEC',
-        image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Bienvenida/imgs/bienvenida.png',
+        image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Primer%20ingreso/imgs/bienvenida.png',
         description: 'Usted inicia una etapa en la que es protagonista de su aprendizaje. Esta presentación reúne lo que necesita saber desde el primer día: los servicios y las herramientas a su disposición, las normas académicas, el uso responsable de la inteligencia artificial, los principios éticos de la Universidad y algunas claves para tener éxito.',
         instruction: 'Seleccione cada pestaña para acceder a la información'
     },
@@ -21,14 +21,16 @@ const data = {
                     steps: [
                         {
                             title: 'Una frase para comenzar',
-                            content: `<blockquote style="margin:6px 0 22px; padding:24px 28px; background:#f5f8fc; border-left:6px solid #c81f66; border-radius:12px; color:#164a98; font-size:1.7rem; line-height:1.4; font-weight:700;">
+                            content: `<blockquote style="margin:6px 0 18px; padding:24px 28px; background:#f5f8fc; border-left:6px solid #c81f66; border-radius:12px; color:#164a98; font-size:1.7rem; line-height:1.4; font-weight:700;">
                             «La mejor manera de predecir el futuro es inventarlo».
                             <span style="display:block; margin-top:14px; font-size:1rem; font-weight:500; color:#5f5e59;">Alan Kay, científico de la computación</span>
                             </blockquote>
                             <p>Kay lo dijo en 1971 en Xerox PARC, el centro de investigación donde su equipo trabajaba en una computadora verdaderamente personal.</p>
-                            <p><strong>Para conversar:</strong> ¿qué le gustaría inventar o mejorar con lo que aprenderá en la Universidad?</p>
+                            <p class="nota">
+                            <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
+                            ¿qué le gustaría inventar o mejorar con lo que aprenderá en la Universidad?</p>
                             `,
-                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Bienvenida/imgs/futuro.png',
+                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Primer%20ingreso/imgs/futuro.png',
                             imageAlt: 'Persona que imagina el futuro rodeada de tecnología',
                             nextButton: 'Siguiente: Rompamos el hielo'
                         },
@@ -40,30 +42,8 @@ const data = {
                                 <li>La carrera o el programa que inicia.</li>
                                 <li>Algo que le gustaría crear o lograr con lo que aprenda aquí.</li>
                             </ol>
-                            <p class="nota">
-                            <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
-                            Escuche con atención: sus compañeros de hoy serán su red de apoyo durante la carrera y, más adelante, en su vida profesional.</p>
+                            
                             `
-                        }
-                    ]
-                },
-                {
-                    id: 'bv-etapa',
-                    label: 'Una nueva etapa',
-                    steps: [
-                        {
-                            title: 'Lo que encontrará en esta presentación',
-                            content: `<p>Esta presentación reúne la información clave para empezar con buen pie en la Universidad CENFOTEC:</p>
-                            <ul>
-                                <li><strong>Servicios:</strong> dónde están sus cursos, cómo comunicarse y dónde encontrar apoyo.</li>
-                                <li><strong>Normas académicas:</strong> asistencia, evaluación, apelaciones y trámites.</li>
-                                <li><strong>Inteligencia artificial:</strong> cómo usarla de forma responsable.</li>
-                                <li><strong>Ética e integridad:</strong> los principios que guían la vida universitaria.</li>
-                                <li><strong>Claves para el éxito:</strong> hábitos que marcan la diferencia desde la primera semana.</li>
-                            </ul>
-                            `,
-                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Bienvenida/imgs/nuevaEtapa.png',
-                            imageAlt: 'Estudiante que inicia su vida universitaria'
                         }
                     ]
                 },
@@ -129,7 +109,7 @@ const data = {
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
                             Ingrese a Moodle varias veces por semana. Una actividad que no se entrega en la fecha programada obtiene una nota de 0 (art. 21.g).</p>
                             `,
-                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Bienvenida/imgs/moodle.png',
+                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Primer%20ingreso/imgs/moodle.png',
                             imageAlt: 'Estudiante que revisa su aula virtual en una computadora portátil'
                         }
                     ]
@@ -144,7 +124,6 @@ const data = {
                             <p>Un correo claro se responde más rápido:</p>
                             <ol>
                                 <li><strong>Asunto:</strong> código del curso, grupo y tema. Por ejemplo: <em>[código del curso], grupo 2: justificación de ausencia del 14 de enero</em>.</li>
-                                <li><strong>Saludo</strong> formal.</li>
                                 <li><strong>Mensaje breve</strong> con la información necesaria y, si corresponde, los documentos adjuntos.</li>
                                 <li><strong>Despedida</strong> con su nombre completo.</li>
                             </ol>
@@ -152,7 +131,7 @@ const data = {
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
                             Revise su correo institucional con frecuencia para no perderse avisos importantes de sus cursos.</p>
                             `,
-                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Bienvenida/imgs/correo.png',
+                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Primer%20ingreso/imgs/correo.png',
                             imageAlt: 'Persona que escribe un correo electrónico en su computadora'
                         }
                     ]
@@ -175,7 +154,7 @@ const data = {
                             Para consultas, escriba a <a href="mailto:bienestarestudiantil@ucenfotec.ac.cr">bienestarestudiantil@ucenfotec.ac.cr</a> o por WhatsApp al +506 6000-8054.</p>
                             <p><a href="https://ucenfotec.ac.cr/bienestar-estudiantil/" target="_blank" rel="noopener">Ver los servicios de Bienestar Estudiantil <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a></p>
                             `,
-                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Bienvenida/imgs/bienestar.png',
+                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Primer%20ingreso/imgs/bienestar.png',
                             imageAlt: 'Estudiante que conversa con una persona orientadora'
                         }
                     ]
@@ -247,7 +226,7 @@ const data = {
                             <p>Para participar, complete el formulario de clubes que aparece en el Centro de Asistencia.</p>
                             <p><a href="https://centrodeasistencia.ucenfotec.ac.cr/portal/es/kb/articles/qu%C3%A9-son-los-clubes-universitarios" target="_blank" rel="noopener">Ver los clubes y el formulario de inscripción <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a></p>
                             `,
-                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Bienvenida/imgs/clubes.png',
+                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Primer%20ingreso/imgs/clubes.png',
                             imageAlt: 'Estudiantes que participan en las actividades de un club universitario'
                         }
                     ]
@@ -475,7 +454,7 @@ const data = {
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
                             Cada curso suma a su promedio: la Mención de Honor se construye desde el primer cuatrimestre.</p>
                             `,
-                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Bienvenida/imgs/graduacion.png',
+                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Primer%20ingreso/imgs/graduacion.png',
                             imageAlt: 'Birrete y título de graduación'
                         }
                     ]
@@ -650,7 +629,7 @@ const data = {
                             <i class="fa-solid fa-triangle-exclamation" style="color: #c81f66;" aria-hidden="true"></i>
                             Usar IA no le exime de la integridad académica: usted es responsable de todo lo que entrega y debe comunicar con veracidad cómo lo elaboró.</p>
                             `,
-                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Bienvenida/imgs/ia.png',
+                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Primer%20ingreso/imgs/ia.png',
                             imageAlt: 'Estudiante que trabaja con un asistente de inteligencia artificial'
                         }
                     ]
@@ -763,7 +742,7 @@ const data = {
                             <i class="fa-solid fa-triangle-exclamation" style="color: #c81f66;" aria-hidden="true"></i>
                             Estar vinculado a un proceso disciplinario impide optar por el título (art. 32), y una sanción disciplinaria impide obtener la Mención de Honor (art. 34).</p>
                             `,
-                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Bienvenida/imgs/integridad.png',
+                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Primer%20ingreso/imgs/integridad.png',
                             imageAlt: 'Escudo que representa la integridad académica'
                         }
                     ]
@@ -786,7 +765,7 @@ const data = {
                             content: `<p>Cada tema se construye sobre los anteriores. Una duda que no se resuelve a tiempo se convierte en un obstáculo para lo que viene.</p>
                             <p><strong>Aclare sus dudas a tiempo.</strong> Pregunte en clase en cuanto surjan y, si algo sigue sin quedarle claro, consulte a su docente por los canales oficiales. Las clases avanzan según el cronograma del programa: no deje que las dudas se acumulen hasta llegar a la semana 8 con temas pendientes de la semana 3.</p>
                             `,
-                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Bienvenida/imgs/acumulativo.png',
+                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Primer%20ingreso/imgs/acumulativo.png',
                             imageAlt: 'Bloques apilados que representan conocimientos que se construyen uno sobre otro',
                             nextButton: 'Siguiente: Practique fuera de clase'
                         },
@@ -821,7 +800,7 @@ const data = {
                                 <li style="margin-bottom:10px;"><i class="fa-solid fa-circle-check" style="color:#4aa147; margin-right:8px;" aria-hidden="true"></i>Conozca los servicios de Bienestar Estudiantil y los clubes, como el Estudiadero.</li>
                             </ul>
                             `,
-                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Bienvenida/imgs/checklist.png',
+                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Primer%20ingreso/imgs/checklist.png',
                             imageAlt: 'Lista de tareas con casillas marcadas'
                         }
                     ]
@@ -849,7 +828,7 @@ const data = {
                             content: `<p>Le damos nuevamente la bienvenida a la Universidad CENFOTEC. Este es el inicio de su formación profesional, y cada curso es un paso hacia su meta.</p>
                             <p><strong>¿Tiene alguna pregunta?</strong> Este es el momento de hacerla.</p>
                             `,
-                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Bienvenida/imgs/exito.png',
+                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Primer%20ingreso/imgs/exito.png',
                             imageAlt: 'Estudiantes que celebran el inicio de su vida universitaria'
                         }
                     ]
