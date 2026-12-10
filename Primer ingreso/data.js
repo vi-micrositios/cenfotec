@@ -90,7 +90,7 @@ const data = {
                             title: 'Todo su curso en un solo lugar',
                             content: `<p>Moodle es la plataforma donde encontrará cada uno de sus cursos. Ahí está el <strong>programa del curso</strong>, disponible durante todo el periodo (Reglamento Académico, art. 19), y, según el curso:</p>
                             <ul>
-                                <li>enlace de las sesioesn sincrónicas;</li>
+                                <li>enlace de las sesiones sincrónicas;</li>
                                 <li>los materiales y las actividades de cada semana;</li>
                                 <li>las <strong>entregas</strong> de las evaluaciones, con su fecha límite;</li>
                                 <li>sus <strong>calificaciones parciales</strong>.</li>
@@ -295,28 +295,28 @@ const data = {
                             <div style="overflow-x:auto; border:1px solid #9cc8ff; border-radius:14px; box-shadow:0 6px 20px rgba(0,110,174,.12);">
                             <table style="width:100%; border-collapse:collapse; font-family:Arial, sans-serif;">
                             <thead>
-                            <tr>
+                                <tr>
                                 <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Cifra</th>
                                 <th style="padding:14px 12px; background:#2b93d1; color:#fff; text-align:left;">Qué significa</th>
-                            </tr>
+                                </tr>
                             </thead>
                             <tbody>
-                            <tr>
+                                <tr>
                                 <td style="padding:13px 12px; border-bottom:1px solid #dceeff; white-space:nowrap;"><strong>85 %</strong></td>
                                 <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Asistencia mínima a las clases del curso. Por debajo, se reprueba el curso por ausencias (art. 22.c).</td>
-                            </tr>
-                            <tr style="background:#f3f9ff;">
+                                </tr>
+                                <tr style="background:#f3f9ff;">
                                 <td style="padding:13px 12px; border-bottom:1px solid #dceeff; white-space:nowrap;"><strong>75 %</strong></td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Tiempo mínimo de permanencia en cada clase. Si permanece menos, se considera ausencia (art. 22.b).</td>
-                            </tr>
-                            <tr>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Tiempo mínimo de permanencia en cada clase. Si permanece menos del 75 %, se considera ausencia (art. 22.b).</td>
+                                </tr>
+                                <tr>
                                 <td style="padding:13px 12px; border-bottom:1px solid #dceeff; white-space:nowrap;"><strong>15 %</strong></td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Máximo de clases que puede justificar (art. 22.d).</td>
-                            </tr>
-                            <tr style="background:#f3f9ff;">
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Máximo de clases que puede justificar (art. 22.d). No amplía el límite total: las ausencias totales, justificadas o no, no pueden superar el 15 %.</td>
+                                </tr>
+                                <tr style="background:#f3f9ff;">
                                 <td style="padding:13px 12px; white-space:nowrap;"><strong>7 días naturales</strong></td>
                                 <td style="padding:13px 12px;">Plazo para presentar la justificación a su docente, por correo institucional (art. 22.d).</td>
-                            </tr>
+                                </tr>
                             </tbody>
                             </table>
                             </div>
