@@ -777,7 +777,7 @@ const data = {
                             <ul>
                                 <li>Preséntese con sus compañeros y forme grupos de estudio.</li>
                                 <li>Consulte a sus docentes cuando lo necesite, por los canales oficiales.</li>
-                                <li>Participe en los clubes y en las actividades de vida estudiantil (pestaña Servicios).</li>
+                                <li>Participe en los clubes y en las actividades de vida estudiantil.</li>
                             </ul>
                             <p class="nota">
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
