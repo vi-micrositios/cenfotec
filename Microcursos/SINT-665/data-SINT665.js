@@ -256,8 +256,6 @@ const data = {
                             </table>
                             </div>
                             `,
-                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Microcursos/SINT-665/imgs/entornoDesarrollo.png',
-                            imageAlt: '',
                             nextButton: 'Siguiente: Primeros pasos en Google Colab'
                         },
                         {
