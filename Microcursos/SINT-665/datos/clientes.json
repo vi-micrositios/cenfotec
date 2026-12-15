@@ -1,0 +1,2162 @@
+[
+ {
+  "id_cliente": 1001,
+  "cliente": "Ana Castro",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1002,
+  "cliente": "María Castro",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1003,
+  "cliente": "Óptica Tres Ríos",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1004,
+  "cliente": "Farmacia Monteverde",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1005,
+  "cliente": "Colegio El Roble",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "Limón",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1006,
+  "cliente": "Sofía Salas",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1007,
+  "cliente": "Repuestos La Colina",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Limón",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1008,
+  "cliente": "Electrónica San Martín",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1009,
+  "cliente": "Ferretería Orosi",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Guanacaste",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1010,
+  "cliente": "Farmacia Arenal",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1011,
+  "cliente": "Repuestos La Esquina",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1012,
+  "cliente": "Colegio La Central",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "Limón",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1013,
+  "cliente": "Colegio Tres Ríos",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1014,
+  "cliente": "Colegio Monteverde",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "Heredia",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1015,
+  "cliente": "Ana Quesada",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1016,
+  "cliente": "Diego Quesada",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1017,
+  "cliente": "Laura Araya",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1018,
+  "cliente": "Librería La Esquina",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1019,
+  "cliente": "Panadería La Central",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1020,
+  "cliente": "Farmacia El Roble",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1021,
+  "cliente": "Librería Tres Ríos",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Heredia",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1022,
+  "cliente": "Electrónica La Esquina",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1023,
+  "cliente": "Diego Chaves",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Heredia",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1024,
+  "cliente": "Clínica Tres Ríos",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1025,
+  "cliente": "José Rojas",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Limón",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1026,
+  "cliente": "Sofía Araya",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1027,
+  "cliente": "Florería La Esquina",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1028,
+  "cliente": "Librería La Colina",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Heredia",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1029,
+  "cliente": "Sofía Quesada",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1030,
+  "cliente": "María Jiménez",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Heredia",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1031,
+  "cliente": "Ferretería El Roble",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1032,
+  "cliente": "Colegio Irazú",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1033,
+  "cliente": "Florería Las Brisas",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1034,
+  "cliente": "María Salas",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Heredia",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1035,
+  "cliente": "Electrónica Orosi",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1036,
+  "cliente": "Repuestos Arenal",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1037,
+  "cliente": "Luis Chaves",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Limón",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1038,
+  "cliente": "Vivero Arenal",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1039,
+  "cliente": "Electrónica Torres",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1040,
+  "cliente": "Óptica La Colina",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1041,
+  "cliente": "Panadería La Colina",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1042,
+  "cliente": "Colegio Los Ángeles",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1043,
+  "cliente": "Colegio La Esquina",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1044,
+  "cliente": "Carmen Solano",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1045,
+  "cliente": "Sofía Vargas",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1046,
+  "cliente": "Andrés Salas",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Heredia",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1047,
+  "cliente": "Clínica Monteverde",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1048,
+  "cliente": "Farmacia La Esquina",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Puntarenas",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1049,
+  "cliente": "Colegio Del Valle",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1050,
+  "cliente": "Laura Jiménez",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Guanacaste",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1051,
+  "cliente": "Óptica Orosi",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1052,
+  "cliente": "Ferretería La Central",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1053,
+  "cliente": "Vivero San Martín",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1054,
+  "cliente": "Sofía Mora",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1055,
+  "cliente": "Ferretería Monteverde",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1056,
+  "cliente": "Vivero Orosi",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Puntarenas",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1057,
+  "cliente": "Óptica Irazú",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Guanacaste",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1058,
+  "cliente": "Florería San Martín",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1059,
+  "cliente": "Vivero Tres Ríos",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Limón",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1060,
+  "cliente": "Panadería El Roble",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1061,
+  "cliente": "Óptica Torres",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1062,
+  "cliente": "Electrónica Tres Ríos",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1063,
+  "cliente": "Óptica La Esquina",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Limón",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1064,
+  "cliente": "Ferretería El Faro",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1065,
+  "cliente": "Sofía Jiménez",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Puntarenas",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1066,
+  "cliente": "Pablo Solano",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1067,
+  "cliente": "Vivero El Faro",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1068,
+  "cliente": "Colegio San Martín",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1069,
+  "cliente": "Elena Araya",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1070,
+  "cliente": "Carmen Jiménez",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1071,
+  "cliente": "María Quesada",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1072,
+  "cliente": "José Salas",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Limón",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1073,
+  "cliente": "Diego Araya",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1074,
+  "cliente": "Repuestos Tres Ríos",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1075,
+  "cliente": "Luis Jiménez",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1076,
+  "cliente": "Repuestos El Roble",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Limón",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1077,
+  "cliente": "Repuestos Del Valle",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1078,
+  "cliente": "María Mora",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Heredia",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1079,
+  "cliente": "Andrés Jiménez",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Guanacaste",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1080,
+  "cliente": "Laura Vargas",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1081,
+  "cliente": "Ana Chaves",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1082,
+  "cliente": "Elena Jiménez",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1083,
+  "cliente": "Diego Rojas",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1084,
+  "cliente": "Ferretería Tres Ríos",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1085,
+  "cliente": "José Castro",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Guanacaste",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1086,
+  "cliente": "Colegio Orosi",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1087,
+  "cliente": "Pablo Castro",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Heredia",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1088,
+  "cliente": "Andrés Castro",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Guanacaste",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1089,
+  "cliente": "Ferretería Del Valle",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Puntarenas",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1090,
+  "cliente": "Andrés Vargas",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Puntarenas",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1091,
+  "cliente": "Sofía Castro",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1092,
+  "cliente": "Panadería Monteverde",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1093,
+  "cliente": "Andrés Quesada",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Guanacaste",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1094,
+  "cliente": "Luis Rojas",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Guanacaste",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1095,
+  "cliente": "Ana Araya",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1096,
+  "cliente": "Clínica La Central",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1097,
+  "cliente": "Farmacia Del Valle",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1098,
+  "cliente": "José Solano",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Heredia",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1099,
+  "cliente": "Óptica La Central",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1100,
+  "cliente": "Clínica Las Brisas",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1101,
+  "cliente": "Electrónica Del Valle",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1102,
+  "cliente": "Colegio La Colina",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1103,
+  "cliente": "Pablo Salas",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1104,
+  "cliente": "Farmacia Las Brisas",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Puntarenas",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1105,
+  "cliente": "Florería Del Valle",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1106,
+  "cliente": "María Araya",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1107,
+  "cliente": "Farmacia Irazú",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Heredia",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1108,
+  "cliente": "Electrónica Irazú",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1109,
+  "cliente": "Óptica El Roble",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1110,
+  "cliente": "Óptica Las Brisas",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Guanacaste",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1111,
+  "cliente": "Librería Arenal",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1112,
+  "cliente": "Librería Monteverde",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1113,
+  "cliente": "Ana Salas",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1114,
+  "cliente": "Carmen Rojas",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Puntarenas",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1115,
+  "cliente": "Electrónica El Roble",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1116,
+  "cliente": "Panadería Tres Ríos",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Guanacaste",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1117,
+  "cliente": "Florería Arenal",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1118,
+  "cliente": "Colegio El Faro",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1119,
+  "cliente": "Florería Monteverde",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1120,
+  "cliente": "Sofía Solano",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Guanacaste",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1121,
+  "cliente": "Vivero La Central",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1122,
+  "cliente": "Colegio Las Brisas",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "Heredia",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1123,
+  "cliente": "Panadería Orosi",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Heredia",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1124,
+  "cliente": "José Quesada",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Puntarenas",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1125,
+  "cliente": "Electrónica Monteverde",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Heredia",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1126,
+  "cliente": "Librería El Faro",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1127,
+  "cliente": "Luis Vargas",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1128,
+  "cliente": "Ferretería San Martín",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1129,
+  "cliente": "Carmen Araya",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1130,
+  "cliente": "Carmen Chaves",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1131,
+  "cliente": "Librería Irazú",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1132,
+  "cliente": "Electrónica La Central",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1133,
+  "cliente": "Colegio Torres",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1134,
+  "cliente": "Luis Castro",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1135,
+  "cliente": "Colegio Arenal",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "Heredia",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1136,
+  "cliente": "Municipalidad 1",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "Limón",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1137,
+  "cliente": "Vivero Los Ángeles",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1138,
+  "cliente": "Farmacia San Martín",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1139,
+  "cliente": "Óptica San Martín",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1140,
+  "cliente": "Municipalidad 2",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1141,
+  "cliente": "Municipalidad 3",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1142,
+  "cliente": "Elena Salas",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1143,
+  "cliente": "Librería San Martín",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1144,
+  "cliente": "Clínica El Faro",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Heredia",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1145,
+  "cliente": "Ana Solano",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Guanacaste",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1146,
+  "cliente": "Óptica Los Ángeles",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Limón",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1147,
+  "cliente": "Farmacia Torres",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1148,
+  "cliente": "Pablo Chaves",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1149,
+  "cliente": "Municipalidad 4",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "Guanacaste",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1150,
+  "cliente": "Panadería Las Brisas",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1151,
+  "cliente": "Municipalidad 5",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1152,
+  "cliente": "Farmacia Orosi",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Guanacaste",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1153,
+  "cliente": "Panadería Los Ángeles",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1154,
+  "cliente": "Ana Jiménez",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1155,
+  "cliente": "Vivero Torres",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1156,
+  "cliente": "Elena Castro",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1157,
+  "cliente": "Laura Quesada",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1158,
+  "cliente": "Florería La Colina",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1159,
+  "cliente": "Municipalidad 6",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1160,
+  "cliente": "José Jiménez",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1161,
+  "cliente": "Florería La Central",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Puntarenas",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1162,
+  "cliente": "Florería Torres",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1163,
+  "cliente": "Óptica Monteverde",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1164,
+  "cliente": "Clínica Orosi",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Limón",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1165,
+  "cliente": "Elena Quesada",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Heredia",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1166,
+  "cliente": "Elena Mora",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1167,
+  "cliente": "Vivero Irazú",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1168,
+  "cliente": "Elena Vargas",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Guanacaste",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1169,
+  "cliente": "Farmacia Tres Ríos",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1170,
+  "cliente": "Pablo Araya",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1171,
+  "cliente": "Repuestos Torres",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1172,
+  "cliente": "Librería Orosi",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Limón",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1173,
+  "cliente": "Municipalidad 7",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1174,
+  "cliente": "Municipalidad 8",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "Puntarenas",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1175,
+  "cliente": "Panadería Irazú",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1176,
+  "cliente": "Carmen Vargas",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1177,
+  "cliente": "Óptica Del Valle",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1178,
+  "cliente": "Municipalidad 9",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1179,
+  "cliente": "Farmacia El Faro",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1180,
+  "cliente": "Municipalidad 10",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1181,
+  "cliente": "Clínica La Colina",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1182,
+  "cliente": "Vivero Las Brisas",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1183,
+  "cliente": "Librería Torres",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1184,
+  "cliente": "Electrónica La Colina",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1185,
+  "cliente": "Electrónica Las Brisas",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1186,
+  "cliente": "Clínica San Martín",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1187,
+  "cliente": "Laura Solano",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1188,
+  "cliente": "Diego Mora",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1189,
+  "cliente": "Florería Los Ángeles",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1190,
+  "cliente": "Ferretería Torres",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1191,
+  "cliente": "Carlos Quesada",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1192,
+  "cliente": "Florería Orosi",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Guanacaste",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1193,
+  "cliente": "Pablo Vargas",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Limón",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1194,
+  "cliente": "Electrónica El Faro",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1195,
+  "cliente": "José Vargas",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1196,
+  "cliente": "Vivero Del Valle",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1197,
+  "cliente": "María Chaves",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Limón",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1198,
+  "cliente": "Municipalidad 11",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1199,
+  "cliente": "Repuestos Irazú",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1200,
+  "cliente": "Clínica Irazú",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1201,
+  "cliente": "Florería El Roble",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1202,
+  "cliente": "Vivero Monteverde",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Heredia",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1203,
+  "cliente": "Farmacia La Colina",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Limón",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1204,
+  "cliente": "Pablo Mora",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1205,
+  "cliente": "Repuestos San Martín",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1206,
+  "cliente": "Ferretería Los Ángeles",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1207,
+  "cliente": "Luis Quesada",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Heredia",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1208,
+  "cliente": "Municipalidad 12",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1209,
+  "cliente": "Andrés Mora",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1210,
+  "cliente": "Diego Castro",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Limón",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1211,
+  "cliente": "Florería El Faro",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1212,
+  "cliente": "Carmen Mora",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1213,
+  "cliente": "Laura Mora",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Limón",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1214,
+  "cliente": "Vivero La Colina",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1215,
+  "cliente": "Clínica Arenal",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Puntarenas",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1216,
+  "cliente": "Vivero El Roble",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1217,
+  "cliente": "Ferretería La Esquina",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1218,
+  "cliente": "Farmacia La Central",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1219,
+  "cliente": "Municipalidad 13",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1220,
+  "cliente": "María Solano",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Heredia",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1221,
+  "cliente": "Electrónica Los Ángeles",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1222,
+  "cliente": "Clínica Torres",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Heredia",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1223,
+  "cliente": "Municipalidad 14",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1224,
+  "cliente": "Panadería Torres",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1225,
+  "cliente": "Ferretería Irazú",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1226,
+  "cliente": "Pablo Jiménez",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1227,
+  "cliente": "Municipalidad 15",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "Alajuela",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1228,
+  "cliente": "Laura Chaves",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1229,
+  "cliente": "Diego Jiménez",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Guanacaste",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1230,
+  "cliente": "Pablo Quesada",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1231,
+  "cliente": "Ferretería La Colina",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Puntarenas",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1232,
+  "cliente": "Repuestos El Faro",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Heredia",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1233,
+  "cliente": "Diego Vargas",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Guanacaste",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1234,
+  "cliente": "Vivero La Esquina",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1235,
+  "cliente": "Carlos Vargas",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Guanacaste",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1236,
+  "cliente": "Luis Solano",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "teléfono"
+  }
+ },
+ {
+  "id_cliente": 1237,
+  "cliente": "Óptica Arenal",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "Guanacaste",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1238,
+  "cliente": "Municipalidad 16",
+  "tipo": "Institución",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "WhatsApp"
+  }
+ },
+ {
+  "id_cliente": 1239,
+  "cliente": "Farmacia Los Ángeles",
+  "tipo": "Comercio",
+  "contacto": {
+   "provincia": "San José",
+   "canal": "correo"
+  }
+ },
+ {
+  "id_cliente": 1240,
+  "cliente": "María Vargas",
+  "tipo": "Persona",
+  "contacto": {
+   "provincia": "Cartago",
+   "canal": "teléfono"
+  }
+ }
+]

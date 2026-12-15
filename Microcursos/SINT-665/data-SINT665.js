@@ -1,10 +1,9 @@
-
 const data = {
     // Pantalla de bienvenida
     welcome: {
         title: 'SINT-665 <br> Ciencia de Datos con Python',
         image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Microcursos/SINT-665/imgs/logo.png',
-        description: 'La ciencia de datos combina estadística, programación y conocimiento del negocio para convertir datos en decisiones. En el curso se aprende a recopilar, limpiar y explorar datos con Python, a consultarlos en bases de datos SQL, a construir modelos predictivos básicos y a comunicar los hallazgos con reportes visuales. Cada tema incluye ejercicios.',
+        description: 'La ciencia de datos combina estadística, programación y conocimiento del negocio para convertir datos en decisiones. En el curso se aprende a recopilar, limpiar y explorar datos con Python, a consultarlos en bases de datos SQL, a construir modelos predictivos básicos y a comunicar los hallazgos con reportes visuales. Cada tema tiene un cuaderno de Google Colab con ejemplos y ejercicios.',
         instruction: 'Seleccione cada pestaña para acceder a la información'
     },
     // Temas, subtemas y pasos
@@ -41,7 +40,7 @@ const data = {
                             <tr style="background:#f3f9ff;">
                                 <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Programación</td>
                                 <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Obtener, limpiar y procesar los datos de forma repetible.</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Un script que lee los envíos de todo un año y corrige sus errores.</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Un cuaderno que lee los envíos de todo un año y corrige sus errores.</td>
                             </tr>
                             <tr>
                                 <td style="padding:13px 12px;">Conocimiento del área</td>
@@ -81,8 +80,6 @@ const data = {
                             </table>
                             </div>
                             `,
-                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Microcursos/SINT-665/imgs/cienciaDatos.png',
-                            imageAlt: '',
                             nextButton: 'Siguiente: Flujo de trabajo típico'
                         },
                         {
@@ -202,74 +199,60 @@ const data = {
                 },
                 {
                     id: 't1-entorno',
-                    label: 'Configuración del entorno',
+                    label: 'Configuración del entorno: Jupyter, Colab y librerías esenciales',
                     steps: [
                         {
-                            title: '¿Qué se necesita en el curso?',
-                            content: `<p>En el curso se trabaja con <strong>Python 3.10</strong> instalado en la computadora y con <strong>Visual Studio Code (VSC)</strong> como editor. El código se escribe en <strong>scripts</strong>, que son archivos con extensión <code>.py</code>.</p>
+                            title: 'Jupyter: cuadernos interactivos',
+                            content: `<p><strong>Jupyter</strong> es un proyecto de acceso libre y gratuito que creó el <strong>cuaderno</strong> (notebook): un documento con extensión <code>.ipynb</code> que reúne texto, código, resultados y gráficos. Es el formato más usado en ciencia de datos porque el análisis y su explicación quedan juntos.</p>
                             <div style="overflow-x:auto; margin-top:14px; border:1px solid #9cc8ff; border-radius:14px; box-shadow:0 6px 20px rgba(0,110,174,.12);">
                             <table style="width:100%; margin:0; border-collapse:collapse; font-family:Arial, sans-serif;">
                             <thead>
                             <tr>
-                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Elemento</th>
+                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Parte del cuaderno</th>
                                 <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Para qué sirve</th>
                             </tr>
                             </thead>
                             <tbody>
                             <tr>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Python 3.10</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">El lenguaje y su intérprete, que ejecuta el código.</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Celda de código</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Contiene código de Python. Al ejecutarla, el resultado aparece debajo.</td>
                             </tr>
                             <tr style="background:#f3f9ff;">
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Visual Studio Code</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">El editor donde se escriben y ejecutan los scripts.</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Celda de texto</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Contiene títulos, explicaciones y conclusiones, escritos con Markdown.</td>
                             </tr>
                             <tr>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Extensión Python (Microsoft)</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Agrega a VSC la ejecución de Python, la detección de errores y la selección del entorno.</td>
-                            </tr>
-                            <tr style="background:#f3f9ff;">
-                                <td style="padding:13px 12px;">Entorno virtual</td>
-                                <td style="padding:13px 12px;">Carpeta del proyecto con su propia copia de Python y de las bibliotecas.</td>
+                                <td style="padding:13px 12px;">Entorno de ejecución (kernel)</td>
+                                <td style="padding:13px 12px;">Es el Python que ejecuta las celdas y recuerda las variables creadas.</td>
                             </tr>
                             </tbody>
                             </table>
                             </div>
-                            <p>Estas son las bibliotecas esenciales del curso:</p>
+                            <p>Un cuaderno se puede abrir con distintas herramientas:</p>
                             <div style="overflow-x:auto; margin-top:14px; border:1px solid #9cc8ff; border-radius:14px; box-shadow:0 6px 20px rgba(0,110,174,.12);">
                             <table style="width:100%; margin:0; border-collapse:collapse; font-family:Arial, sans-serif;">
                             <thead>
                             <tr>
-                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Biblioteca</th>
-                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Para qué se usa</th>
-                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Tema</th>
+                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Herramienta</th>
+                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Dónde se ejecuta</th>
+                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Características</th>
                             </tr>
                             </thead>
                             <tbody>
                             <tr>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">NumPy</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Cálculo numérico con arreglos.</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">1</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><strong>Google Colab</strong></td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">En servidores de Google, desde el navegador</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">No hay que instalar nada. Se guarda en Google Drive y se comparte con un enlace. <strong>Es la herramienta del curso.</strong></td>
                             </tr>
                             <tr style="background:#f3f9ff;">
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Pandas (con openpyxl)</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Leer, limpiar y resumir tablas. openpyxl permite leer Excel.</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">2</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Jupyter Notebook o JupyterLab</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">En la computadora, desde el navegador</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Funciona sin internet, pero hay que instalar Python y las librerías.</td>
                             </tr>
                             <tr>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">SQLAlchemy (y sqlite3, incluida en Python)</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Conectarse a bases de datos SQL.</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">3</td>
-                            </tr>
-                            <tr style="background:#f3f9ff;">
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">scikit-learn (instala también SciPy)</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Modelos de Machine Learning y pruebas estadísticas.</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">4</td>
-                            </tr>
-                            <tr>
-                                <td style="padding:13px 12px;">Matplotlib y Seaborn</td>
-                                <td style="padding:13px 12px;">Gráficos.</td>
-                                <td style="padding:13px 12px;">5</td>
+                                <td style="padding:13px 12px;">Visual Studio Code</td>
+                                <td style="padding:13px 12px;">En la computadora</td>
+                                <td style="padding:13px 12px;">Abre los mismos cuadernos con la extensión Jupyter.</td>
                             </tr>
                             </tbody>
                             </table>
@@ -277,84 +260,256 @@ const data = {
                             `,
                             image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Microcursos/SINT-665/imgs/entornoDesarrollo.png',
                             imageAlt: '',
-                            nextButton: 'Siguiente: Instalar Python 3.10 y Visual Studio Code'
+                            nextButton: 'Siguiente: Primeros pasos en Google Colab'
                         },
                         {
-                            title: 'Instalar Python 3.10 y Visual Studio Code',
+                            title: 'Primeros pasos en Google Colab',
                             content: `<ol>
-                                <li>Abrir <a href="https://www.python.org/downloads/release/python-31011/" target="_blank" rel="noopener">python.org: Python 3.10.11</a> y descargar el instalador que aparece al final de la página, en <em>Files</em>: <em>Windows installer (64-bit)</em> o <em>macOS 64-bit universal2 installer</em>.</li>
-                                <li>En Windows, marcar la casilla <strong>Add python.exe to PATH</strong> antes de presionar <em>Install Now</em>.</li>
-                                <li>Descargar Visual Studio Code desde <a href="https://code.visualstudio.com" target="_blank" rel="noopener">code.visualstudio.com</a> e instalarlo.</li>
-                                <li>En VSC, abrir el panel de <strong>Extensiones</strong> (Ctrl + Shift + X) e instalar la extensión <strong>Python</strong> de Microsoft.</li>
-                                <li>Abrir una terminal y verificar la versión instalada:</li>
+                                <li>Entrar a <a href="https://colab.research.google.com" target="_blank" rel="noopener">colab.research.google.com</a> con su cuenta de Google.</li>
+                                <li>Crear un cuaderno desde el menú <em>Archivo</em> y cambiarle el nombre en la parte superior.</li>
+                                <li>Escribir este código en la primera celda y presionar <strong>Shift + Enter</strong>:</li>
                             </ol>
                             <pre class="codigo">
-# Windows
-py -3.10 --version
-
-# macOS y Linux
-python3.10 --version
+nombre = "Ciencia de datos"
+print("Hola,", nombre)
 </pre>
-                            <p>La terminal debe responder <code>Python 3.10.11</code>.</p>
+                            <p>La primera ejecución tarda unos segundos, mientras Colab se conecta a un servidor.</p>
+                            <div style="overflow-x:auto; margin-top:14px; border:1px solid #9cc8ff; border-radius:14px; box-shadow:0 6px 20px rgba(0,110,174,.12);">
+                            <table style="width:100%; margin:0; border-collapse:collapse; font-family:Arial, sans-serif;">
+                            <thead>
+                            <tr>
+                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Acción</th>
+                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Cómo</th>
+                            </tr>
+                            </thead>
+                            <tbody>
+                            <tr>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Ejecutar la celda y pasar a la siguiente</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><strong>Shift + Enter</strong></td>
+                            </tr>
+                            <tr style="background:#f3f9ff;">
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Ejecutar la celda sin avanzar</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><strong>Ctrl + Enter</strong></td>
+                            </tr>
+                            <tr>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Agregar una celda</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Botones <em>+ Código</em> y <em>+ Texto</em></td>
+                            </tr>
+                            <tr style="background:#f3f9ff;">
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Comentar o descomentar líneas</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><strong>Ctrl + /</strong></td>
+                            </tr>
+                            <tr>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Ver los archivos de la sesión</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Ícono de carpeta, en el panel izquierdo</td>
+                            </tr>
+                            <tr style="background:#f3f9ff;">
+                                <td style="padding:13px 12px;">Ejecutar todo el cuaderno</td>
+                                <td style="padding:13px 12px;">Menú <em>Entorno de ejecución → Ejecutar todo</em></td>
+                            </tr>
+                            </tbody>
+                            </table>
+                            </div>
+                            <p>En una celda de texto se da formato con símbolos: <code># Título</code>, <code>## Subtítulo</code>, <code>**negrita**</code> y <code>- elemento de lista</code>.</p>
                             <p class="nota">
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
-                            Se usa la 3.10.11 porque es la última versión 3.10 que tiene instalador para Windows y macOS. Las versiones 3.10 posteriores se publicaron solo como código fuente.</p>
-                            <p class="nota">
-                            <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
-                            Si ya tiene otra versión de Python, no es necesario desinstalarla. Pueden convivir: el entorno virtual del curso indica cuál se usa.</p>
+                            En un cuaderno, la última línea de una celda se muestra aunque no tenga <code>print()</code>. En el curso se usa <code>print()</code> para que el mismo código funcione también en un archivo <code>.py</code>.</p>
                             `,
-                            nextButton: 'Siguiente: Crear el proyecto e instalar las bibliotecas'
+                            nextButton: 'Siguiente: Cuadernos del curso'
                         },
                         {
-                            title: 'Crear el proyecto e instalar las bibliotecas',
-                            content: `<ol>
-                                <li>Crear una carpeta para el curso, por ejemplo <code>SINT-665</code>.</li>
-                                <li>En VSC, abrir esa carpeta con <em>Archivo → Abrir carpeta</em>.</li>
-                                <li>Abrir la terminal integrada con <em>Terminal → Nueva terminal</em>.</li>
-                                <li>Crear el entorno virtual <strong>con Python 3.10</strong>, activarlo e instalar las bibliotecas:</li>
-                            </ol>
-                            <pre class="codigo">
-# 1. Crear el entorno virtual
-py -3.10 -m venv .venv            # Windows
-python3.10 -m venv .venv          # macOS / Linux
-
-# 2. Activarlo
-.venv\\Scripts\\activate            # Windows
-source .venv/bin/activate         # macOS / Linux
-
-# 3. Instalar las bibliotecas
-python -m pip install numpy pandas openpyxl sqlalchemy scikit-learn matplotlib seaborn
-</pre>
-                            <ol start="5">
-                                <li>Presionar <strong>Ctrl + Shift + P</strong>, escribir <em>Python: Select Interpreter</em> y elegir el intérprete de <code>.venv</code>.</li>
+                            title: 'Cuadernos del curso',
+                            content: `<p>El micrositio y Colab se usan juntos: aquí se estudia el tema y en el cuaderno se ejecuta el código. Cada pestaña tiene su cuaderno, con los mismos títulos y en el mismo orden.</p>
+                            <div style="overflow-x:auto; margin-top:14px; border:1px solid #9cc8ff; border-radius:14px; box-shadow:0 6px 20px rgba(0,110,174,.12);">
+                            <table style="width:100%; margin:0; border-collapse:collapse; font-family:Arial, sans-serif;">
+                            <thead>
+                            <tr>
+                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">En el micrositio</th>
+                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">En el cuaderno de Colab</th>
+                            </tr>
+                            </thead>
+                            <tbody>
+                            <tr>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Explicaciones, tablas y resultados interpretados</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Los ejemplos, listos para ejecutar y modificar</td>
+                            </tr>
+                            <tr style="background:#f3f9ff;">
+                                <td style="padding:13px 12px;">Enunciado, pista y resultado esperado de cada ejercicio</td>
+                                <td style="padding:13px 12px;">Una celda vacía para resolver cada ejercicio</td>
+                            </tr>
+                            </tbody>
+                            </table>
+                            </div>
+                            <p>Abra el cuaderno del tema que va a estudiar:</p>
+                            <div style="overflow-x:auto; margin-top:14px; border:1px solid #9cc8ff; border-radius:14px; box-shadow:0 6px 20px rgba(0,110,174,.12);">
+                            <table style="width:100%; margin:0; border-collapse:collapse; font-family:Arial, sans-serif;">
+                            <thead>
+                            <tr>
+                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Tema</th>
+                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Cuaderno</th>
+                            </tr>
+                            </thead>
+                            <tbody>
+                            <tr>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">1. Ciencia de datos y Python</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><a href="https://colab.research.google.com/github/vi-micrositios/cenfotec/blob/main/Microcursos/SINT-665/cuadernos/Tema_1.ipynb" target="_blank" rel="noopener">Abrir Tema_1.ipynb en Colab</a></td>
+                            </tr>
+                            <tr style="background:#f3f9ff;">
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">2. Exploración con Pandas</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><a href="https://colab.research.google.com/github/vi-micrositios/cenfotec/blob/main/Microcursos/SINT-665/cuadernos/Tema_2.ipynb" target="_blank" rel="noopener">Abrir Tema_2.ipynb en Colab</a></td>
+                            </tr>
+                            <tr>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">3. Python y bases de datos SQL</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><a href="https://colab.research.google.com/github/vi-micrositios/cenfotec/blob/main/Microcursos/SINT-665/cuadernos/Tema_3.ipynb" target="_blank" rel="noopener">Abrir Tema_3.ipynb en Colab</a></td>
+                            </tr>
+                            <tr style="background:#f3f9ff;">
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">4. Estadística y modelado</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><a href="https://colab.research.google.com/github/vi-micrositios/cenfotec/blob/main/Microcursos/SINT-665/cuadernos/Tema_4.ipynb" target="_blank" rel="noopener">Abrir Tema_4.ipynb en Colab</a></td>
+                            </tr>
+                            <tr>
+                                <td style="padding:13px 12px;">5. Visualización de datos</td>
+                                <td style="padding:13px 12px;"><a href="https://colab.research.google.com/github/vi-micrositios/cenfotec/blob/main/Microcursos/SINT-665/cuadernos/Tema_5.ipynb" target="_blank" rel="noopener">Abrir Tema_5.ipynb en Colab</a></td>
+                            </tr>
+                            </tbody>
+                            </table>
+                            </div>
+                            <p><strong>Cómo trabajar en cada tema</strong></p>
+                            <ol>
+                                <li>Abrir el cuaderno y elegir <em>Archivo → Guardar una copia en Drive</em>. Los cambios se guardan solo en su copia.</li>
+                                <li>Ejecutar la primera celda, que carga los datos.</li>
+                                <li>Leer un paso en el micrositio, ejecutar ese ejemplo en el cuaderno y comparar el resultado.</li>
+                                <li>Cambiar algún valor del ejemplo y observar qué ocurre.</li>
+                                <li>Resolver los ejercicios y comparar con el resultado esperado.</li>
                             </ol>
                             <p class="nota">
                             <i class="fa-solid fa-triangle-exclamation" style="color: #c81f66;" aria-hidden="true"></i>
-                            Si la terminal de Windows no permite activar el entorno por la política de ejecución, ejecute primero <code>Set-ExecutionPolicy -Scope CurrentUser RemoteSigned</code> en PowerShell.</p>
-                            <p class="nota">
-                            <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
-                            Cuando el entorno está activo, la terminal muestra <code>(.venv)</code> al inicio de la línea. Si no aparece, las bibliotecas se instalarían fuera del proyecto.</p>
+                            Si trabaja sobre el cuaderno original y no sobre su copia, los cambios se pierden al cerrarlo.</p>
                             `,
-                            nextButton: 'Siguiente: Descargar los datos del curso'
+                            nextButton: 'Siguiente: Librerías esenciales'
                         },
                         {
-                            title: 'Descargar los datos del curso',
-                            content: `<ol>
-                                <li>Descargar el archivo <a href="https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Microcursos/SINT-665/datos.zip">datos.zip</a>.</li>
-                                <li>Descomprimirlo dentro de la carpeta <code>SINT-665</code>.</li>
-                                <li>Verificar que la carpeta del curso quede así:</li>
-                            </ol>
+                            title: 'Librerías esenciales',
+                            content: `<p>Una <strong>librería</strong> es un conjunto de herramientas ya programadas. Colab trae instaladas todas las del curso: solo hay que importarlas. Por convención, algunas se importan con un nombre corto.</p>
+                            <div style="overflow-x:auto; margin-top:14px; border:1px solid #9cc8ff; border-radius:14px; box-shadow:0 6px 20px rgba(0,110,174,.12);">
+                            <table style="width:100%; margin:0; border-collapse:collapse; font-family:Arial, sans-serif;">
+                            <thead>
+                            <tr>
+                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Librería</th>
+                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Para qué se usa</th>
+                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Cómo se importa</th>
+                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Tema</th>
+                            </tr>
+                            </thead>
+                            <tbody>
+                            <tr>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">NumPy</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Cálculo numérico con arreglos</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>import numpy as np</code></td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">1</td>
+                            </tr>
+                            <tr style="background:#f3f9ff;">
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Pandas</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Leer, limpiar y resumir tablas</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>import pandas as pd</code></td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">2</td>
+                            </tr>
+                            <tr>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">sqlite3 y SQLAlchemy</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Consultar bases de datos SQL</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>import sqlite3</code>, <code>import sqlalchemy</code></td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">3</td>
+                            </tr>
+                            <tr style="background:#f3f9ff;">
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">scikit-learn</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Modelos de Machine Learning</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>from sklearn... import ...</code></td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">4</td>
+                            </tr>
+                            <tr>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">SciPy</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Pruebas estadísticas</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>from scipy import stats</code></td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">4</td>
+                            </tr>
+                            <tr style="background:#f3f9ff;">
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Matplotlib</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Gráficos</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>import matplotlib.pyplot as plt</code></td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">5</td>
+                            </tr>
+                            <tr>
+                                <td style="padding:13px 12px;">Seaborn</td>
+                                <td style="padding:13px 12px;">Gráficos estadísticos</td>
+                                <td style="padding:13px 12px;"><code>import seaborn as sns</code></td>
+                                <td style="padding:13px 12px;">5</td>
+                            </tr>
+                            </tbody>
+                            </table>
+                            </div>
+                            <p>Este código muestra las versiones instaladas:</p>
                             <pre class="codigo">
-SINT-665/
-├── .venv/                  entorno virtual (lo crea Python)
-├── datos/                  archivos que se analizan
-│   ├── envios.csv
-│   ├── tarifas.xlsx
-│   ├── clientes.json
-│   ├── mensajeria.db
-│   └── ...
-├── salidas/                gráficos y reportes que generan los scripts
-└── verificar.py            un script .py por cada análisis
+import sys
+
+import matplotlib
+import numpy
+import pandas
+import seaborn
+import sklearn
+import sqlalchemy
+
+print("Python", sys.version.split()[0])
+for libreria in [numpy, pandas, sqlalchemy, sklearn, matplotlib, seaborn]:
+    print(libreria.__name__, libreria.__version__)
+</pre>
+                            <p>Si alguna vez necesita una librería que Colab no incluye, se instala desde una celda:</p>
+                            <pre class="codigo">
+%pip install nombre-de-la-libreria
+</pre>
+                            <p class="nota">
+                            <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
+                            Google actualiza las versiones de Colab cada cierto tiempo. Por eso un resultado puede verse un poco distinto al del micrositio: por ejemplo, una columna de texto aparece como <code>object</code> en Pandas 2 y como <code>str</code> en Pandas 3.</p>
+                            `,
+                            nextButton: 'Siguiente: Cargar los datos del curso'
+                        },
+                        {
+                            title: 'Cargar los datos del curso',
+                            content: `<p>Esta celda descarga los datos del curso y los descomprime en la carpeta <code>datos</code> de la sesión. Es la primera celda de todos los cuadernos.</p>
+                            <pre class="codigo">
+from pathlib import Path
+from urllib.request import urlretrieve
+from zipfile import ZipFile
+
+URL = ("https://raw.githubusercontent.com/vi-micrositios/cenfotec/"
+       "main/Microcursos/SINT-665/datos.zip")
+
+if not Path("datos").exists():
+    if not Path("datos.zip").exists():
+        urlretrieve(URL, "datos.zip")
+    with ZipFile("datos.zip") as archivo:
+        archivo.extractall()
+
+for ruta in sorted(Path("datos").iterdir()):
+    print(ruta.name)
+</pre>
+                            <p style="margin-top:14px; font-weight:600; color:#164a98;">Resultado</p>
+                            <pre class="codigo" style="background:#f3f9ff; color:#1f2d3d; border:1px solid #9cc8ff; margin-top:6px;">
+agua_limpia.csv
+alquileres.csv
+clientes.json
+clinica.db
+consumo_agua.csv
+envios.csv
+envios_limpios.csv
+mensajeria.db
+metas_clinica.csv
+penguins.csv
+tarifas.xlsx
+titanic.csv
+</pre>
+                            <p>Después, cualquier archivo se lee a partir de esa carpeta:</p>
+                            <pre class="codigo">
+DATOS = Path("datos")
+df = pd.read_csv(DATOS / "envios.csv")
 </pre>
                             <div style="overflow-x:auto; margin-top:14px; border:1px solid #9cc8ff; border-radius:14px; box-shadow:0 6px 20px rgba(0,110,174,.12);">
                             <table style="width:100%; margin:0; border-collapse:collapse; font-family:Arial, sans-serif;">
@@ -372,36 +527,41 @@ SINT-665/
                                 <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Ejemplos, tema 2</td>
                             </tr>
                             <tr style="background:#f3f9ff;">
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>envios_limpios.csv</code></td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Los mismos envíos, ya corregidos</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Ejemplos, temas 4 y 5</td>
+                            </tr>
+                            <tr>
                                 <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>tarifas.xlsx</code>, <code>clientes.json</code></td>
                                 <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Tarifas, metas y clientes de la misma empresa</td>
                                 <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Ejemplos, temas 2 y 3</td>
                             </tr>
-                            <tr>
+                            <tr style="background:#f3f9ff;">
                                 <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>mensajeria.db</code></td>
                                 <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Base de datos SQLite de la empresa</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Ejemplos, tema 3</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Ejemplos, temas 3 y 4</td>
                             </tr>
-                            <tr style="background:#f3f9ff;">
+                            <tr>
                                 <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>titanic.csv</code></td>
                                 <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Pasajeros del Titanic</td>
                                 <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Ejemplos, tema 4</td>
                             </tr>
-                            <tr>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>consumo_agua.csv</code></td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Lecturas de medidores de agua</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Ejercicios, tema 2</td>
-                            </tr>
                             <tr style="background:#f3f9ff;">
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>consumo_agua.csv</code>, <code>agua_limpia.csv</code></td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Lecturas de medidores de agua, originales y corregidas</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Ejercicios, temas 2 y 5</td>
+                            </tr>
+                            <tr>
                                 <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>clinica.db</code>, <code>metas_clinica.csv</code></td>
                                 <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Citas de una clínica</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Ejercicios, temas 3 y 5</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Ejercicios, temas 3, 4 y 5</td>
                             </tr>
-                            <tr>
+                            <tr style="background:#f3f9ff;">
                                 <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>alquileres.csv</code></td>
                                 <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Apartamentos en alquiler</td>
                                 <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Ejercicios, temas 4 y 5</td>
                             </tr>
-                            <tr style="background:#f3f9ff;">
+                            <tr>
                                 <td style="padding:13px 12px;"><code>penguins.csv</code></td>
                                 <td style="padding:13px 12px;">Medidas de pingüinos de tres especies</td>
                                 <td style="padding:13px 12px;">Ejercicios, temas 4 y 5</td>
@@ -409,116 +569,117 @@ SINT-665/
                             </tbody>
                             </table>
                             </div>
-                            `,
-                            nextButton: 'Siguiente: Verificar el entorno y ejecutar un script'
-                        },
-                        {
-                            title: 'Verificar el entorno y ejecutar un script',
-                            content: `<p>Cree el archivo <code>verificar.py</code> con este código. Comprueba la versión de Python, las bibliotecas y la carpeta de datos.</p>
-                            <pre class="codigo">
-import sys
-from pathlib import Path
-
-import matplotlib
-import numpy
-import pandas
-import seaborn
-import sklearn
-import sqlalchemy
-
-print("Python:", sys.version.split()[0])
-for biblioteca in [numpy, pandas, sqlalchemy, sklearn, matplotlib, seaborn]:
-    print(biblioteca.__name__, biblioteca.__version__)
-
-# Carpeta datos, ubicada junto al script
-DATOS = Path(__file__).parent / "datos"
-print("¿Existe la carpeta datos?", DATOS.exists())
-</pre>
-                            <div style="overflow-x:auto; margin-top:14px; border:1px solid #9cc8ff; border-radius:14px; box-shadow:0 6px 20px rgba(0,110,174,.12);">
-                            <table style="width:100%; margin:0; border-collapse:collapse; font-family:Arial, sans-serif;">
-                            <thead>
-                            <tr>
-                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Acción</th>
-                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Cómo</th>
-                            </tr>
-                            </thead>
-                            <tbody>
-                            <tr>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Ejecutar el script completo</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Botón <em>Run Python File</em> (triángulo), en la esquina superior derecha del editor.</td>
-                            </tr>
-                            <tr style="background:#f3f9ff;">
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Ejecutar desde la terminal</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>python verificar.py</code></td>
-                            </tr>
-                            <tr>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Ejecutar solo unas líneas</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Seleccionarlas y presionar <strong>Shift + Enter</strong>.</td>
-                            </tr>
-                            <tr style="background:#f3f9ff;">
-                                <td style="padding:13px 12px;">Detener un script</td>
-                                <td style="padding:13px 12px;"><strong>Ctrl + C</strong> en la terminal.</td>
-                            </tr>
-                            </tbody>
-                            </table>
-                            </div>
-                            <ul>
-                                <li>En un script, los resultados se ven en la terminal solo si se usa <code>print()</code>.</li>
-                                <li><code>plt.show()</code> abre el gráfico en una ventana y el script se detiene hasta que se cierre.</li>
-                                <li>Si hay un error, la terminal indica el archivo, la línea y el tipo de error. La última línea del mensaje es la más importante.</li>
-                            </ul>
                             <p class="nota">
-                            <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
-                            <code>Path(__file__).parent / "datos"</code> ubica la carpeta a partir del script. Así el código funciona en Windows, macOS y Linux, sin importar desde dónde se ejecute. Todos los ejemplos del curso usan esta forma.</p>
-                            `,
-                            nextButton: 'Siguiente: Jupyter y Google Colab'
-                        },
-                        {
-                            title: 'Jupyter y Google Colab',
-                            content: `<p>Además de los scripts, en ciencia de datos se usan <strong>cuadernos</strong> (archivos <code>.ipynb</code>): documentos que combinan texto, código y resultados en celdas que se ejecutan por separado.</p>
+                            <i class="fa-solid fa-triangle-exclamation" style="color: #c81f66;" aria-hidden="true"></i>
+                            Los archivos de la sesión son <strong>temporales</strong>: Colab los borra al desconectarse. El cuaderno sí queda en Drive. Cuando vuelva a abrirlo, ejecute de nuevo la celda de datos.</p>
+                            <p>Para usar archivos propios hay dos opciones:</p>
                             <div style="overflow-x:auto; margin-top:14px; border:1px solid #9cc8ff; border-radius:14px; box-shadow:0 6px 20px rgba(0,110,174,.12);">
                             <table style="width:100%; margin:0; border-collapse:collapse; font-family:Arial, sans-serif;">
                             <thead>
                             <tr>
-                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Herramienta</th>
-                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Dónde se ejecuta</th>
-                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Cuándo conviene</th>
+                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Opción</th>
+                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Código</th>
                             </tr>
                             </thead>
                             <tbody>
                             <tr>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Scripts <code>.py</code> en VSC</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">En la computadora</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Procesos completos que se repiten de principio a fin. <strong>Es la forma de trabajo del curso.</strong></td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Subirlos desde la computadora, solo para esa sesión</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>from google.colab import files</code> y luego <code>files.upload()</code></td>
                             </tr>
                             <tr style="background:#f3f9ff;">
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Jupyter Notebook</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">En la computadora, en el navegador o dentro de VSC</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Explorar datos paso a paso y documentar el análisis.</td>
-                            </tr>
-                            <tr>
-                                <td style="padding:13px 12px;">Google Colab</td>
-                                <td style="padding:13px 12px;">En servidores de Google, desde el navegador</td>
-                                <td style="padding:13px 12px;">Trabajar sin instalar nada o compartir un cuaderno.</td>
+                                <td style="padding:13px 12px;">Leerlos desde Google Drive</td>
+                                <td style="padding:13px 12px;"><code>from google.colab import drive</code> y luego <code>drive.mount("/content/drive")</code></td>
                             </tr>
                             </tbody>
                             </table>
                             </div>
-                            <p>Para abrir cuadernos dentro de VSC se instala la extensión <strong>Jupyter</strong> de Microsoft y, en el entorno virtual, el paquete <code>ipykernel</code>:</p>
+                            `,
+                            nextButton: 'Siguiente: Buenas prácticas y problemas frecuentes'
+                        },
+                        {
+                            title: 'Buenas prácticas y problemas frecuentes',
+                            content: `<ul>
+                                <li>Ejecute las celdas <strong>en orden</strong>, de arriba hacia abajo. El número entre corchetes indica en qué orden se ejecutaron.</li>
+                                <li>Deje los <code>import</code> al inicio y use una celda para cada idea.</li>
+                                <li>Antes de cada bloque, explique en una celda de texto qué pregunta responde; después, qué significa el resultado.</li>
+                                <li>Antes de entregar, reinicie la sesión y ejecute todo desde el menú <em>Entorno de ejecución</em>. Si algo falla, el cuaderno dependía de una variable vieja.</li>
+                            </ul>
+                            <div style="overflow-x:auto; margin-top:14px; border:1px solid #9cc8ff; border-radius:14px; box-shadow:0 6px 20px rgba(0,110,174,.12);">
+                            <table style="width:100%; margin:0; border-collapse:collapse; font-family:Arial, sans-serif;">
+                            <thead>
+                            <tr>
+                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Mensaje o problema</th>
+                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Causa</th>
+                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Solución</th>
+                            </tr>
+                            </thead>
+                            <tbody>
+                            <tr>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>NameError: name 'pd' is not defined</code></td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">La sesión se reinició o no se ejecutó la celda de los <code>import</code>.</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Ejecutar las celdas anteriores.</td>
+                            </tr>
+                            <tr style="background:#f3f9ff;">
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>FileNotFoundError: datos/envios.csv</code></td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">La sesión es nueva y no tiene los datos.</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Ejecutar la celda que carga los datos.</td>
+                            </tr>
+                            <tr>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Un resultado no coincide con el código</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Las celdas se ejecutaron en desorden.</td>
+                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Reiniciar la sesión y ejecutar todo.</td>
+                            </tr>
+                            <tr style="background:#f3f9ff;">
+                                <td style="padding:13px 12px;">Un archivo creado ya no aparece</td>
+                                <td style="padding:13px 12px;">La sesión se cerró.</td>
+                                <td style="padding:13px 12px;">Descargarlo al terminar, como se explica abajo.</td>
+                            </tr>
+                            </tbody>
+                            </table>
+                            </div>
+                            <p>Para conservar los gráficos y reportes que se guardan en la carpeta <code>salidas</code>, descárguelos en un solo archivo:</p>
                             <pre class="codigo">
-python -m pip install ipykernel
-</pre>
-                            <p>También se puede dividir un script <code>.py</code> en celdas con la marca <code># %%</code>. VSC muestra la opción <em>Run Cell</em> sobre cada una:</p>
-                            <pre class="codigo">
-# %% Cargar los datos
-df = pd.read_csv(DATOS / "envios.csv")
+import shutil
+from google.colab import files
 
-# %% Explorar
-print(df.shape)
+shutil.make_archive("salidas", "zip", "salidas")
+files.download("salidas.zip")
 </pre>
                             <p class="nota">
                             <i class="fa-solid fa-triangle-exclamation" style="color: #c81f66;" aria-hidden="true"></i>
-                            En un cuaderno, las celdas se pueden ejecutar en desorden y dejar variables con valores viejos. Antes de entregar uno, use <em>Restart</em> y <em>Run All</em> para comprobar que funciona de principio a fin.</p>
+                            No suba a Colab datos personales ni información confidencial de una empresa sin autorización.</p>
+                            `,
+                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Microcursos/SINT-665/imgs/buenasPracticas.png',
+                            imageAlt: '',
+                            nextButton: 'Siguiente: Adicional: Jupyter en la computadora'
+                        },
+                        {
+                            title: 'Adicional: Jupyter en la computadora',
+                            content: `<p>Los cuadernos del curso también funcionan en la computadora, con <strong>Python 3.10</strong> y <strong>Visual Studio Code (VSC)</strong>. Es opcional y sirve para trabajar sin internet.</p>
+                            <ol>
+                                <li>Instalar <a href="https://www.python.org/downloads/release/python-31011/" target="_blank" rel="noopener">Python 3.10.11</a>. En Windows, marcar <strong>Add python.exe to PATH</strong>.</li>
+                                <li>Instalar <a href="https://code.visualstudio.com" target="_blank" rel="noopener">Visual Studio Code</a> y sus extensiones <strong>Python</strong> y <strong>Jupyter</strong>, de Microsoft.</li>
+                                <li>Crear una carpeta, abrirla en VSC y guardar ahí el cuaderno. En Colab se descarga desde <em>Archivo → Descargar → Descargar .ipynb</em>.</li>
+                                <li>En la terminal de VSC, crear un entorno virtual e instalar las librerías:</li>
+                            </ol>
+                            <pre class="codigo">
+# Windows
+py -3.10 -m venv .venv
+.venv\\Scripts\\activate
+
+# macOS y Linux
+python3.10 -m venv .venv
+source .venv/bin/activate
+
+# En todos los sistemas
+python -m pip install ipykernel numpy pandas openpyxl sqlalchemy scikit-learn matplotlib seaborn
+</pre>
+                            <ol start="5">
+                                <li>Abrir el cuaderno, presionar <em>Seleccionar kernel</em> (Select Kernel) y elegir <code>.venv</code>.</li>
+                            </ol>
+                            <p class="nota">
+                            <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
+                            Lo único que no funciona fuera de Colab es el código que empieza con <code>from google.colab</code>. En la computadora no hace falta: los archivos quedan guardados en la carpeta.</p>
                             `,
                             nextButton: ''
                         }
@@ -1088,7 +1249,7 @@ Estándar: 2700
                             <p><strong>Contexto.</strong> Una cafetería de San Pedro quiere «vender más». Guarda de cada venta la fecha, la hora, el producto, la cantidad, el precio y la forma de pago.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
-                                <li>Crear el archivo <code>ejercicio_1_1.py</code>.</li>
+                                <li>En el cuaderno <code>Tema_1.ipynb</code>, buscar la celda del ejercicio 1.1.</li>
                                 <li>Guardar en una lista de diccionarios <strong>tres preguntas medibles</strong>. Cada diccionario debe tener las claves <code>pregunta</code>, <code>medida</code>, <code>columnas</code> (una lista) y <code>decision</code>.</li>
                                 <li>Verificar con código que todas las columnas que se mencionan existan en los datos de la cafetería.</li>
                                 <li>Imprimir cada pregunta con su medida y su decisión.</li>
@@ -1125,8 +1286,8 @@ Estándar: 2700
                             <p><strong>Contexto.</strong> Una ferretería de Grecia exportó parte de su inventario, pero los precios llegaron como texto y hay existencias sin dato.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
-                                <li>Crear el archivo <code>ejercicio_1_2.py</code>.</li>
-                                <li>Copiar esta lista en el script: <code>inventario = [{"producto": "Martillo", "precio": "₡4 500", "existencias": 12}, {"producto": "Taladro", "precio": "₡38 900", "existencias": 3}, {"producto": "Brocha", "precio": "₡1 250", "existencias": None}, {"producto": "Sierra", "precio": "₡12 300", "existencias": 5}]</code></li>
+                                <li>En el cuaderno <code>Tema_1.ipynb</code>, buscar la celda del ejercicio 1.2.</li>
+                                <li>Copiar esta lista en la celda: <code>inventario = [{"producto": "Martillo", "precio": "₡4 500", "existencias": 12}, {"producto": "Taladro", "precio": "₡38 900", "existencias": 3}, {"producto": "Brocha", "precio": "₡1 250", "existencias": None}, {"producto": "Sierra", "precio": "₡12 300", "existencias": 5}]</code></li>
                                 <li>Escribir la función <code>limpiar_precio(texto)</code>, que devuelva el precio como entero.</li>
                                 <li>Crear una lista nueva con el precio limpio, las existencias faltantes como 0 y una clave <code>valor</code> (precio por existencias).</li>
                                 <li>Imprimir los productos con 5 unidades o menos y el valor total del inventario.</li>
@@ -1153,7 +1314,7 @@ Valor del inventario: 232200
                             <p><strong>Contexto.</strong> Cuatro estaciones registraron la temperatura máxima durante 30 días. Algunos sensores fallaron y dejaron días sin dato.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
-                                <li>Crear el archivo <code>ejercicio_1_3.py</code>.</li>
+                                <li>En el cuaderno <code>Tema_1.ipynb</code>, buscar la celda del ejercicio 1.3.</li>
                                 <li>Generar los datos con este código, para que todos tengan los mismos valores: <code>rng = np.random.default_rng(10)</code>, <code>temp = rng.normal([[24], [31], [19], [33]], 2, size=(4, 30)).round(1)</code>, <code>temp[0, 5] = temp[2, 11] = temp[3, 20] = np.nan</code>.</li>
                                 <li>Mostrar la forma del arreglo y la cantidad de faltantes por estación.</li>
                                 <li>Calcular la media y el máximo de cada estación sin que los faltantes afecten el resultado.</li>
@@ -1186,7 +1347,7 @@ Faltantes al final: 0
                             <p><strong>Contexto.</strong> Un taller paga a 3 personas según las horas dedicadas a 3 tareas. Quiere probar dos tablas de tarifas antes de decidir cuál usar.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
-                                <li>Crear el archivo <code>ejercicio_1_4.py</code>.</li>
+                                <li>En el cuaderno <code>Tema_1.ipynb</code>, buscar la celda del ejercicio 1.4.</li>
                                 <li>Crear la matriz de horas (filas: personas Ana, Luis y Sofía; columnas: corte, costura y acabado): <code>[[20, 15, 5], [10, 25, 5], [8, 12, 20]]</code>.</li>
                                 <li>Crear la matriz de tarifas por hora (filas: tareas; columnas: opción A y opción B): <code>[[2500, 2800], [3000, 2900], [3500, 3300]]</code>.</li>
                                 <li>Obtener con <strong>una sola operación</strong> el pago de cada persona con cada opción.</li>
@@ -1222,7 +1383,7 @@ Comprobación: [120000. 124000. 130000.]
                             <p><strong>Contexto.</strong> Un food truck vende en promedio 80 almuerzos por día, con una desviación de 15. Cada almuerzo cuesta ₡1800 prepararlo y se vende a ₡3500. Lo que sobra se pierde. ¿Cuántos conviene preparar?</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
-                                <li>Crear el archivo <code>ejercicio_1_5.py</code>.</li>
+                                <li>En el cuaderno <code>Tema_1.ipynb</code>, buscar la celda del ejercicio 1.5.</li>
                                 <li>Crear un generador con semilla <code>665</code> y simular la demanda de 10 000 días con <code>rng.normal(80, 15, 10_000)</code>, redondeada y sin negativos.</li>
                                 <li>Escribir la función <code>ganancia(preparados)</code>, que devuelva un arreglo con la ganancia de cada día simulado. Las ventas del día son el menor valor entre la demanda y lo preparado.</li>
                                 <li>Comparar 70, 80, 90 y 100 almuerzos: ganancia promedio y percentil 5 (un día malo).</li>
@@ -1388,8 +1549,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-CARPETA = Path(__file__).parent
-DATOS = CARPETA / "datos"
+DATOS = Path("datos")
 
 df = pd.read_csv(DATOS / "envios.csv", parse_dates=["fecha"])
 print(df.shape)
@@ -1606,7 +1766,7 @@ Name: count, dtype: int64
 </pre>
                             <p>Estos resultados ya muestran cuatro problemas:</p>
                             <ul>
-                                <li><code>peso_kg</code> aparece como <code>object</code> (texto), aunque debería ser un número.</li>
+                                <li><code>peso_kg</code> aparece como <code>object</code> o <code>str</code> (texto), aunque debería ser un número.</li>
                                 <li>El mínimo de <code>horas_entrega</code> es −1: no existe un tiempo negativo.</li>
                                 <li>El máximo de <code>costo</code> es de cientos de miles de colones, muy lejos del percentil 75.</li>
                                 <li>Hay muchos más de 6 centros distintos: los nombres están escritos de varias formas.</li>
@@ -2095,7 +2255,7 @@ def limpiar_envios(ruta):
 
 limpio = limpiar_envios(DATOS / "envios.csv")
 
-# Comprobaciones: si alguna falla, el script se detiene
+# Comprobaciones: si alguna falla, la celda se detiene con un error
 assert limpio["id_envio"].is_unique
 assert limpio["centro"].nunique() == 6
 assert limpio["horas_entrega"].min() &gt; 0
@@ -2109,7 +2269,7 @@ print(limpio.shape)
 </pre>
                             <p class="nota">
                             <i class="fa-solid fa-triangle-exclamation" style="color: #c81f66;" aria-hidden="true"></i>
-                            Conserve este script: los temas 4 y 5 usan el archivo <code>envios_limpios.csv</code> que se crea aquí.</p>
+                            Los temas 4 y 5 usan <code>envios_limpios.csv</code>. Como Colab borra los archivos al cerrar la sesión, <code>datos.zip</code> ya incluye una copia idéntica a la que se crea aquí.</p>
                             `,
                             nextButton: ''
                         }
@@ -2396,8 +2556,8 @@ Name: count, dtype: int64
                             <p><strong>Datos.</strong> <code>consumo_agua.csv</code>: medidor, distrito, tipo, mes, consumo_m3.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
-                                <li>Crear el archivo <code>ejercicio_2_1.py</code>.</li>
-                                <li>Leer <code>consumo_agua.csv</code>. Antes, ábralo en VSC para ver qué separador y qué signo decimal usa.</li>
+                                <li>En el cuaderno <code>Tema_2.ipynb</code>, buscar la celda del ejercicio 2.1.</li>
+                                <li>Leer <code>consumo_agua.csv</code>. Antes, ejecute <code>!head -3 datos/consumo_agua.csv</code> para ver qué separador y qué signo decimal usa.</li>
                                 <li>Comprobar que <code>consumo_m3</code> sea numérica.</li>
                                 <li>Imprimir la cantidad de filas, de duplicados y de faltantes.</li>
                                 <li>Imprimir las distintas formas en que está escrito <code>distrito</code>.</li>
@@ -2444,7 +2604,7 @@ Faltantes: 185
                             <p><strong>Datos.</strong> <code>consumo_agua.csv</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
-                                <li>Crear el archivo <code>ejercicio_2_2.py</code>.</li>
+                                <li>En el cuaderno <code>Tema_2.ipynb</code>, buscar la celda del ejercicio 2.2.</li>
                                 <li>Escribir la función <code>limpiar_agua(ruta)</code>.</li>
                                 <li>Eliminar los duplicados y unificar los nombres de los distritos.</li>
                                 <li>Rellenar cada consumo faltante con la mediana <strong>del mismo medidor</strong>.</li>
@@ -2482,8 +2642,8 @@ Name: count, dtype: int64
                             <p><strong>Datos.</strong> <code>agua_limpia.csv</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
-                                <li>Crear el archivo <code>ejercicio_2_3.py</code>.</li>
-                                <li>Leer <code>agua_limpia.csv</code>, creado en el ejercicio 2.2.</li>
+                                <li>En el cuaderno <code>Tema_2.ipynb</code>, buscar la celda del ejercicio 2.3.</li>
+                                <li>Leer <code>agua_limpia.csv</code>, que se crea en el ejercicio 2.2.</li>
                                 <li>Crear la columna <code>tramo</code> con los valores Bajo, Medio y Alto.</li>
                                 <li>Crear la columna <code>cobro</code> según el precio del tramo.</li>
                                 <li>Crear la columna <code>trimestre</code> a partir del mes.</li>
@@ -2521,7 +2681,7 @@ Name: cobro, dtype: int64
                             <p><strong>Datos.</strong> <code>agua_limpia.csv</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
-                                <li>Crear el archivo <code>ejercicio_2_4.py</code>.</li>
+                                <li>En el cuaderno <code>Tema_2.ipynb</code>, buscar la celda del ejercicio 2.4.</li>
                                 <li>Calcular por <code>tipo</code> de medidor: cantidad, media, mediana, desviación estándar y coeficiente de variación.</li>
                                 <li>Crear una tabla dinámica con la mediana del consumo por distrito y tipo.</li>
                                 <li>Encontrar los tres meses con mayor consumo total.</li>
@@ -2562,10 +2722,10 @@ El 10 % de los medidores consume el 31.4 % del agua
                             content: `<div style="border-left:6px solid #c81f66; padding:4px 0 4px 22px;">
                             <p><strong>Objetivo.</strong> Integrar archivos de distintos formatos en un mismo análisis.</p>
                             <p><strong>Contexto.</strong> La gerencia de la empresa de mensajería quiere saber qué centros cumplieron la meta de envíos de diciembre, y cómo prefieren comunicarse sus clientes.</p>
-                            <p><strong>Datos.</strong> <code>envios_limpios.csv</code> (creado en <em>Reunir la limpieza en una función</em>), <code>tarifas.xlsx</code> y <code>clientes.json</code>.</p>
+                            <p><strong>Datos.</strong> <code>envios_limpios.csv</code> (se crea en <em>Reunir la limpieza en una función</em>), <code>tarifas.xlsx</code> y <code>clientes.json</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
-                                <li>Crear el archivo <code>ejercicio_2_5.py</code>.</li>
+                                <li>En el cuaderno <code>Tema_2.ipynb</code>, buscar la celda del ejercicio 2.5.</li>
                                 <li>Leer <code>envios_limpios.csv</code>, la hoja <code>Metas</code> de <code>tarifas.xlsx</code> y <code>clientes.json</code>.</li>
                                 <li>Contar los envíos de diciembre de cada centro.</li>
                                 <li>Unir ese conteo con las metas de diciembre.</li>
@@ -2670,13 +2830,43 @@ Persona             32.1    32.1      35.7
                             </ul>
                             <p class="nota">
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
-                            La base es de tipo <strong>SQLite</strong>: está completa en un solo archivo y no necesita servidor. Para ver sus tablas dentro de VSC puede instalar la extensión <em>SQLite Viewer</em>.</p>
+                            La base es de tipo <strong>SQLite</strong>: está completa en un solo archivo y no necesita servidor. Para practicar no hay que instalar nada.</p>
                             `,
                             nextButton: 'Siguiente: Consultar una tabla: SELECT'
                         },
                         {
                             title: 'Consultar una tabla: SELECT',
-                            content: `<p>Una consulta indica <strong>qué</strong> datos se quieren. La base de datos decide cómo obtenerlos.</p>
+                            content: `<p>Una consulta indica <strong>qué</strong> datos se quieren. La base de datos decide cómo obtenerlos. Para ejecutar las consultas en el cuaderno se usa esta función; su código se explica en <em>Conexión desde Python</em>.</p>
+                            <pre class="codigo">
+import sqlite3
+from pathlib import Path
+
+import pandas as pd
+
+DATOS = Path("datos")
+
+
+def consultar(sql):
+    """Ejecuta una consulta en mensajeria.db y devuelve una tabla."""
+    conexion = sqlite3.connect(DATOS / "mensajeria.db")
+    tabla = pd.read_sql_query(sql, conexion)
+    conexion.close()
+    return tabla
+
+
+print(consultar("SELECT * FROM centros"))
+</pre>
+                            <p style="margin-top:14px; font-weight:600; color:#164a98;">Resultado</p>
+                            <pre class="codigo" style="background:#f3f9ff; color:#1f2d3d; border:1px solid #9cc8ff; margin-top:6px;">
+   id_centro    centro      region  mensajeros
+0          1  San José     Central          38
+1          2  Alajuela     Central          24
+2          3   Cartago     Central          18
+3          4   Heredia     Central          20
+4          5   Liberia  Guanacaste          11
+5          6     Limón      Caribe           9
+</pre>
+                            <p>En adelante se muestra solo la consulta. En el cuaderno va dentro de <code>consultar("""...""")</code>:</p>
                             <pre class="codigo">
 SELECT id_envio, servicio, distancia_km, horas_entrega
 FROM envios
@@ -2864,7 +3054,7 @@ from pathlib import Path
 
 import pandas as pd
 
-DATOS = Path(__file__).parent / "datos"
+DATOS = Path("datos")
 
 conexion = sqlite3.connect(DATOS / "mensajeria.db")
 cursor = conexion.cursor()
@@ -3033,7 +3223,7 @@ mensajeros INTEGER
                             </tr>
                             <tr>
                                 <td style="padding:13px 12px;">Cuándo usarla</td>
-                                <td style="padding:13px 12px;">Bases locales y scripts pequeños</td>
+                                <td style="padding:13px 12px;">Bases locales y análisis pequeños</td>
                                 <td style="padding:13px 12px;">Proyectos que podrían cambiar de motor; es la opción recomendada con Pandas</td>
                             </tr>
                             </tbody>
@@ -3044,31 +3234,30 @@ mensajeros INTEGER
                         },
                         {
                             title: 'Proteger las credenciales',
-                            content: `<p>Las bases con servidor piden usuario y contraseña. Esos datos <strong>no se escriben en el código</strong>, porque quedarían visibles en GitHub. Se guardan en variables de entorno:</p>
+                            content: `<p>Las bases con servidor piden usuario y contraseña. Esos datos <strong>no se escriben en el cuaderno</strong>, porque los vería cualquier persona con quien se comparta. En Colab se guardan en <strong>Secretos</strong>:</p>
+                            <ol>
+                                <li>Presionar el ícono de llave en el panel izquierdo.</li>
+                                <li>Agregar un secreto por cada dato, por ejemplo <code>BD_USUARIO</code>, <code>BD_CLAVE</code> y <code>BD_SERVIDOR</code>.</li>
+                                <li>Activar el acceso del cuaderno a cada secreto.</li>
+                                <li>Leerlos en el código con <code>userdata.get()</code>:</li>
+                            </ol>
                             <pre class="codigo">
-import os
+from google.colab import userdata
 from sqlalchemy import URL, create_engine
 
 direccion = URL.create(
     "postgresql+psycopg2",
-    username=os.environ["BD_USUARIO"],
-    password=os.environ["BD_CLAVE"],
-    host=os.environ["BD_SERVIDOR"],
+    username=userdata.get("BD_USUARIO"),
+    password=userdata.get("BD_CLAVE"),
+    host=userdata.get("BD_SERVIDOR"),
     database="mensajeria",
 )
-motor = create_engine(direccion)
+motor_empresa = create_engine(direccion)
 </pre>
-                            <p>En la terminal se definen antes de ejecutar el script:</p>
-                            <pre class="codigo">
-# Windows (PowerShell)
-$env:BD_USUARIO = "analista"
-
-# macOS y Linux
-export BD_USUARIO="analista"
-</pre>
+                            <p>Este código es solo una muestra: necesita un servidor real. Fuera de Colab se usan variables de entorno, que se leen con <code>os.environ["BD_CLAVE"]</code>.</p>
                             <p class="nota">
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
-                            Para analizar datos, pida un usuario con permiso de <strong>solo lectura</strong>. Así un error en el script no puede modificar la base.</p>
+                            Para analizar datos, pida un usuario con permiso de <strong>solo lectura</strong>. Así un error en el código no puede modificar la base.</p>
                             `,
                             image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Microcursos/SINT-665/imgs/credenciales.png',
                             imageAlt: '',
@@ -3520,7 +3709,7 @@ with salida.connect() as con:
                             <p><strong>Datos.</strong> <code>clinica.db</code>: tablas medicos, pacientes y citas.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
-                                <li>Crear el archivo <code>ejercicio_3_1.py</code>.</li>
+                                <li>En el cuaderno <code>Tema_3.ipynb</code>, buscar la celda del ejercicio 3.1.</li>
                                 <li>Conectarse a <code>clinica.db</code> con <code>sqlite3</code>.</li>
                                 <li>Mostrar el nombre de cada tabla y su cantidad de filas.</li>
                                 <li>Mostrar las columnas de cada tabla.</li>
@@ -3553,7 +3742,7 @@ citas: 4000 filas
                             <p><strong>Datos.</strong> <code>clinica.db</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
-                                <li>Crear el archivo <code>ejercicio_3_2.py</code>.</li>
+                                <li>En el cuaderno <code>Tema_3.ipynb</code>, buscar la celda del ejercicio 3.2.</li>
                                 <li>Usar SQLAlchemy y <code>pd.read_sql()</code>. Los cálculos deben hacerse <strong>en SQL</strong>.</li>
                                 <li>Consulta 1: cantidad de citas e ingreso total por especialidad, de mayor a menor ingreso.</li>
                                 <li>Consulta 2: los 3 médicos con más citas, con su especialidad.</li>
@@ -3595,7 +3784,7 @@ Pacientes sin citas
                             <p><strong>Datos.</strong> <code>clinica.db</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
-                                <li>Crear el archivo <code>ejercicio_3_3.py</code>.</li>
+                                <li>En el cuaderno <code>Tema_3.ipynb</code>, buscar la celda del ejercicio 3.3.</li>
                                 <li>Escribir la función <code>buscar_citas(especialidad, hora_desde)</code>, que devuelva un DataFrame con fecha, hora, médico y estado.</li>
                                 <li>Usar parámetros con nombre, no f-strings.</li>
                                 <li>Probarla con Cardiología desde las 14 horas: mostrar cuántas citas hay y las primeras 3.</li>
@@ -3628,7 +3817,7 @@ Con el texto malicioso: 0
                             <p><strong>Datos.</strong> <code>clinica.db</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
-                                <li>Crear el archivo <code>ejercicio_3_4.py</code>.</li>
+                                <li>En el cuaderno <code>Tema_3.ipynb</code>, buscar la celda del ejercicio 3.4.</li>
                                 <li>Extraer las citas con la especialidad del médico y con el seguro y el año de nacimiento del paciente.</li>
                                 <li>Normalizar <code>estado</code> y convertir <code>fecha</code>, que tiene el formato día/mes/año.</li>
                                 <li>Comprobar que queden solo tres estados.</li>
@@ -3668,7 +3857,7 @@ Name: ausente, dtype: float64
                             <p><strong>Datos.</strong> <code>clinica.db</code> y <code>metas_clinica.csv</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
-                                <li>Crear el archivo <code>ejercicio_3_5.py</code>.</li>
+                                <li>En el cuaderno <code>Tema_3.ipynb</code>, buscar la celda del ejercicio 3.5.</li>
                                 <li>Contar en SQL las citas atendidas por especialidad. Recuerde que el estado tiene variantes de escritura.</li>
                                 <li>Leer <code>metas_clinica.csv</code> y unirlo con el conteo.</li>
                                 <li>Calcular el promedio mensual de citas atendidas y el porcentaje de cumplimiento de la meta.</li>
@@ -3869,7 +4058,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-DATOS = Path(__file__).parent / "datos"
+DATOS = Path("datos")
 
 titanic = pd.read_csv(DATOS / "titanic.csv")
 print(titanic.shape)
@@ -4500,7 +4689,7 @@ F1 en prueba:     0.752
                             <pre class="codigo">
 import joblib
 
-SALIDAS = Path(__file__).parent / "salidas"
+SALIDAS = Path("salidas")
 SALIDAS.mkdir(exist_ok=True)
 
 joblib.dump(logistica, SALIDAS / "modelo_titanic.joblib")
@@ -4539,7 +4728,7 @@ print(cargado.predict(nuevos))
                             <p><strong>Contexto.</strong> <strong>Iris</strong> es un conjunto clásico con medidas de 150 flores de tres especies. Viene incluido en scikit-learn.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
-                                <li>Crear el archivo <code>ejercicio_4_1.py</code>.</li>
+                                <li>En el cuaderno <code>Tema_4.ipynb</code>, buscar la celda del ejercicio 4.1.</li>
                                 <li>Cargar los datos con <code>load_iris(as_frame=True)</code>.</li>
                                 <li>Mostrar la media de cada medida por especie y anotar en un comentario cuál medida las separa mejor.</li>
                                 <li>Separar el 30 % para prueba, con <code>stratify</code> y <code>random_state=42</code>.</li>
@@ -4584,7 +4773,7 @@ Exactitud: 0.889
                             <p><strong>Datos.</strong> <code>alquileres.csv</code>: zona, area_m2, habitaciones, amueblado, parqueos, antiguedad, km_universidad, alquiler_miles.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
-                                <li>Crear el archivo <code>ejercicio_4_2.py</code>.</li>
+                                <li>En el cuaderno <code>Tema_4.ipynb</code>, buscar la celda del ejercicio 4.2.</li>
                                 <li>Leer <code>alquileres.csv</code>. La variable objetivo es <code>alquiler_miles</code> (miles de colones por mes).</li>
                                 <li>Convertir <code>zona</code> y <code>amueblado</code> con <code>get_dummies</code> y separar el 20 % para prueba (<code>random_state=42</code>).</li>
                                 <li>Entrenar una regresión lineal y mostrar sus coeficientes.</li>
@@ -4627,7 +4816,7 @@ Alquiler estimado (miles de colones): 427
                             <p><strong>Datos.</strong> <code>penguins.csv</code>: species, island, bill_length_mm y bill_depth_mm (pico), flipper_length_mm (aleta), body_mass_g (masa), sex.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
-                                <li>Crear el archivo <code>ejercicio_4_3.py</code>.</li>
+                                <li>En el cuaderno <code>Tema_4.ipynb</code>, buscar la celda del ejercicio 4.3.</li>
                                 <li>Leer <code>penguins.csv</code> y revisar los faltantes.</li>
                                 <li>Usar como predictoras las 4 medidas numéricas y <code>sex</code>. <strong>No</strong> use <code>island</code>: explique en un comentario por qué podría engañar.</li>
                                 <li>Crear un <code>ColumnTransformer</code> que rellene y escale las numéricas, y que rellene y codifique <code>sex</code>.</li>
@@ -4675,7 +4864,7 @@ weighted avg       1.00      1.00      1.00        69
                             <p><strong>Datos.</strong> <code>clinica.db</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
-                                <li>Crear el archivo <code>ejercicio_4_4.py</code>.</li>
+                                <li>En el cuaderno <code>Tema_4.ipynb</code>, buscar la celda del ejercicio 4.4.</li>
                                 <li>Extraer de <code>clinica.db</code> los días de anticipación, la hora, el seguro, el año de nacimiento y el estado de cada cita.</li>
                                 <li>Crear el objetivo <code>ausente</code> (1 si el estado es Ausente) y la variable <code>edad</code> en 2025. Excluir las citas canceladas.</li>
                                 <li>Entrenar una regresión logística con pipeline (20 % de prueba, <code>stratify</code>, <code>random_state=42</code>).</li>
@@ -4707,7 +4896,7 @@ Umbral 0.2: exactitud 0.57  sensibilidad 0.71  llamadas 403
                             <p><strong>Datos.</strong> <code>penguins.csv</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
-                                <li>Crear el archivo <code>ejercicio_4_5.py</code>.</li>
+                                <li>En el cuaderno <code>Tema_4.ipynb</code>, buscar la celda del ejercicio 4.5.</li>
                                 <li>Leer <code>penguins.csv</code>, conservar las 4 medidas numéricas y eliminar las filas incompletas.</li>
                                 <li>Escalar los datos.</li>
                                 <li>Calcular la silueta de K-means para k de 2 a 6 (<code>n_init=10</code>, <code>random_state=42</code>).</li>
@@ -4763,9 +4952,8 @@ import numpy as np
 import pandas as pd
 import seaborn as sns
 
-CARPETA = Path(__file__).parent
-DATOS = CARPETA / "datos"
-SALIDAS = CARPETA / "salidas"
+DATOS = Path("datos")
+SALIDAS = Path("salidas")
 SALIDAS.mkdir(exist_ok=True)
 
 envios = pd.read_csv(DATOS / "envios_limpios.csv", parse_dates=["fecha"])
@@ -5522,7 +5710,7 @@ Reporte creado en salidas
 </pre>
                             <p class="nota">
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
-                            Dentro de un f-string, las llaves de CSS se escriben dobles: <code>{{ }}</code>. Para entregar el reporte en PDF, ábralo en el navegador y use la opción de imprimir.</p>
+                            Dentro de un f-string, las llaves de CSS se escriben dobles: <code>{{ }}</code>. En Colab, descargue la carpeta <code>salidas</code> completa, porque el reporte necesita la imagen del tablero. Para entregarlo en PDF, ábralo en el navegador y use la opción de imprimir.</p>
                             `,
                             nextButton: 'Siguiente: Lista de verificación de un análisis'
                         },
@@ -5583,8 +5771,8 @@ Reporte creado en salidas
                             <p><strong>Datos.</strong> <code>agua_limpia.csv</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
-                                <li>Crear el archivo <code>ejercicio_5_1.py</code>.</li>
-                                <li>Leer <code>agua_limpia.csv</code>, creado en el ejercicio 2.2, y conservar solo los medidores residenciales.</li>
+                                <li>En el cuaderno <code>Tema_5.ipynb</code>, buscar la celda del ejercicio 5.1.</li>
+                                <li>Leer <code>agua_limpia.csv</code>, que se crea en el ejercicio 2.2 y viene incluido en los datos, y conservar solo los medidores residenciales.</li>
                                 <li>Crear una tabla <strong>ancha</strong> con el consumo promedio: meses en las filas y distritos en las columnas.</li>
                                 <li>Graficar una línea por distrito con Matplotlib, sin Seaborn.</li>
                                 <li>Escribir un título que diga el hallazgo y agregar unidades y leyenda.</li>
@@ -5618,7 +5806,7 @@ mes
                             <p><strong>Datos.</strong> <code>alquileres.csv</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
-                                <li>Crear el archivo <code>ejercicio_5_2.py</code>.</li>
+                                <li>En el cuaderno <code>Tema_5.ipynb</code>, buscar la celda del ejercicio 5.2.</li>
                                 <li>Ejecutar el código original y anotar en comentarios al menos cuatro problemas.</li>
                                 <li>Crear una versión corregida que destaque la zona más cara.</li>
                                 <li>Agregar el valor de cada barra.</li>
@@ -5644,7 +5832,7 @@ mes
                             <p><strong>Datos.</strong> <code>penguins.csv</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
-                                <li>Crear el archivo <code>ejercicio_5_3.py</code>.</li>
+                                <li>En el cuaderno <code>Tema_5.ipynb</code>, buscar la celda del ejercicio 5.3.</li>
                                 <li>Leer <code>penguins.csv</code> y calcular la correlación general entre <code>bill_length_mm</code> y <code>bill_depth_mm</code>.</li>
                                 <li>Calcular la misma correlación dentro de cada especie.</li>
                                 <li>Crear dos gráficos en una figura: a la izquierda, todos los datos con una línea de tendencia (<code>regplot</code>); a la derecha, los puntos con un color y una línea por especie.</li>
@@ -5676,7 +5864,7 @@ Gentoo 0.64
                             <p><strong>Datos.</strong> <code>clinica.db</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
-                                <li>Crear el archivo <code>ejercicio_5_4.py</code>.</li>
+                                <li>En el cuaderno <code>Tema_5.ipynb</code>, buscar la celda del ejercicio 5.4.</li>
                                 <li>Extraer de <code>clinica.db</code> la fecha, los días de anticipación y el estado de las citas.</li>
                                 <li>Normalizar el estado, convertir la fecha (día/mes/año) y excluir las canceladas.</li>
                                 <li>Crear el nombre del día y los rangos de anticipación 0–7, 8–21, 22–35 y 36–45.</li>
@@ -5713,7 +5901,7 @@ Sábado         94   183    186    123
                             <p><strong>Datos.</strong> <code>clinica.db</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
-                                <li>Crear el archivo <code>ejercicio_5_5.py</code>.</li>
+                                <li>En el cuaderno <code>Tema_5.ipynb</code>, buscar la celda del ejercicio 5.5.</li>
                                 <li>Extraer de <code>clinica.db</code> las citas con su especialidad y limpiarlas.</li>
                                 <li>Calcular tres indicadores: citas atendidas, porcentaje de ausencias e ingreso perdido por ausencias. Use como precio la mediana del <code>monto</code> de las citas atendidas de cada especialidad.</li>
                                 <li>Crear un tablero de 2 × 2 con cuatro gráficos de al menos tres tipos distintos. El título de cada uno debe ser una pregunta.</li>
@@ -5721,7 +5909,7 @@ Sábado         94   183    186    123
                             </ol>
                             <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
                             <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver pista</summary>
-                            <p>Divida el script en funciones: <code>cargar()</code>, <code>calcular_indicadores()</code>, <code>crear_tablero()</code> y <code>crear_reporte()</code>. Así puede probar cada parte por separado. El tablero del resultado es una opción: el suyo puede tener otros gráficos.</p>
+                            <p>Divida el código en funciones: <code>cargar()</code>, <code>calcular_indicadores()</code>, <code>crear_tablero()</code> y <code>crear_reporte()</code>. Así puede probar cada parte por separado. El tablero del resultado es una opción: el suyo puede tener otros gráficos.</p>
                             </details>
                             <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
                             <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver resultado esperado</summary>

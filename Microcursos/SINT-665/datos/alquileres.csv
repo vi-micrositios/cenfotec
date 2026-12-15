@@ -1,0 +1,1501 @@
+zona,area_m2,habitaciones,amueblado,parqueos,antiguedad,km_universidad,alquiler_miles
+Escazú,89,4,No,2,24,3.0,694
+San Pedro,69,2,No,1,30,4.7,383
+Escazú,40,1,No,2,16,5.1,444
+Escazú,106,3,No,2,17,8.9,694
+Heredia,88,3,No,1,29,2.0,477
+Desamparados,115,3,Sí,0,19,0.9,510
+Escazú,61,1,No,0,17,1.6,425
+Desamparados,90,4,Sí,1,27,5.9,440
+Heredia,65,2,No,0,22,1.5,297
+Heredia,95,3,No,1,34,3.6,515
+San Pedro,120,4,Sí,0,27,3.6,664
+Heredia,52,1,No,2,10,1.5,318
+Curridabat,54,1,No,0,6,3.8,362
+Desamparados,41,2,No,0,13,0.4,267
+Escazú,54,1,No,2,14,2.4,517
+Curridabat,99,3,No,1,26,2.0,544
+Escazú,87,3,No,2,26,2.3,568
+Desamparados,97,3,No,2,9,1.2,486
+Escazú,79,3,Sí,2,7,4.5,689
+Escazú,81,2,Sí,0,12,7.8,603
+Desamparados,46,1,No,1,26,3.9,201
+Curridabat,73,2,No,2,33,6.4,412
+Desamparados,107,3,Sí,1,25,3.0,478
+Escazú,100,3,Sí,1,28,4.3,669
+Curridabat,114,3,Sí,0,32,0.9,603
+San Pedro,90,3,Sí,1,3,2.5,616
+Escazú,83,1,Sí,1,21,4.1,607
+San Pedro,33,1,Sí,2,35,3.6,341
+San Pedro,65,2,No,1,0,1.3,486
+Heredia,68,3,Sí,1,10,4.7,436
+Curridabat,81,2,No,1,22,1.6,477
+Heredia,93,3,No,1,0,1.2,572
+Escazú,58,3,No,1,27,3.0,511
+Heredia,38,1,No,1,29,1.3,212
+Heredia,97,3,No,1,17,9.9,478
+Curridabat,95,2,No,1,3,5.7,575
+Heredia,43,1,Sí,1,21,1.3,314
+San Pedro,47,1,Sí,2,20,1.3,431
+San Pedro,43,1,No,2,13,3.1,352
+Escazú,32,1,No,0,25,3.5,316
+San Pedro,97,3,No,0,13,1.5,523
+Desamparados,70,3,No,2,13,2.0,484
+San Pedro,70,2,No,1,16,2.3,437
+Curridabat,54,1,No,2,22,5.4,374
+San Pedro,84,3,No,2,24,1.8,530
+Curridabat,45,1,No,0,30,2.7,296
+Desamparados,96,3,No,2,8,7.7,411
+Desamparados,80,2,No,1,29,1.7,359
+San Pedro,82,2,Sí,2,13,1.2,579
+Desamparados,48,2,No,1,21,2.3,177
+Desamparados,65,3,No,0,11,1.9,316
+San Pedro,145,4,No,0,19,4.4,719
+Heredia,49,1,No,2,3,11.7,290
+Desamparados,80,4,No,2,1,1.3,468
+Heredia,95,4,Sí,1,31,3.0,563
+Curridabat,99,3,No,0,9,2.2,547
+Curridabat,103,4,Sí,1,30,1.6,598
+Desamparados,67,2,No,0,10,6.6,275
+Desamparados,55,2,No,0,32,5.1,212
+Heredia,61,2,No,1,1,2.8,419
+San Pedro,71,3,No,0,30,0.4,418
+Escazú,53,1,Sí,0,21,1.8,499
+Escazú,55,2,Sí,2,0,0.9,681
+Escazú,95,3,No,2,28,3.4,569
+Heredia,80,2,No,2,29,3.5,440
+Curridabat,77,3,No,1,22,2.4,392
+Desamparados,58,1,Sí,0,25,4.8,330
+San Pedro,47,1,No,2,19,3.3,365
+Desamparados,75,2,No,1,10,8.1,335
+Heredia,70,2,No,2,11,0.7,479
+Escazú,127,4,Sí,1,13,0.8,840
+Escazú,105,4,No,2,19,3.3,699
+Heredia,50,1,No,2,17,3.6,346
+Curridabat,65,2,No,1,6,5.7,488
+Desamparados,79,2,No,2,22,2.2,412
+Escazú,64,2,No,0,16,7.2,464
+Escazú,106,4,No,2,34,3.7,714
+Desamparados,86,2,Sí,0,16,2.9,497
+Escazú,62,3,Sí,0,8,4.2,580
+Desamparados,78,2,Sí,0,20,5.9,355
+San Pedro,45,2,Sí,2,34,2.1,404
+Desamparados,96,3,No,2,19,2.9,499
+Heredia,49,1,No,2,13,3.5,341
+Escazú,54,2,Sí,1,31,3.0,553
+Curridabat,114,4,Sí,0,4,2.0,669
+Escazú,25,1,Sí,2,27,1.1,448
+Escazú,110,3,Sí,1,22,1.4,739
+Escazú,68,2,No,2,11,2.3,596
+Escazú,92,3,No,2,0,3.7,721
+San Pedro,79,3,Sí,0,0,1.8,545
+Desamparados,48,1,No,2,28,2.2,209
+Escazú,59,1,No,2,19,2.9,502
+San Pedro,55,2,No,0,26,3.9,334
+San Pedro,45,1,No,0,19,2.3,311
+Escazú,90,3,No,2,0,1.1,718
+Heredia,67,2,Sí,2,33,1.8,423
+Desamparados,63,2,Sí,0,0,4.9,395
+Heredia,76,3,Sí,0,30,1.5,472
+Heredia,69,3,Sí,1,5,3.3,430
+Desamparados,83,3,Sí,1,6,3.0,468
+Escazú,81,2,No,2,21,4.1,507
+Curridabat,28,1,No,1,16,3.7,314
+San Pedro,33,1,No,2,1,2.9,316
+Heredia,62,2,No,2,32,2.2,330
+Curridabat,51,1,Sí,0,16,5.4,334
+San Pedro,55,1,No,0,2,2.5,385
+Heredia,45,1,Sí,1,16,0.6,367
+Heredia,44,1,Sí,1,18,3.4,306
+San Pedro,50,1,No,1,28,8.4,261
+Heredia,68,3,No,0,12,1.7,418
+Desamparados,84,3,No,0,9,3.4,398
+Escazú,51,1,No,1,11,2.1,430
+Heredia,57,2,Sí,1,7,0.9,438
+Heredia,120,3,Sí,1,21,2.9,671
+San Pedro,105,4,No,1,32,0.4,574
+Curridabat,76,2,Sí,0,14,2.5,454
+Escazú,58,2,No,0,10,4.3,435
+Curridabat,33,1,No,1,34,2.3,225
+Escazú,61,3,Sí,2,33,4.1,591
+Escazú,26,1,No,1,12,3.2,358
+San Pedro,69,2,No,0,13,4.3,331
+Heredia,45,2,No,2,0,4.4,398
+San Pedro,56,2,Sí,2,20,0.8,485
+Curridabat,67,2,No,2,22,1.5,496
+Curridabat,79,3,No,0,34,3.2,432
+San Pedro,86,3,No,1,0,5.0,496
+Escazú,96,4,Sí,1,33,1.1,657
+Curridabat,83,2,Sí,1,10,8.1,508
+Heredia,28,1,No,0,8,1.3,260
+Desamparados,92,3,No,2,0,2.6,491
+San Pedro,30,1,No,1,26,1.8,283
+Desamparados,78,2,No,0,4,4.2,448
+San Pedro,45,1,No,1,2,1.9,308
+Heredia,36,1,No,0,31,1.5,228
+Heredia,60,2,No,2,20,1.3,399
+Desamparados,63,2,No,2,22,1.6,340
+San Pedro,60,1,Sí,1,4,7.2,487
+Escazú,58,2,No,1,3,4.2,554
+San Pedro,44,1,No,2,26,3.1,328
+Escazú,61,2,No,2,12,1.6,549
+Desamparados,62,3,Sí,2,7,4.3,408
+Desamparados,66,2,No,1,11,1.9,368
+Curridabat,132,4,No,0,19,4.5,700
+Heredia,40,1,No,2,11,5.1,289
+Escazú,108,3,No,2,15,2.2,701
+Heredia,52,2,No,2,25,1.6,360
+Escazú,88,3,Sí,2,28,2.2,656
+San Pedro,69,3,No,2,9,6.6,425
+Escazú,83,2,No,0,6,1.9,599
+San Pedro,69,2,Sí,1,27,1.7,475
+Escazú,97,3,Sí,2,8,2.1,751
+Curridabat,83,3,No,2,2,2.7,532
+Curridabat,75,2,No,2,25,6.9,440
+Desamparados,87,2,Sí,2,2,2.6,558
+San Pedro,73,3,No,0,12,3.1,424
+Curridabat,74,2,No,1,21,2.9,388
+Curridabat,91,3,Sí,2,20,3.7,600
+Heredia,85,3,Sí,1,30,2.0,523
+Curridabat,87,3,Sí,2,28,5.4,551
+Escazú,69,3,No,2,31,2.8,555
+San Pedro,75,2,No,2,5,3.9,497
+Desamparados,43,1,No,0,5,0.8,216
+Desamparados,101,4,Sí,2,7,0.4,533
+Curridabat,64,1,No,2,29,5.9,360
+San Pedro,56,1,No,1,19,3.0,351
+Curridabat,107,4,No,1,34,2.5,548
+Heredia,58,2,No,1,21,1.5,324
+San Pedro,25,1,Sí,0,19,3.3,263
+Escazú,63,3,No,0,16,1.0,547
+Curridabat,76,2,No,0,3,9.6,402
+San Pedro,104,3,No,0,30,1.7,520
+Desamparados,25,1,No,0,12,6.7,102
+San Pedro,42,1,No,0,5,2.9,382
+Curridabat,73,2,Sí,2,10,1.6,562
+Desamparados,85,2,Sí,0,0,5.0,453
+Desamparados,84,2,No,1,33,4.0,355
+Heredia,61,2,Sí,2,20,1.8,413
+Escazú,88,2,No,1,15,1.9,588
+Desamparados,83,3,No,0,27,9.2,337
+Curridabat,101,3,No,1,10,2.6,538
+Escazú,55,2,Sí,2,24,4.5,532
+Heredia,94,3,Sí,1,6,4.9,557
+Desamparados,58,2,No,0,17,1.5,272
+Desamparados,118,4,No,1,20,0.6,532
+San Pedro,76,2,No,1,24,3.6,430
+Escazú,77,3,No,2,35,4.9,540
+Desamparados,90,2,No,0,26,2.3,424
+Heredia,31,1,Sí,1,3,1.8,373
+Desamparados,57,2,No,1,34,4.3,293
+Curridabat,89,3,No,0,20,3.1,458
+San Pedro,41,1,Sí,2,34,8.8,339
+Heredia,56,1,No,2,29,1.7,353
+Desamparados,41,2,No,2,29,1.3,284
+San Pedro,121,4,Sí,2,24,1.9,750
+Curridabat,39,2,No,1,11,7.4,295
+Heredia,103,3,No,2,12,3.4,554
+Desamparados,59,2,No,1,9,3.8,350
+Curridabat,54,1,Sí,1,19,8.9,383
+Desamparados,110,3,No,2,12,1.8,546
+Curridabat,74,2,No,2,33,2.6,451
+San Pedro,86,2,No,2,16,2.9,473
+Heredia,64,2,Sí,2,8,5.2,470
+Heredia,90,3,No,2,18,1.9,528
+Desamparados,80,2,Sí,1,8,1.4,485
+Desamparados,56,3,No,1,13,3.1,324
+Curridabat,130,4,Sí,1,28,6.1,716
+Desamparados,78,2,No,1,11,5.0,363
+Escazú,82,2,Sí,0,24,2.4,644
+Desamparados,49,2,No,2,16,2.4,276
+Desamparados,54,2,No,1,32,3.5,252
+Heredia,102,3,No,2,24,2.7,539
+Heredia,113,3,No,0,7,1.3,557
+Heredia,63,1,No,0,28,1.1,320
+Escazú,65,2,No,2,6,1.7,563
+Desamparados,59,2,No,2,6,2.5,361
+San Pedro,73,2,Sí,1,26,6.9,469
+Desamparados,103,3,Sí,2,23,0.9,563
+Escazú,67,2,No,2,31,1.8,503
+Escazú,71,1,Sí,2,16,1.5,602
+San Pedro,120,4,Sí,1,0,1.6,717
+Heredia,102,3,No,1,15,4.8,536
+Curridabat,25,1,Sí,1,10,1.0,379
+Heredia,71,2,No,2,30,5.3,391
+San Pedro,79,3,No,1,0,2.0,545
+Escazú,65,2,No,2,20,2.8,525
+San Pedro,99,2,No,2,15,6.2,573
+Curridabat,79,3,No,1,12,2.5,460
+Curridabat,117,3,Sí,2,18,1.6,673
+San Pedro,56,1,No,0,12,2.1,374
+San Pedro,32,1,Sí,0,31,5.6,285
+San Pedro,70,2,No,0,34,1.5,354
+San Pedro,81,2,Sí,1,31,1.4,508
+Desamparados,59,2,No,1,6,2.6,296
+Escazú,107,3,Sí,0,18,6.3,692
+Curridabat,65,3,Sí,2,30,5.4,446
+Heredia,94,3,Sí,2,11,9.2,568
+Escazú,54,1,Sí,1,1,1.8,576
+Escazú,43,1,No,2,15,4.6,430
+Heredia,78,3,No,1,12,4.8,460
+San Pedro,96,3,No,2,8,0.5,581
+San Pedro,105,4,Sí,0,32,6.4,528
+Desamparados,71,2,No,2,8,1.4,430
+Heredia,56,2,Sí,2,21,0.4,362
+San Pedro,89,3,Sí,0,26,3.8,539
+Desamparados,44,1,Sí,2,7,6.3,289
+Heredia,69,2,No,0,5,0.6,411
+Curridabat,34,2,No,0,28,4.1,257
+Curridabat,67,3,No,2,25,1.0,461
+Escazú,100,3,Sí,1,11,3.0,708
+Heredia,65,2,No,1,26,3.0,347
+Heredia,71,2,Sí,1,20,0.7,457
+Heredia,84,3,No,0,26,1.6,463
+San Pedro,81,3,Sí,1,12,2.0,636
+Curridabat,44,2,Sí,2,35,9.7,357
+Escazú,52,1,Sí,0,11,6.4,437
+Heredia,25,1,Sí,0,27,0.7,255
+Escazú,72,3,No,2,31,12.0,473
+San Pedro,55,3,Sí,1,6,1.6,541
+San Pedro,76,3,No,2,16,2.5,471
+Desamparados,50,2,Sí,2,18,4.2,347
+Heredia,49,1,No,1,24,1.2,319
+Curridabat,84,3,Sí,1,23,2.8,647
+San Pedro,63,2,No,2,18,2.6,463
+San Pedro,86,3,Sí,1,14,3.5,577
+Desamparados,26,1,Sí,2,10,1.7,256
+Escazú,57,2,Sí,2,12,8.0,572
+Curridabat,70,2,No,2,5,4.0,446
+Curridabat,53,2,No,1,24,2.5,310
+Desamparados,40,1,No,2,0,5.7,338
+Escazú,75,2,No,1,12,1.9,527
+Heredia,97,4,Sí,0,3,10.6,502
+San Pedro,113,3,No,1,30,0.4,528
+San Pedro,98,4,No,2,34,0.9,551
+Escazú,52,1,No,1,22,2.6,412
+San Pedro,80,3,Sí,1,29,2.3,502
+Heredia,52,3,Sí,2,8,1.1,438
+Escazú,47,1,No,1,16,0.3,474
+Heredia,72,2,Sí,0,4,3.1,444
+Desamparados,63,2,No,2,1,2.2,353
+San Pedro,83,3,No,1,21,1.8,453
+San Pedro,81,4,No,2,2,4.3,487
+Curridabat,111,4,No,2,22,3.5,629
+San Pedro,38,1,Sí,2,34,3.8,321
+San Pedro,120,4,Sí,0,6,1.4,783
+Desamparados,25,1,No,2,22,0.5,198
+San Pedro,110,3,No,2,15,4.0,578
+San Pedro,68,1,No,0,17,1.4,427
+Desamparados,79,2,No,2,8,3.9,433
+Curridabat,80,3,No,0,1,3.8,518
+San Pedro,72,3,No,1,22,2.8,480
+San Pedro,66,2,No,1,5,3.0,448
+Escazú,105,3,Sí,2,34,8.0,701
+Heredia,105,2,Sí,1,19,3.6,600
+Heredia,73,2,No,2,15,3.7,418
+Heredia,70,2,Sí,0,14,3.2,485
+Escazú,82,2,No,0,26,4.5,517
+San Pedro,104,4,No,0,34,5.0,531
+Curridabat,71,2,No,0,12,2.1,429
+San Pedro,68,2,No,0,35,1.3,364
+San Pedro,48,1,Sí,2,26,2.3,406
+Curridabat,54,1,No,2,32,2.7,325
+Curridabat,29,1,No,1,31,2.9,248
+Escazú,83,2,Sí,1,25,0.9,708
+Heredia,81,2,No,2,9,7.1,457
+Heredia,61,3,No,0,12,2.4,425
+Heredia,44,1,No,2,33,7.5,275
+Desamparados,72,3,No,1,16,3.7,381
+San Pedro,46,1,No,0,20,0.9,313
+Desamparados,84,4,No,0,8,9.1,415
+Escazú,93,3,No,1,17,2.5,621
+Curridabat,117,4,No,1,17,1.4,633
+Heredia,130,4,No,1,20,2.7,649
+Escazú,70,2,No,2,11,1.6,519
+San Pedro,74,2,Sí,1,9,2.4,562
+San Pedro,63,2,No,0,20,1.3,383
+Desamparados,36,1,No,1,23,2.6,197
+Desamparados,99,4,No,1,2,0.6,538
+Heredia,74,3,No,2,21,3.1,461
+Desamparados,72,2,No,0,19,3.3,355
+Heredia,75,1,Sí,1,6,2.0,472
+Desamparados,84,3,No,2,0,1.9,440
+Desamparados,53,1,Sí,1,22,3.7,257
+San Pedro,64,1,Sí,1,27,6.3,397
+Curridabat,117,3,No,0,30,4.8,556
+Heredia,73,2,No,0,22,1.4,370
+Desamparados,66,2,No,0,6,3.2,366
+Heredia,50,2,No,1,32,5.5,312
+Curridabat,92,2,Sí,2,31,1.6,582
+Escazú,64,2,No,1,16,1.0,515
+Desamparados,87,2,Sí,1,11,2.5,471
+Escazú,79,4,No,0,21,6.8,542
+Desamparados,57,1,No,1,23,5.5,324
+Escazú,31,1,Sí,2,13,5.9,401
+Heredia,68,3,No,2,32,2.1,453
+Heredia,66,1,No,1,27,1.2,358
+Escazú,67,2,Sí,2,34,1.0,559
+Escazú,65,1,No,0,10,6.3,487
+San Pedro,81,3,No,0,21,2.4,484
+Curridabat,54,2,Sí,1,24,2.9,436
+Escazú,61,2,Sí,0,32,5.9,449
+Escazú,44,1,No,1,7,2.3,417
+San Pedro,124,4,No,1,10,5.9,613
+San Pedro,120,4,No,0,35,1.2,602
+San Pedro,52,1,No,0,21,7.3,254
+Escazú,96,3,No,1,2,3.8,642
+San Pedro,73,2,No,1,25,2.6,426
+San Pedro,51,2,No,2,27,8.2,319
+San Pedro,73,3,Sí,2,24,1.1,503
+Heredia,110,4,Sí,2,30,3.8,635
+Heredia,49,1,Sí,0,1,2.8,406
+Curridabat,82,2,No,1,0,2.1,534
+Curridabat,98,3,Sí,2,33,4.7,590
+San Pedro,37,1,No,0,26,2.3,295
+Desamparados,91,3,Sí,2,21,9.9,408
+San Pedro,76,2,No,2,21,4.1,451
+Escazú,84,3,No,0,6,1.1,559
+Desamparados,89,3,Sí,1,22,11.5,420
+Heredia,55,2,No,2,35,4.0,299
+Desamparados,45,2,Sí,0,30,0.6,288
+Curridabat,37,2,No,0,35,8.5,228
+Desamparados,83,2,No,2,11,6.5,395
+San Pedro,25,1,Sí,2,21,1.0,430
+Desamparados,77,2,No,0,30,1.8,268
+Desamparados,62,2,No,2,14,1.8,378
+Curridabat,82,3,No,1,1,3.4,485
+Desamparados,57,2,Sí,2,0,3.6,399
+Desamparados,83,3,Sí,1,23,2.7,398
+Desamparados,103,3,Sí,1,13,4.9,498
+Desamparados,89,3,Sí,1,26,4.6,479
+Heredia,104,4,No,2,17,4.2,590
+Heredia,68,1,No,0,27,5.5,321
+San Pedro,85,3,No,2,26,0.9,580
+Escazú,45,1,Sí,2,35,3.4,500
+Desamparados,25,1,Sí,0,18,3.5,215
+San Pedro,34,1,No,0,18,2.7,267
+San Pedro,54,2,No,2,10,8.0,403
+Escazú,71,2,Sí,0,27,5.0,536
+Escazú,56,2,No,1,33,2.3,461
+Escazú,109,3,No,2,18,3.6,690
+Heredia,28,1,Sí,2,2,1.3,349
+Heredia,39,1,No,2,2,2.9,343
+Curridabat,51,2,No,1,9,2.9,360
+Curridabat,41,1,Sí,0,16,3.6,314
+San Pedro,103,3,Sí,2,19,9.5,571
+Desamparados,62,2,Sí,2,29,2.3,306
+San Pedro,90,3,No,1,3,4.7,503
+San Pedro,45,1,Sí,2,2,1.4,482
+Desamparados,105,4,No,2,24,2.0,585
+Curridabat,110,4,No,0,23,2.2,607
+Escazú,97,3,No,1,0,4.3,636
+Curridabat,39,1,Sí,0,22,2.1,304
+San Pedro,65,3,No,0,33,7.1,347
+Escazú,103,3,No,2,22,2.6,675
+Escazú,67,3,Sí,0,26,1.4,566
+Heredia,77,3,No,2,0,3.2,477
+Curridabat,92,4,Sí,2,22,4.8,613
+Heredia,98,3,No,2,25,1.3,445
+San Pedro,27,1,No,2,9,5.4,283
+Curridabat,48,2,No,1,0,2.5,459
+Heredia,77,2,No,2,8,1.8,486
+San Pedro,70,4,No,0,2,1.4,528
+Heredia,71,2,Sí,0,12,3.0,422
+Heredia,25,1,No,1,6,5.4,227
+Escazú,43,2,No,0,12,4.6,384
+Desamparados,42,2,Sí,1,32,0.7,298
+Desamparados,93,3,No,1,35,2.4,436
+Heredia,71,3,No,2,20,5.4,417
+Heredia,105,3,No,2,21,5.8,577
+Desamparados,89,2,Sí,0,35,4.2,406
+Heredia,33,1,No,0,34,10.3,123
+Desamparados,75,2,Sí,2,18,3.9,426
+Curridabat,68,2,No,2,10,2.8,451
+Escazú,46,2,Sí,1,28,3.6,471
+Desamparados,67,2,No,1,33,4.6,314
+San Pedro,94,4,No,2,30,1.3,526
+Heredia,67,1,No,2,18,1.9,389
+Curridabat,66,2,No,2,10,3.1,431
+Escazú,64,1,No,1,20,1.6,512
+Heredia,53,1,No,0,21,2.9,312
+Escazú,51,2,No,0,29,2.9,406
+San Pedro,76,3,No,2,0,1.2,615
+Escazú,106,3,Sí,1,9,1.9,774
+Desamparados,54,2,Sí,0,19,1.7,348
+Desamparados,64,4,Sí,1,22,2.2,435
+Curridabat,91,3,Sí,0,34,1.5,501
+Escazú,98,3,No,2,34,4.3,597
+Desamparados,101,4,Sí,2,21,5.0,523
+Escazú,95,4,No,2,0,5.1,733
+Curridabat,33,1,Sí,0,3,4.0,372
+Curridabat,82,2,Sí,1,26,4.7,485
+Desamparados,47,2,No,1,4,2.7,272
+Desamparados,89,3,Sí,0,33,1.8,413
+Heredia,77,3,No,1,24,2.1,429
+San Pedro,41,1,No,0,23,6.6,234
+Curridabat,96,3,Sí,1,31,5.7,606
+San Pedro,82,2,No,1,30,9.8,371
+Curridabat,69,3,Sí,0,12,1.6,488
+Curridabat,64,2,Sí,0,4,5.6,435
+Curridabat,63,2,No,0,34,5.3,402
+Desamparados,61,2,Sí,1,3,5.9,431
+Curridabat,31,1,No,1,24,4.4,300
+Curridabat,108,4,No,2,29,0.6,602
+Heredia,60,2,No,2,15,2.2,472
+Curridabat,71,2,No,0,10,2.4,345
+Desamparados,65,2,No,1,10,0.5,366
+Heredia,50,1,Sí,1,17,1.0,403
+Escazú,54,1,No,1,1,3.6,458
+San Pedro,90,3,No,0,33,1.2,495
+Escazú,71,1,Sí,2,9,1.5,630
+Desamparados,83,3,Sí,1,26,2.7,418
+Desamparados,55,2,Sí,0,29,6.8,265
+Escazú,41,1,No,2,24,5.5,443
+Desamparados,103,4,No,0,11,4.3,506
+Desamparados,107,3,Sí,1,30,8.6,499
+Heredia,110,3,No,1,27,3.5,564
+San Pedro,95,2,No,0,7,5.0,569
+San Pedro,49,2,No,1,5,1.6,419
+Desamparados,100,3,No,0,24,3.9,378
+San Pedro,69,1,No,0,4,0.6,431
+Curridabat,88,3,No,2,31,1.9,538
+Heredia,98,3,Sí,1,5,5.1,637
+San Pedro,83,2,No,2,31,0.7,417
+San Pedro,52,2,No,2,21,2.5,403
+Escazú,44,2,No,0,7,1.4,518
+Escazú,53,1,No,1,11,3.7,463
+Heredia,120,3,No,2,28,2.6,619
+San Pedro,62,2,No,0,33,2.2,323
+Desamparados,66,2,No,2,18,1.6,336
+San Pedro,59,2,No,2,4,6.7,442
+Curridabat,84,2,Sí,2,2,1.8,557
+Desamparados,40,1,Sí,2,2,1.4,313
+Heredia,52,1,Sí,1,25,8.8,296
+Escazú,87,3,No,0,9,3.4,598
+San Pedro,77,2,Sí,0,3,1.9,545
+Curridabat,93,2,Sí,2,29,10.4,568
+Desamparados,78,2,No,1,2,4.2,418
+San Pedro,106,4,Sí,1,29,2.9,643
+Heredia,25,1,No,0,1,3.3,243
+Heredia,57,2,No,1,3,1.0,383
+San Pedro,81,2,No,0,14,2.8,450
+Heredia,61,2,No,0,14,4.8,320
+San Pedro,34,1,No,0,3,1.4,274
+Desamparados,54,1,No,0,33,2.8,222
+Heredia,77,3,No,1,26,7.7,330
+Escazú,78,2,Sí,2,31,6.2,604
+Curridabat,84,2,Sí,1,11,7.8,539
+Escazú,25,1,No,0,34,0.9,319
+Heredia,32,1,No,0,12,1.5,269
+San Pedro,71,2,Sí,0,29,4.0,485
+Curridabat,54,1,No,1,23,0.4,319
+Desamparados,109,3,Sí,2,10,4.6,508
+Desamparados,122,3,Sí,1,11,4.7,651
+Heredia,49,1,No,0,9,3.3,265
+Curridabat,74,2,No,0,13,2.2,424
+Escazú,88,3,No,1,6,3.8,568
+Curridabat,62,3,No,0,16,5.0,439
+Desamparados,63,3,Sí,2,19,2.7,451
+San Pedro,59,2,No,1,7,3.2,468
+Heredia,30,1,Sí,2,31,3.5,273
+Heredia,25,1,Sí,2,27,2.5,271
+Heredia,51,2,Sí,1,19,4.4,378
+Desamparados,99,3,No,0,18,2.3,470
+Curridabat,69,2,No,0,15,2.2,383
+Curridabat,97,4,No,2,3,1.2,631
+San Pedro,66,2,No,0,3,7.0,417
+Curridabat,74,2,No,2,20,2.4,415
+Escazú,76,2,No,2,13,2.8,591
+Desamparados,99,3,Sí,2,35,4.4,492
+San Pedro,73,2,No,2,29,13.0,339
+Heredia,59,2,Sí,2,10,4.2,437
+Curridabat,80,2,Sí,1,20,5.3,510
+Escazú,101,2,Sí,0,12,4.4,625
+Escazú,64,2,No,2,1,2.1,606
+Escazú,77,3,No,2,5,8.0,642
+Curridabat,29,1,No,1,34,1.4,198
+Curridabat,76,1,No,1,33,2.0,438
+Desamparados,72,3,Sí,0,20,4.7,378
+Curridabat,52,3,Sí,1,5,2.9,492
+Heredia,67,2,Sí,2,34,2.9,393
+Curridabat,50,1,No,1,28,1.0,369
+San Pedro,47,1,Sí,2,22,3.1,407
+Heredia,72,2,No,1,10,6.7,381
+Heredia,49,1,No,0,22,2.3,271
+Desamparados,90,3,Sí,1,24,1.1,507
+Escazú,81,2,No,0,18,1.5,564
+Escazú,94,2,Sí,1,9,0.4,698
+Escazú,69,2,No,1,25,0.6,504
+Curridabat,47,1,No,0,10,4.1,295
+San Pedro,77,2,No,0,4,2.3,480
+San Pedro,75,2,No,0,1,1.6,479
+Curridabat,66,2,No,0,6,2.9,457
+San Pedro,71,2,No,2,14,2.5,504
+Heredia,64,1,No,2,7,4.4,402
+Desamparados,87,3,Sí,2,10,1.4,559
+San Pedro,69,2,No,0,1,2.0,434
+San Pedro,110,4,No,2,15,0.7,741
+San Pedro,48,2,Sí,1,19,4.8,388
+Escazú,25,1,Sí,1,26,5.4,297
+San Pedro,52,1,Sí,2,25,4.7,407
+Escazú,98,4,Sí,0,29,2.5,652
+Desamparados,42,1,Sí,0,30,1.0,259
+San Pedro,35,1,No,2,17,2.2,308
+Curridabat,74,2,Sí,0,22,2.1,532
+Desamparados,72,2,No,0,4,3.5,350
+Escazú,48,2,No,0,32,3.1,396
+Desamparados,85,2,Sí,0,29,3.9,424
+Curridabat,126,4,Sí,1,35,4.2,727
+Escazú,47,1,No,2,27,0.8,451
+Desamparados,77,2,No,0,35,1.6,285
+Desamparados,69,1,No,2,0,2.1,395
+San Pedro,81,3,No,1,5,4.8,563
+Escazú,124,4,No,0,6,2.6,738
+Heredia,97,4,No,0,17,8.7,499
+Curridabat,61,2,Sí,2,6,0.6,531
+Curridabat,70,3,No,0,3,1.5,436
+Curridabat,68,3,No,0,21,3.0,411
+Heredia,81,2,No,1,31,4.0,444
+Desamparados,48,1,Sí,2,0,1.9,377
+Heredia,70,2,No,1,22,3.1,380
+Heredia,64,2,Sí,1,35,3.5,372
+San Pedro,69,2,No,2,2,3.1,415
+Curridabat,25,1,No,2,9,3.3,265
+Desamparados,62,2,No,2,25,3.4,299
+San Pedro,83,2,No,1,9,4.4,474
+Desamparados,64,1,No,1,10,3.7,278
+Heredia,74,3,Sí,2,13,2.4,508
+Heredia,38,1,No,2,6,5.3,392
+San Pedro,74,2,No,1,15,0.8,441
+Desamparados,73,2,No,1,1,0.8,398
+San Pedro,101,3,No,0,18,5.0,520
+Escazú,78,3,Sí,2,2,6.7,634
+Escazú,79,2,No,1,35,3.5,501
+Heredia,94,2,Sí,1,32,2.4,509
+Curridabat,45,2,Sí,2,5,5.1,415
+Heredia,103,4,No,0,29,0.8,558
+San Pedro,86,2,No,2,13,1.7,509
+San Pedro,65,2,No,1,15,12.3,337
+San Pedro,47,2,No,1,6,0.4,416
+San Pedro,86,4,No,1,20,1.0,530
+Desamparados,74,2,No,1,35,7.9,274
+Curridabat,63,2,No,2,27,1.0,379
+Curridabat,105,3,Sí,0,26,0.6,610
+Curridabat,57,3,No,0,16,3.3,404
+Escazú,100,4,No,2,24,3.6,693
+Desamparados,39,1,Sí,0,34,1.8,200
+Curridabat,70,2,No,2,12,6.5,396
+San Pedro,95,3,No,2,6,0.7,569
+Curridabat,42,1,No,0,9,0.5,312
+Heredia,32,1,Sí,0,31,0.8,304
+Curridabat,59,1,Sí,1,1,1.2,465
+Heredia,78,3,No,1,8,4.8,467
+Escazú,49,1,No,2,20,3.0,454
+Desamparados,64,2,No,0,7,4.0,281
+San Pedro,62,2,Sí,2,20,4.5,453
+Escazú,95,4,No,2,7,2.3,700
+Heredia,62,3,No,0,13,5.9,378
+Escazú,110,4,No,1,17,2.0,743
+Escazú,83,3,No,1,11,6.3,591
+San Pedro,79,2,Sí,1,33,1.8,508
+Heredia,112,3,Sí,2,35,2.4,609
+Heredia,37,1,Sí,2,5,1.2,439
+Desamparados,32,1,No,1,26,1.5,200
+Curridabat,74,3,No,1,24,0.4,435
+Desamparados,69,2,No,0,31,4.1,261
+Escazú,78,3,No,2,28,5.8,533
+Heredia,66,2,No,2,18,3.1,353
+Heredia,67,2,No,0,16,1.3,379
+Escazú,109,3,No,1,18,3.6,640
+Curridabat,53,2,No,0,7,1.9,389
+Heredia,103,3,Sí,2,6,4.2,623
+Curridabat,51,1,No,0,21,1.1,310
+Curridabat,42,2,No,1,30,4.1,267
+Escazú,53,2,No,0,32,4.8,419
+Heredia,53,2,No,2,21,2.2,352
+Curridabat,89,2,Sí,1,7,5.3,530
+Curridabat,75,2,No,2,5,2.5,550
+Desamparados,62,2,No,1,17,2.7,221
+Desamparados,71,2,No,0,16,6.9,260
+Heredia,57,1,No,2,1,3.7,370
+Heredia,83,3,Sí,0,18,2.5,490
+Heredia,56,2,No,0,21,2.0,337
+Escazú,83,3,No,0,8,3.8,591
+San Pedro,51,3,No,0,35,2.1,256
+Heredia,74,3,Sí,0,29,1.6,441
+Escazú,66,1,No,1,6,2.1,538
+San Pedro,95,3,Sí,1,31,4.2,546
+Escazú,88,4,No,1,12,2.6,649
+Curridabat,88,2,No,2,35,4.1,457
+San Pedro,66,3,No,2,22,1.8,385
+Curridabat,95,3,No,2,20,2.4,536
+Heredia,43,1,No,0,32,4.9,180
+San Pedro,86,2,Sí,2,3,3.5,551
+Escazú,101,3,No,0,1,3.2,685
+Escazú,76,3,No,1,28,3.5,575
+Heredia,98,3,No,2,8,2.2,589
+Heredia,57,2,No,1,15,0.9,420
+Escazú,43,2,No,0,8,2.6,404
+Desamparados,61,2,No,0,15,2.4,293
+San Pedro,103,3,No,2,35,6.2,554
+San Pedro,73,2,No,1,9,1.6,509
+San Pedro,64,2,Sí,0,34,5.8,360
+Heredia,93,3,No,0,14,3.6,523
+Heredia,98,3,Sí,0,34,2.2,491
+San Pedro,48,2,Sí,2,1,2.8,506
+Heredia,75,1,Sí,2,18,2.2,476
+Escazú,101,3,No,1,20,1.7,703
+Escazú,69,2,No,1,30,1.4,475
+Desamparados,114,3,No,0,8,5.7,442
+Desamparados,76,1,No,1,13,20.3,234
+San Pedro,55,2,Sí,0,19,4.2,438
+Heredia,60,2,No,2,27,1.7,325
+Heredia,29,1,Sí,2,11,4.1,297
+Escazú,56,1,Sí,2,24,5.8,455
+Heredia,25,1,Sí,0,16,4.8,274
+Heredia,90,2,Sí,2,14,4.5,502
+San Pedro,52,2,Sí,0,19,1.3,411
+Curridabat,101,3,No,2,6,8.1,528
+Curridabat,104,4,No,0,16,4.6,539
+Desamparados,64,2,No,0,20,1.4,258
+San Pedro,89,2,No,0,14,2.6,458
+Desamparados,77,2,No,2,16,2.0,352
+Escazú,89,4,Sí,0,4,2.8,752
+Desamparados,54,2,No,2,24,7.1,236
+Heredia,88,2,No,1,0,5.8,498
+Heredia,62,2,No,2,7,3.4,402
+Heredia,70,2,No,2,6,5.1,478
+Escazú,69,2,Sí,2,12,9.9,578
+San Pedro,99,3,No,2,14,2.2,559
+Escazú,87,3,Sí,2,28,2.1,667
+Curridabat,54,2,Sí,2,22,2.3,484
+Desamparados,86,3,No,1,3,2.2,496
+Escazú,61,1,Sí,1,7,3.0,549
+Curridabat,126,4,No,0,30,4.0,543
+Heredia,76,1,No,1,18,3.6,441
+Curridabat,77,2,No,2,2,4.3,430
+Curridabat,39,1,No,1,6,0.6,340
+Curridabat,113,4,No,2,15,1.1,597
+Escazú,91,3,No,1,35,2.0,632
+Curridabat,100,3,Sí,1,13,2.6,582
+Curridabat,114,4,Sí,2,7,1.0,726
+Heredia,64,2,No,0,30,10.0,257
+San Pedro,49,1,No,0,35,1.8,279
+Heredia,59,1,No,0,31,0.3,320
+Escazú,76,2,No,0,22,0.9,521
+Desamparados,48,2,No,2,3,3.0,393
+San Pedro,80,2,No,2,23,5.0,438
+Curridabat,47,2,No,0,2,4.7,322
+Escazú,74,2,Sí,1,23,4.2,551
+Curridabat,69,2,No,0,32,1.2,357
+Curridabat,45,2,Sí,0,33,2.3,395
+San Pedro,74,3,Sí,2,30,4.4,533
+Curridabat,71,2,No,2,31,3.9,430
+Desamparados,77,2,No,2,17,1.7,372
+San Pedro,124,3,Sí,1,27,0.3,680
+Desamparados,98,3,No,0,18,6.0,438
+San Pedro,68,2,No,1,32,3.3,444
+San Pedro,58,2,No,0,3,1.5,418
+Escazú,25,1,No,1,1,1.4,379
+Heredia,92,1,No,1,17,1.1,457
+Heredia,72,2,Sí,1,21,1.2,461
+Escazú,57,2,Sí,1,20,8.3,492
+Heredia,52,1,No,1,11,7.8,311
+Curridabat,77,3,No,0,16,1.5,491
+Heredia,65,2,No,2,7,1.8,369
+San Pedro,60,1,No,2,13,7.2,409
+Curridabat,108,4,No,1,27,8.5,547
+Curridabat,118,3,No,2,21,3.1,605
+Desamparados,81,2,No,0,26,3.9,336
+San Pedro,56,2,No,2,4,4.0,380
+Desamparados,71,3,No,0,0,2.4,316
+Escazú,110,3,No,1,35,1.8,714
+Escazú,82,3,Sí,2,11,3.3,662
+Desamparados,81,2,No,1,12,3.8,380
+Escazú,109,3,Sí,2,27,2.9,789
+Curridabat,104,2,No,2,2,3.6,560
+San Pedro,113,4,No,1,0,5.1,668
+Curridabat,90,3,Sí,1,32,5.5,481
+Heredia,93,2,No,2,27,4.6,478
+San Pedro,52,1,No,1,9,1.0,353
+Escazú,44,1,No,0,17,1.5,393
+Escazú,52,2,No,1,6,2.5,470
+Heredia,71,3,No,1,4,1.8,385
+Curridabat,62,2,Sí,1,22,3.3,449
+Escazú,89,3,No,1,24,2.2,541
+Curridabat,60,2,No,0,18,1.5,406
+Curridabat,66,2,Sí,2,29,2.9,480
+Desamparados,42,2,No,1,18,4.4,218
+Heredia,97,3,No,0,9,3.6,508
+Escazú,71,2,Sí,2,8,2.0,616
+San Pedro,70,3,No,0,26,4.5,363
+San Pedro,34,1,No,1,13,4.3,281
+San Pedro,105,4,No,2,8,2.3,620
+Heredia,103,4,Sí,0,9,0.5,657
+Escazú,33,1,No,1,15,1.6,461
+Curridabat,97,3,No,2,1,4.2,594
+San Pedro,81,2,Sí,0,33,0.7,509
+Escazú,89,2,No,2,32,3.0,571
+San Pedro,25,1,No,1,3,3.2,305
+Desamparados,124,4,Sí,0,27,0.9,596
+Heredia,74,3,Sí,2,4,0.7,561
+Curridabat,127,3,No,0,9,4.7,631
+Desamparados,89,3,Sí,1,20,1.4,542
+San Pedro,90,3,No,1,18,4.3,467
+Escazú,43,1,Sí,0,30,3.8,410
+Curridabat,93,3,No,2,27,9.2,519
+Curridabat,122,4,No,0,19,2.2,622
+San Pedro,46,1,No,1,25,4.8,264
+San Pedro,63,2,Sí,2,19,3.3,476
+Escazú,41,1,No,1,2,4.5,441
+Desamparados,63,2,No,1,35,4.6,269
+San Pedro,75,3,Sí,2,25,2.1,530
+San Pedro,119,3,No,2,26,1.0,625
+Heredia,91,3,No,1,35,2.5,462
+San Pedro,51,1,Sí,0,17,1.5,369
+Escazú,52,2,No,2,10,3.1,523
+San Pedro,97,2,No,0,4,5.1,488
+Desamparados,85,2,No,2,27,6.3,359
+Heredia,91,3,No,2,30,5.6,500
+Escazú,65,2,Sí,1,32,5.4,541
+San Pedro,80,2,No,1,21,3.9,443
+Curridabat,51,2,Sí,2,29,1.3,370
+Curridabat,73,2,Sí,1,20,4.2,498
+Escazú,41,1,Sí,2,21,11.6,472
+Curridabat,59,2,Sí,2,11,3.9,499
+Heredia,46,1,No,1,8,1.0,314
+Curridabat,56,1,No,1,14,3.7,350
+Escazú,49,2,No,1,24,6.0,422
+Heredia,67,3,No,0,10,2.1,389
+Heredia,69,2,No,1,17,8.0,311
+Escazú,25,2,No,2,26,0.6,366
+Curridabat,25,1,No,0,27,1.2,259
+Desamparados,37,1,Sí,0,8,4.2,267
+Curridabat,72,2,No,0,30,4.3,300
+Curridabat,78,3,No,2,23,3.7,506
+Escazú,84,2,Sí,1,20,1.8,643
+Escazú,104,3,Sí,2,3,3.9,743
+Escazú,51,2,No,2,12,3.6,449
+Heredia,88,3,No,1,11,2.9,477
+Desamparados,94,2,No,1,27,0.3,416
+Heredia,86,4,No,0,35,0.8,417
+San Pedro,41,1,No,0,12,1.4,349
+San Pedro,114,4,No,2,21,4.5,612
+Escazú,45,1,No,1,11,1.1,447
+Heredia,122,4,No,1,5,4.5,643
+Desamparados,26,1,No,1,6,2.2,220
+Escazú,76,1,Sí,0,9,1.3,614
+Heredia,88,3,Sí,0,0,1.8,567
+Heredia,88,3,No,1,35,4.3,438
+Escazú,110,3,Sí,1,6,2.9,796
+San Pedro,59,2,Sí,2,3,3.9,454
+Curridabat,51,2,No,0,27,2.4,278
+Heredia,53,1,No,0,10,2.9,294
+Escazú,49,1,No,0,3,1.7,472
+San Pedro,111,3,No,0,22,4.5,570
+Heredia,42,1,No,0,34,4.0,226
+Escazú,61,2,No,1,16,2.6,534
+Desamparados,113,3,No,2,5,3.1,572
+San Pedro,36,2,No,1,21,1.4,334
+Desamparados,79,2,No,2,8,4.4,385
+Escazú,114,4,No,2,5,4.7,741
+Curridabat,66,2,No,2,26,1.3,406
+Curridabat,91,3,No,0,20,3.5,421
+Desamparados,87,3,No,0,13,1.2,431
+Escazú,56,2,Sí,0,25,8.8,496
+Desamparados,62,3,Sí,2,14,6.3,480
+Heredia,64,2,No,1,1,10.0,358
+Heredia,114,4,No,2,27,5.4,543
+Heredia,59,2,No,1,32,13.3,307
+Curridabat,52,2,No,1,27,7.1,267
+San Pedro,92,2,No,1,21,1.8,539
+Heredia,60,1,No,2,20,2.1,339
+Heredia,80,3,No,1,19,2.5,470
+Desamparados,86,3,No,2,32,0.7,417
+Desamparados,62,1,No,0,10,2.4,293
+Desamparados,34,1,No,1,10,3.3,245
+Escazú,49,1,Sí,2,8,1.2,554
+Escazú,85,3,Sí,2,1,2.0,723
+Curridabat,132,4,Sí,1,21,2.7,749
+San Pedro,50,2,No,2,35,3.0,348
+Curridabat,69,1,Sí,0,2,3.2,407
+Escazú,58,2,Sí,2,11,1.6,614
+San Pedro,116,3,Sí,2,32,2.8,673
+Heredia,48,2,No,1,4,3.5,414
+Escazú,114,4,Sí,0,9,0.2,845
+Escazú,58,2,No,1,35,3.5,438
+Curridabat,73,3,No,1,3,0.9,472
+Heredia,54,2,No,2,11,2.7,394
+Escazú,83,3,Sí,0,34,2.4,585
+Escazú,81,3,No,1,32,2.0,603
+Escazú,97,3,No,1,22,2.3,618
+Curridabat,87,2,No,0,1,9.4,500
+San Pedro,79,2,No,1,0,2.6,490
+Desamparados,114,3,Sí,2,25,2.5,638
+San Pedro,66,2,Sí,2,15,4.8,515
+Desamparados,44,1,No,1,19,4.0,229
+San Pedro,107,4,No,2,35,5.1,598
+Curridabat,45,2,No,0,11,2.0,293
+Curridabat,80,3,Sí,2,11,3.3,569
+Curridabat,100,3,No,1,33,0.9,502
+Escazú,87,3,Sí,2,28,3.1,601
+Curridabat,34,1,No,2,18,2.1,317
+Curridabat,79,2,Sí,2,18,2.8,509
+Curridabat,25,1,No,2,18,3.7,304
+San Pedro,70,2,Sí,1,19,3.0,478
+Desamparados,106,4,Sí,0,23,6.1,496
+Escazú,72,1,Sí,2,24,4.8,587
+San Pedro,150,4,No,2,32,5.4,780
+San Pedro,73,3,Sí,1,5,2.6,549
+Heredia,102,3,No,1,4,1.6,579
+Curridabat,103,3,Sí,1,22,2.9,592
+San Pedro,93,3,Sí,0,19,4.0,588
+Curridabat,81,2,Sí,0,4,1.2,499
+San Pedro,79,3,No,2,16,4.9,545
+Heredia,84,4,No,1,8,2.7,504
+Desamparados,48,1,No,1,7,6.8,209
+Heredia,43,2,No,1,6,3.7,372
+Curridabat,98,4,No,1,15,11.6,500
+Curridabat,51,1,Sí,0,14,6.8,341
+San Pedro,92,3,Sí,0,32,5.5,476
+Heredia,69,2,No,0,10,8.6,394
+San Pedro,95,3,No,2,8,5.1,552
+Curridabat,68,2,No,0,32,0.9,332
+San Pedro,54,1,Sí,1,15,3.1,480
+San Pedro,94,3,Sí,0,24,3.3,615
+Curridabat,93,3,Sí,0,6,3.8,633
+Desamparados,63,1,No,2,13,3.4,329
+Heredia,61,2,No,0,30,2.7,307
+San Pedro,25,1,Sí,1,34,1.3,297
+Escazú,70,3,No,1,18,4.4,528
+Heredia,70,3,Sí,1,26,1.0,446
+Heredia,64,2,No,2,4,4.1,402
+San Pedro,72,2,No,0,7,2.0,433
+San Pedro,70,2,No,1,5,4.6,451
+Curridabat,62,2,No,2,21,1.4,461
+Desamparados,63,2,No,2,32,4.5,302
+Heredia,31,1,No,1,26,2.7,213
+Desamparados,103,3,No,1,10,1.7,450
+Escazú,73,4,No,0,11,6.7,595
+Escazú,46,2,Sí,0,23,4.1,434
+Desamparados,37,1,No,2,15,0.6,235
+San Pedro,51,1,No,0,19,1.9,400
+Heredia,62,1,Sí,1,4,0.7,493
+Escazú,125,4,Sí,1,17,3.6,825
+Escazú,36,1,No,2,27,6.2,370
+Desamparados,82,3,Sí,1,20,1.8,507
+Heredia,98,3,No,1,1,4.0,570
+Desamparados,70,2,No,0,6,4.4,313
+Desamparados,61,2,No,0,2,1.0,323
+San Pedro,77,2,Sí,1,27,5.6,483
+Desamparados,64,2,Sí,2,34,0.5,424
+Heredia,38,2,Sí,1,16,1.9,355
+Escazú,119,4,Sí,0,15,3.9,788
+Curridabat,80,2,Sí,0,0,4.2,512
+Curridabat,40,2,No,1,8,1.6,366
+San Pedro,40,1,No,2,5,5.0,385
+Heredia,84,2,Sí,2,10,0.8,585
+Curridabat,56,1,No,2,5,3.6,431
+Curridabat,49,2,Sí,0,9,4.3,384
+Desamparados,53,2,No,2,12,1.1,350
+Heredia,86,2,Sí,1,6,3.3,578
+Curridabat,101,4,No,0,6,5.3,566
+San Pedro,59,1,No,1,5,1.8,439
+Escazú,37,2,No,2,20,0.7,451
+Curridabat,91,3,Sí,1,22,1.7,624
+San Pedro,66,2,No,1,6,1.1,485
+Escazú,97,2,No,1,33,1.7,642
+San Pedro,53,2,No,0,17,0.9,366
+Desamparados,60,2,No,2,6,3.5,290
+Escazú,73,3,Sí,0,19,5.8,572
+Heredia,57,2,No,0,7,4.0,354
+Escazú,88,2,Sí,2,7,8.4,692
+Desamparados,81,2,Sí,2,3,3.8,495
+Desamparados,88,3,Sí,2,20,3.7,533
+San Pedro,59,1,No,0,7,7.2,383
+San Pedro,52,2,No,0,3,2.7,310
+Curridabat,65,2,No,2,28,2.4,409
+Escazú,88,2,Sí,0,25,2.6,581
+Heredia,61,2,Sí,0,21,2.4,378
+Curridabat,60,2,No,2,8,3.2,468
+Curridabat,96,3,No,0,8,0.6,560
+Desamparados,106,3,No,1,31,1.1,461
+Desamparados,95,3,No,2,21,2.3,519
+Escazú,108,3,Sí,2,0,1.5,793
+Heredia,46,1,No,0,0,1.9,360
+Escazú,82,2,Sí,1,0,1.2,728
+Heredia,25,1,No,0,31,1.8,127
+San Pedro,57,2,No,1,29,0.6,357
+Desamparados,105,3,No,2,23,1.7,460
+San Pedro,93,2,Sí,0,30,3.0,562
+San Pedro,76,2,No,1,13,4.3,462
+San Pedro,83,3,No,1,17,6.6,493
+Escazú,91,3,No,2,33,3.6,617
+Curridabat,111,4,No,1,5,2.8,623
+Heredia,44,1,Sí,2,26,0.9,337
+Curridabat,68,2,Sí,1,33,1.3,432
+San Pedro,78,1,No,2,11,3.8,469
+Desamparados,52,1,Sí,2,21,2.0,336
+Curridabat,48,1,No,0,6,4.0,318
+San Pedro,68,2,No,2,10,6.0,469
+Escazú,84,3,No,0,23,1.3,562
+Escazú,123,4,No,2,19,3.5,747
+Curridabat,100,3,Sí,0,11,1.8,611
+Desamparados,51,2,Sí,1,10,3.5,356
+San Pedro,86,3,Sí,2,19,1.8,543
+Desamparados,65,2,No,2,32,1.3,293
+Desamparados,57,2,No,0,11,2.5,306
+Desamparados,121,4,No,0,24,1.8,517
+Heredia,79,3,No,2,31,3.3,423
+Heredia,67,2,No,0,10,10.5,342
+San Pedro,53,2,Sí,0,17,3.4,370
+Curridabat,53,1,Sí,0,3,3.3,432
+Desamparados,57,1,No,0,33,4.7,192
+Curridabat,86,3,No,1,13,0.9,498
+Curridabat,74,3,No,0,30,2.3,376
+Heredia,78,3,No,1,13,2.4,488
+Curridabat,102,3,Sí,0,30,10.0,524
+Escazú,63,3,No,1,7,4.1,576
+Curridabat,73,3,Sí,0,27,9.7,427
+San Pedro,61,2,Sí,2,7,2.0,525
+Escazú,60,1,Sí,1,7,0.9,509
+Escazú,34,1,No,2,16,1.5,415
+Curridabat,27,2,Sí,1,35,1.2,296
+Heredia,25,1,Sí,0,16,1.9,223
+Curridabat,47,1,No,2,6,3.6,275
+Desamparados,46,2,Sí,0,4,2.5,324
+San Pedro,60,1,No,2,21,0.6,363
+Heredia,60,2,No,2,32,3.2,338
+Heredia,25,1,No,2,28,5.3,200
+Heredia,86,3,Sí,0,20,2.3,487
+Heredia,106,4,Sí,0,30,3.3,598
+Escazú,93,3,Sí,2,24,1.7,724
+Curridabat,60,1,No,0,2,3.0,358
+Escazú,66,2,No,2,27,5.3,563
+San Pedro,56,2,No,2,18,5.8,460
+Curridabat,65,1,No,1,4,4.3,422
+San Pedro,46,2,No,2,35,9.0,339
+Desamparados,75,3,No,0,8,4.1,387
+Escazú,103,3,Sí,0,6,7.1,654
+San Pedro,92,2,Sí,0,20,2.6,499
+Desamparados,58,1,Sí,1,0,0.9,384
+San Pedro,79,2,Sí,0,34,7.5,454
+Desamparados,105,3,No,1,18,0.9,500
+Desamparados,58,2,Sí,0,33,2.8,317
+Desamparados,58,2,Sí,2,32,1.2,336
+Curridabat,81,2,Sí,0,34,2.7,481
+Desamparados,89,3,No,0,18,2.8,397
+San Pedro,63,1,No,1,22,3.3,395
+Heredia,126,4,Sí,2,20,2.0,722
+Escazú,87,3,No,0,35,4.3,528
+San Pedro,84,2,No,0,32,4.0,454
+Desamparados,69,2,No,0,21,2.1,308
+Desamparados,110,3,No,1,15,0.6,480
+Heredia,58,1,No,2,2,5.0,434
+Heredia,104,3,No,1,11,5.7,529
+Desamparados,69,2,Sí,0,4,1.3,415
+Curridabat,70,2,No,1,31,4.7,352
+San Pedro,99,3,No,0,4,5.9,532
+Desamparados,48,1,Sí,1,26,8.6,200
+Heredia,73,3,No,0,13,4.3,453
+Desamparados,69,1,No,1,27,1.0,308
+Curridabat,60,2,No,1,9,1.8,380
+Desamparados,91,3,Sí,2,17,3.0,497
+Heredia,52,2,Sí,2,4,2.5,438
+San Pedro,63,2,No,0,31,4.2,360
+Heredia,72,2,No,0,17,4.5,403
+Heredia,101,3,No,2,35,4.7,544
+Escazú,64,3,Sí,0,10,3.6,584
+San Pedro,40,1,No,1,17,5.8,286
+Escazú,81,3,No,2,11,1.6,611
+Heredia,73,3,No,2,31,3.7,426
+Curridabat,63,2,No,2,23,6.9,431
+Curridabat,97,3,No,1,31,1.4,552
+Desamparados,105,3,No,2,0,2.7,553
+Heredia,50,2,No,1,19,9.0,300
+Escazú,48,2,Sí,1,1,1.4,593
+Desamparados,56,1,No,0,5,3.8,240
+Desamparados,89,4,Sí,0,26,3.0,444
+Heredia,30,1,Sí,1,21,4.5,320
+Curridabat,47,2,No,1,11,2.7,344
+Escazú,45,1,Sí,2,24,1.2,543
+San Pedro,88,2,No,2,7,1.0,564
+Desamparados,90,3,No,0,29,3.7,425
+Curridabat,54,1,No,0,20,3.1,303
+San Pedro,111,4,No,2,4,0.9,685
+San Pedro,89,2,No,2,33,4.1,501
+Heredia,90,2,No,1,28,3.7,425
+Desamparados,95,3,Sí,2,19,5.6,478
+Heredia,83,3,Sí,1,0,1.0,574
+San Pedro,70,2,Sí,0,21,5.5,400
+Desamparados,30,1,No,1,26,3.3,140
+Escazú,61,1,Sí,1,29,1.0,505
+Desamparados,79,3,No,0,13,1.8,393
+Desamparados,99,3,Sí,2,19,4.5,512
+Escazú,98,4,Sí,1,26,0.8,802
+Curridabat,70,1,No,2,12,2.2,414
+Escazú,90,3,No,1,32,2.7,651
+San Pedro,51,2,No,0,0,2.8,363
+San Pedro,45,2,No,0,15,2.4,337
+Escazú,72,2,Sí,0,15,1.6,594
+Desamparados,65,2,Sí,1,31,3.5,447
+Heredia,77,2,No,0,27,5.3,398
+Curridabat,128,4,No,1,15,2.0,655
+Escazú,75,2,Sí,0,15,3.8,633
+Escazú,43,2,No,1,35,3.7,409
+Curridabat,36,1,Sí,1,26,5.0,307
+San Pedro,74,3,Sí,2,33,4.9,530
+Heredia,75,2,Sí,1,26,2.4,435
+Heredia,103,4,No,2,10,0.8,636
+Escazú,74,2,No,2,8,4.7,565
+Escazú,67,3,No,2,35,2.8,494
+Escazú,84,3,No,2,10,1.2,690
+Escazú,38,1,No,2,21,2.8,391
+Curridabat,48,2,Sí,0,6,2.2,434
+Curridabat,52,2,No,2,33,3.9,314
+Escazú,65,2,No,0,20,1.0,488
+Heredia,89,2,Sí,1,31,3.2,501
+Curridabat,44,1,No,0,13,2.3,255
+Escazú,35,1,No,1,35,1.9,361
+Curridabat,55,2,No,1,11,1.0,338
+Escazú,33,2,No,0,29,2.3,356
+Desamparados,53,2,Sí,1,19,3.7,343
+Curridabat,50,2,No,0,6,0.6,362
+Escazú,57,2,No,1,22,3.1,459
+Escazú,117,4,Sí,1,34,1.8,773
+San Pedro,89,3,No,1,4,2.1,538
+Escazú,53,2,Sí,2,18,1.2,530
+San Pedro,62,2,No,2,34,4.3,360
+Heredia,52,1,No,0,11,4.8,275
+Escazú,64,2,No,2,28,3.2,551
+Desamparados,91,3,Sí,1,23,2.0,431
+San Pedro,28,1,No,1,23,1.4,217
+Heredia,25,1,Sí,2,34,1.5,300
+Heredia,88,3,No,2,22,3.2,460
+Desamparados,73,3,Sí,2,10,1.8,483
+Heredia,71,2,No,0,0,3.0,447
+San Pedro,91,3,Sí,2,9,4.0,655
+Curridabat,71,3,No,1,6,1.3,503
+San Pedro,25,1,No,1,12,9.6,206
+Desamparados,68,2,Sí,0,27,6.7,330
+Curridabat,78,3,Sí,0,26,2.8,486
+Escazú,104,3,Sí,2,31,6.0,708
+Heredia,68,2,Sí,1,11,4.1,462
+Desamparados,25,1,No,1,16,2.3,159
+San Pedro,59,2,No,1,9,8.7,458
+Escazú,84,2,No,2,25,2.3,565
+Desamparados,76,2,No,2,19,2.6,337
+San Pedro,165,4,No,1,21,0.8,818
+Curridabat,25,1,Sí,1,34,2.7,240
+Curridabat,54,2,Sí,0,14,2.5,402
+Curridabat,82,3,No,0,16,1.5,471
+San Pedro,40,1,Sí,2,2,3.3,466
+San Pedro,101,4,No,0,33,2.0,551
+Desamparados,42,1,No,0,5,3.0,222
+Desamparados,71,2,No,0,19,1.5,293
+Escazú,72,2,No,0,14,2.0,528
+Desamparados,74,3,Sí,0,8,4.6,412
+Escazú,90,3,No,0,19,7.6,570
+San Pedro,79,3,Sí,0,33,2.1,502
+Curridabat,70,2,Sí,2,21,2.0,478
+Escazú,58,2,No,1,6,1.7,538
+Heredia,31,1,No,1,11,2.6,279
+Curridabat,78,2,Sí,0,2,7.2,449
+Escazú,37,1,Sí,2,29,9.6,389
+Escazú,75,3,Sí,0,4,11.9,568
+Curridabat,104,4,Sí,2,19,1.8,711
+Curridabat,61,1,Sí,0,35,6.1,348
+Heredia,92,4,Sí,0,34,2.1,489
+Escazú,96,2,No,0,12,2.1,589
+Curridabat,78,3,No,1,33,2.1,466
+Desamparados,63,1,No,2,5,4.1,325
+Heredia,51,2,No,1,28,2.2,283
+Curridabat,81,2,Sí,2,12,3.5,560
+San Pedro,61,2,No,1,14,6.8,327
+Desamparados,121,3,No,2,2,0.7,577
+San Pedro,83,3,Sí,0,24,1.0,595
+Heredia,55,1,Sí,0,35,3.3,309
+Escazú,119,4,Sí,1,25,7.2,739
+Curridabat,57,1,No,1,17,4.4,298
+Desamparados,78,2,No,1,10,6.9,356
+Escazú,63,3,No,1,6,1.5,592
+Desamparados,76,2,No,0,13,5.5,346
+Escazú,117,4,Sí,1,17,2.8,804
+Curridabat,75,2,Sí,1,3,4.3,514
+Curridabat,108,3,No,0,33,5.8,533
+Curridabat,58,1,No,1,2,3.1,453
+Escazú,78,3,No,2,26,1.8,601
+Curridabat,83,2,No,2,31,2.2,462
+Curridabat,32,1,Sí,0,22,1.5,306
+Curridabat,76,3,No,0,16,0.9,487
+Curridabat,93,2,No,1,25,5.9,399
+Desamparados,33,1,No,1,6,2.4,189
+Escazú,72,2,Sí,1,20,3.0,581
+Curridabat,107,3,No,2,16,3.8,597
+Desamparados,46,2,Sí,2,29,0.4,331
+Heredia,80,2,No,2,6,5.4,410
+Heredia,63,1,Sí,1,2,1.4,458
+Escazú,25,2,No,1,13,3.6,427
+Desamparados,46,2,Sí,2,29,4.3,317
+Heredia,103,4,Sí,2,26,6.9,576
+Escazú,92,3,Sí,1,1,1.0,711
+Escazú,76,3,No,2,26,1.9,597
+Desamparados,28,1,No,0,31,2.5,124
+San Pedro,84,2,No,1,24,2.1,465
+San Pedro,50,2,Sí,1,29,1.4,460
+Desamparados,45,1,Sí,1,28,8.6,251
+Escazú,66,2,Sí,0,34,4.7,500
+Curridabat,113,4,No,0,0,2.1,644
+San Pedro,66,1,No,1,11,1.7,427
+Curridabat,101,3,Sí,2,16,3.1,627
+Escazú,56,1,No,2,30,4.9,437
+Desamparados,78,3,No,2,5,1.3,416
+Escazú,95,3,No,2,20,1.8,636
+San Pedro,29,1,No,1,11,2.5,282
+Desamparados,100,4,No,2,29,2.5,522
+Desamparados,71,2,Sí,2,12,2.1,468
+Escazú,70,2,No,1,12,2.2,556
+Heredia,32,1,No,1,26,1.0,281
+Heredia,88,2,Sí,2,1,2.9,595
+Desamparados,60,1,No,0,15,3.7,221
+Desamparados,85,3,Sí,0,32,3.4,422
+Desamparados,99,2,No,2,3,4.2,492
+Desamparados,58,2,No,2,12,2.3,379
+Curridabat,49,1,No,2,10,1.5,360
+San Pedro,104,3,No,0,15,1.4,600
+Heredia,86,4,No,0,23,3.9,472
+Escazú,54,1,No,2,26,4.0,439
+Desamparados,54,2,Sí,1,32,3.2,292
+Escazú,86,3,No,0,19,1.6,621
+Escazú,94,3,Sí,1,35,4.5,585
+Desamparados,104,4,No,2,2,1.4,557
+Escazú,79,2,No,0,16,9.1,464
+San Pedro,54,1,No,0,24,4.0,277
+Curridabat,74,2,No,1,9,2.2,467
+Escazú,52,1,No,0,12,3.4,434
+Heredia,91,2,No,1,16,1.6,513
+Escazú,79,2,No,0,7,2.6,533
+Heredia,67,2,No,1,11,3.3,427
+Heredia,77,3,No,1,7,0.6,466
+Heredia,45,1,Sí,2,3,0.7,467
+Desamparados,58,1,No,1,9,3.6,290
+Heredia,78,2,No,0,35,1.9,454
+Escazú,94,3,Sí,2,32,5.7,683
+Escazú,82,2,No,2,2,3.5,620
+Desamparados,88,3,No,1,2,3.0,453
+Desamparados,95,3,No,1,28,1.5,440
+Escazú,49,2,Sí,2,9,5.0,525
+Curridabat,68,1,No,1,15,6.0,380
+San Pedro,95,3,No,1,8,3.0,569
+San Pedro,101,3,No,2,26,5.2,578
+San Pedro,120,4,Sí,0,16,2.9,666
+Curridabat,45,1,No,1,12,3.4,375
+San Pedro,43,2,No,2,7,2.4,412
+Heredia,70,2,No,1,14,2.6,405
+Heredia,83,3,No,0,11,1.1,398
+Curridabat,51,1,No,2,20,3.3,329
+San Pedro,85,2,No,0,15,7.4,433
+Escazú,70,1,Sí,0,11,10.0,489
+Desamparados,45,1,No,0,21,1.7,168
+Curridabat,68,2,No,2,15,2.3,460
+Heredia,85,2,Sí,0,17,13.3,427
+Desamparados,55,1,Sí,2,32,3.5,337
+San Pedro,80,2,Sí,0,0,6.3,515
+Heredia,97,3,Sí,2,23,7.9,504
+San Pedro,74,2,No,1,10,7.6,429
+Escazú,78,4,No,0,31,0.5,550
+Escazú,42,1,No,2,15,4.4,400
+Escazú,108,4,No,2,22,2.8,698
+Curridabat,106,4,No,2,19,1.1,667
+Heredia,96,4,No,1,22,1.7,546
+Desamparados,104,3,Sí,2,2,0.8,521
+San Pedro,47,2,Sí,0,20,1.0,463
+Heredia,43,1,Sí,0,21,3.5,288
+Curridabat,47,1,Sí,2,7,1.2,399
+Heredia,52,1,Sí,0,0,6.9,298
+Curridabat,59,1,No,2,9,3.1,355
+Desamparados,90,3,No,0,16,3.4,386
+San Pedro,54,1,No,0,35,3.8,282
+San Pedro,75,2,No,0,0,8.5,391
+San Pedro,102,3,No,1,2,1.3,603
+Heredia,96,4,No,0,33,2.6,496
+San Pedro,65,3,No,1,1,2.9,470
+San Pedro,63,3,Sí,2,1,3.8,554
+Curridabat,69,2,No,2,30,2.6,336
+Desamparados,60,2,No,1,20,1.2,333
+Heredia,70,3,Sí,1,10,6.9,478
+San Pedro,60,2,No,1,27,5.8,419
+Desamparados,84,3,No,0,21,1.8,421
+San Pedro,32,1,No,0,24,3.9,183
+Escazú,51,2,No,2,29,5.0,422
+Curridabat,96,3,Sí,1,35,1.9,552
+Desamparados,75,2,No,1,12,3.3,342
+Heredia,68,3,No,1,4,2.9,444
+Heredia,57,3,Sí,2,14,2.6,411
+Escazú,55,2,No,0,15,4.8,488
+San Pedro,72,2,Sí,2,8,2.5,542
+San Pedro,40,1,No,1,26,3.4,332
+Escazú,55,2,No,0,16,5.8,416
+San Pedro,64,3,Sí,2,16,4.4,548
+San Pedro,62,2,No,0,4,2.6,386
+Escazú,75,2,Sí,2,15,4.3,585
+Escazú,94,2,Sí,2,10,4.6,703
+Curridabat,62,2,No,0,5,2.8,405
+Desamparados,81,2,Sí,0,31,4.0,341
+Curridabat,30,1,No,2,2,4.1,319
+Desamparados,88,3,No,2,12,1.3,482
+Desamparados,110,4,Sí,0,9,5.7,495
+Escazú,59,1,No,2,9,4.5,506
+Desamparados,65,2,No,2,29,2.4,305
+Curridabat,41,1,No,1,15,5.6,266
+Curridabat,123,4,No,2,9,7.5,677
+Curridabat,88,4,No,0,27,5.3,481
+Curridabat,66,2,Sí,1,32,2.0,416
+Desamparados,44,1,No,0,23,6.0,122
+San Pedro,47,1,Sí,1,23,2.9,348
+San Pedro,74,2,Sí,2,19,2.2,515
+Escazú,56,2,No,0,8,2.1,490
+San Pedro,27,1,Sí,2,11,5.6,354
+Heredia,66,2,No,1,15,3.0,346
+Curridabat,70,2,No,2,31,0.7,429
+Curridabat,60,2,No,0,1,3.8,388
+Escazú,71,2,Sí,0,33,2.0,571
+Escazú,58,2,Sí,1,30,1.1,580
+Escazú,51,1,No,0,2,2.1,465
+Curridabat,63,2,Sí,1,22,4.4,438
+Curridabat,89,3,Sí,0,3,1.9,560
+Heredia,78,2,Sí,1,14,3.1,508
+Desamparados,90,3,No,1,31,2.1,367
+Desamparados,44,2,No,2,7,1.3,289
+Heredia,105,3,No,0,6,1.6,591
+Desamparados,65,2,No,1,23,3.2,236
+Desamparados,71,3,No,0,34,0.7,393
+Heredia,59,3,No,1,0,2.3,392
+Escazú,116,4,No,2,25,4.6,750
+Escazú,103,3,Sí,1,19,4.9,718
+San Pedro,66,3,No,0,27,1.6,431
+San Pedro,86,3,No,1,18,1.5,459
+Heredia,33,1,No,1,7,1.0,331
+San Pedro,27,1,Sí,0,12,2.5,305
+Heredia,60,3,Sí,1,20,2.7,449
+Desamparados,54,2,Sí,1,13,5.1,334
+Escazú,58,1,No,0,27,2.2,438
+Escazú,91,3,No,0,0,0.7,645
+Desamparados,83,2,No,1,9,1.1,422
+Desamparados,66,1,Sí,1,7,5.4,381
+Heredia,87,3,No,0,12,8.4,405
+Curridabat,132,4,No,2,35,4.9,645
+San Pedro,110,2,No,2,33,1.9,523
+Heredia,71,3,No,2,34,2.0,430
+Curridabat,83,2,No,0,31,3.1,417
+Heredia,66,1,Sí,1,24,1.5,440
+Escazú,97,4,No,0,13,1.1,658
+Curridabat,43,1,No,1,28,1.7,305
+Escazú,92,3,No,2,24,6.7,607
+San Pedro,83,3,Sí,1,1,3.5,512
+Heredia,74,2,No,0,6,2.2,393
+San Pedro,85,3,No,1,4,6.3,536
+Desamparados,74,1,No,1,33,1.1,292
+Curridabat,79,2,No,1,31,5.5,423
+Curridabat,67,2,No,1,33,3.0,456
+Curridabat,87,4,No,0,5,2.3,566
+Heredia,87,3,No,1,33,3.6,437
+Curridabat,124,4,No,0,18,1.5,614
+Escazú,90,2,No,0,2,1.3,624
+Heredia,92,4,No,1,17,9.8,472
+Curridabat,83,3,No,1,29,1.3,476
+Desamparados,77,3,No,2,31,3.4,404
+Heredia,63,3,No,0,5,5.2,373
+Heredia,57,2,Sí,0,32,0.8,428
+Escazú,94,3,Sí,2,16,3.0,762
+San Pedro,55,2,No,1,34,2.5,373
+Heredia,109,3,No,1,20,3.0,568
+Heredia,82,2,No,2,34,1.5,419
+Desamparados,58,1,No,1,28,6.6,239
+Curridabat,131,4,No,2,20,4.8,698
+Escazú,43,2,No,1,19,2.1,442
+Heredia,45,2,Sí,2,23,6.1,433
+Heredia,82,2,Sí,1,4,3.5,509
+Curridabat,56,1,Sí,1,26,1.8,396
+Curridabat,79,3,No,1,26,6.9,447
+Escazú,112,4,No,1,5,3.8,712
+Curridabat,77,3,No,1,1,5.6,475
+Curridabat,39,1,Sí,0,13,2.9,348
+Heredia,64,2,No,0,13,0.9,372
+San Pedro,61,2,No,0,3,2.8,468
+Desamparados,80,3,No,0,14,2.4,332
+Curridabat,70,2,Sí,2,20,0.7,489
+San Pedro,45,2,No,0,21,6.6,334
+Desamparados,59,2,Sí,2,0,6.0,379
+Desamparados,79,3,No,1,13,6.7,375
+Desamparados,59,2,Sí,0,16,1.1,335
+Desamparados,87,3,Sí,0,6,3.7,527
+Desamparados,65,2,Sí,2,31,11.2,360
+Desamparados,34,2,No,0,16,5.0,177
+San Pedro,70,2,No,2,7,1.8,482
+San Pedro,124,3,No,0,26,1.6,590
+Heredia,107,3,No,0,13,0.8,540
+Escazú,78,2,Sí,1,34,4.9,569
+Heredia,94,2,No,1,7,3.5,474
+Escazú,75,2,No,0,13,1.3,533
+Escazú,68,2,No,2,35,1.5,573
+Escazú,104,3,No,2,33,3.9,649
+San Pedro,69,3,No,0,18,2.1,432
+Curridabat,78,2,No,2,23,1.2,520
+Curridabat,94,3,No,1,14,2.6,534
+Heredia,25,1,No,2,20,2.3,295
+Escazú,61,2,No,1,26,8.0,410
+Escazú,49,2,No,2,15,6.7,491
+Desamparados,81,4,No,0,27,4.3,337
+Escazú,90,3,No,1,29,2.9,515
+San Pedro,61,2,No,1,22,3.1,371
+Escazú,115,4,No,2,34,3.3,704
+Curridabat,97,3,No,2,23,2.6,619
+San Pedro,86,3,No,2,13,4.7,512
+Desamparados,59,2,No,0,15,5.1,261
+Heredia,25,1,No,2,29,0.2,269
+Heredia,67,1,Sí,0,28,2.5,408
+Escazú,59,2,Sí,1,11,2.7,550
+Desamparados,58,2,No,0,17,6.3,298
+Heredia,81,3,No,2,18,1.1,434
+San Pedro,35,1,No,1,35,3.2,293
+Curridabat,51,1,No,0,6,3.0,417
+Heredia,99,4,No,2,11,2.3,550
+Escazú,32,1,Sí,1,30,6.0,401
+Escazú,59,2,No,1,1,1.4,522
+San Pedro,71,2,Sí,0,4,4.3,537
+Escazú,37,1,No,1,24,2.3,388
+Heredia,40,1,Sí,0,32,6.1,298
+Escazú,111,4,No,2,35,6.6,659
+Heredia,68,3,No,0,2,0.8,451
+Desamparados,93,3,No,2,33,3.5,388
+Escazú,98,2,No,0,13,4.5,635
+Escazú,85,3,No,0,11,0.6,566
+Heredia,25,1,No,1,9,8.8,243
+Desamparados,72,2,No,1,7,1.9,406
+Curridabat,79,3,No,0,25,2.2,494
+Curridabat,103,4,No,1,20,5.2,548
+Escazú,63,2,No,0,34,3.8,457
+San Pedro,53,3,No,0,12,2.5,455
+Heredia,118,4,No,1,11,3.8,597
+Heredia,68,2,Sí,1,33,4.9,418
+Desamparados,98,3,No,1,20,2.2,436
+San Pedro,70,3,No,1,0,2.5,500
+San Pedro,37,2,No,2,10,0.9,383
+Curridabat,64,2,Sí,2,18,2.0,494
+Desamparados,66,2,No,2,23,1.7,382
+Heredia,58,2,No,1,9,3.2,386
+Curridabat,57,2,Sí,1,24,4.2,419
+Curridabat,54,1,Sí,0,14,5.9,344
+San Pedro,67,2,No,1,24,4.8,373
+Escazú,112,4,No,1,10,1.2,797
+Desamparados,57,2,No,1,22,2.7,270
+Escazú,27,1,No,0,13,2.5,410
+Heredia,68,2,No,2,14,1.5,417
+Desamparados,48,2,No,2,8,5.7,289
+San Pedro,26,1,No,1,31,1.9,219
+San Pedro,50,3,No,2,7,9.6,404
+Desamparados,92,3,No,0,17,5.9,394
+Heredia,68,2,Sí,1,21,3.0,448
+Escazú,46,1,Sí,1,23,4.7,469
+San Pedro,74,2,No,2,16,4.4,474
+Escazú,116,4,No,2,33,3.1,698
+Heredia,92,3,No,1,1,1.6,532
+Desamparados,110,3,No,0,14,1.7,439
+Curridabat,104,4,Sí,0,29,7.6,565
+Curridabat,83,2,No,1,19,2.1,501
+Curridabat,64,2,No,2,23,4.3,398
+Desamparados,85,3,No,2,5,1.9,544
+Escazú,71,3,No,1,27,4.0,495
+Curridabat,44,2,No,0,18,0.7,297
+Curridabat,76,2,Sí,1,31,5.2,439
+Escazú,115,4,No,1,23,2.8,684
+Heredia,49,2,No,0,13,2.1,350
+Escazú,70,3,Sí,2,16,4.9,616
+Heredia,73,1,No,1,14,3.2,412
+San Pedro,65,2,Sí,0,14,1.9,488
+Escazú,95,3,Sí,1,3,4.4,759
+Desamparados,103,3,Sí,1,29,6.5,522
+Escazú,81,3,Sí,1,21,5.5,574
+Curridabat,91,3,No,2,9,2.4,503
+Curridabat,75,2,No,2,35,4.3,371
+Heredia,52,1,No,2,11,3.0,370
+Curridabat,102,3,No,0,26,4.0,493
+San Pedro,94,2,No,0,31,3.6,410
+Desamparados,97,3,No,0,19,4.7,415
+Heredia,108,3,No,0,22,1.5,517
+Curridabat,70,2,No,1,27,3.2,390
+San Pedro,96,3,Sí,0,23,3.1,550
+Curridabat,96,3,No,0,12,2.3,533
+Curridabat,75,3,Sí,1,10,0.7,552
+San Pedro,108,4,Sí,2,1,6.9,709
+Curridabat,61,2,Sí,0,25,0.5,423
+Heredia,71,2,No,2,20,7.4,432
+Escazú,79,2,No,0,26,5.1,531
+Escazú,43,2,Sí,0,1,3.7,504
+Heredia,40,2,Sí,1,25,6.3,285
+Desamparados,101,4,Sí,0,22,0.5,557
+Heredia,40,1,No,0,3,3.3,315
+San Pedro,87,3,No,2,19,10.7,487
+Desamparados,80,2,No,1,9,5.8,397
+Desamparados,72,3,No,1,22,3.0,381
+Escazú,44,1,No,0,16,4.8,358
+Curridabat,51,2,Sí,0,35,1.6,336
+Curridabat,80,2,No,0,13,1.8,442
+Escazú,82,3,Sí,2,18,3.4,682
+Curridabat,55,2,No,0,4,3.4,448
+San Pedro,35,1,Sí,1,14,3.4,369
+Desamparados,79,3,No,0,34,3.8,266
+Heredia,49,2,No,0,4,0.3,341
+Curridabat,56,1,No,1,8,3.3,325
+Curridabat,25,1,Sí,1,20,7.2,336
+Escazú,68,2,No,0,1,3.7,456
+San Pedro,27,1,No,1,2,5.1,329
+Heredia,35,1,Sí,2,22,8.2,291
+Heredia,80,3,No,2,0,0.6,484
+San Pedro,25,1,Sí,2,26,2.2,348
+Heredia,90,3,Sí,2,4,2.2,573
+Curridabat,74,1,No,1,22,0.9,398
+San Pedro,94,3,No,0,26,3.6,471
+San Pedro,82,3,No,0,15,8.3,446
+San Pedro,76,3,No,1,13,2.3,476
+Escazú,87,3,No,0,17,3.4,622
+Heredia,68,2,Sí,0,7,2.7,437
+Desamparados,59,1,No,2,34,13.0,183
+Desamparados,76,2,No,1,21,6.5,312
+Desamparados,66,3,Sí,0,1,0.4,425
+Curridabat,65,1,Sí,2,14,0.6,472
+Desamparados,103,2,Sí,1,12,2.5,560
+Curridabat,73,2,Sí,0,17,3.3,461
+Desamparados,75,3,No,1,15,1.2,381
+Heredia,67,2,No,1,1,10.5,317
+Heredia,64,2,No,1,32,2.5,362
+Curridabat,106,4,No,2,14,4.7,552
+Heredia,31,1,No,0,0,7.1,228
+Desamparados,62,2,No,0,23,1.8,285
+San Pedro,68,2,No,2,16,2.8,438
+Desamparados,86,3,No,1,10,2.1,468
+Curridabat,60,1,No,0,12,8.5,364
+Desamparados,79,3,No,0,5,1.0,402
+San Pedro,102,3,No,1,21,3.8,538
+San Pedro,25,1,Sí,0,32,3.1,281
+San Pedro,107,4,No,2,19,3.1,659
+Escazú,76,2,Sí,2,22,2.8,618
+Curridabat,75,2,No,2,12,6.1,455
+Desamparados,36,2,Sí,0,20,2.2,306
+Escazú,62,2,No,1,19,3.8,475
+San Pedro,58,2,No,1,18,5.0,410
+Desamparados,45,1,No,1,33,4.9,202
+Desamparados,48,1,Sí,2,23,5.6,344
+San Pedro,75,3,No,0,23,2.7,461
+Escazú,110,4,No,1,27,1.4,743
+Curridabat,103,3,Sí,0,12,2.9,586
+Heredia,62,3,No,2,33,3.7,347
+Desamparados,91,3,Sí,1,27,1.4,492
+Desamparados,93,2,No,1,8,1.7,430
+Desamparados,85,2,Sí,2,32,2.4,427
+San Pedro,58,2,No,2,14,5.3,418
+Escazú,86,3,No,1,30,1.1,587
+Curridabat,87,2,No,2,19,5.6,465
+Curridabat,73,2,Sí,1,15,2.8,483
+San Pedro,59,3,No,0,0,2.1,467
