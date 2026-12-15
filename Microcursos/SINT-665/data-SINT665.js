@@ -173,8 +173,6 @@ const data = {
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
                             Antes de escribir código, anote la pregunta, la medida con que se responde y la decisión que depende de la respuesta.</p>
                             `,
-                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Microcursos/SINT-665/imgs/preguntaMedible.png',
-                            imageAlt: '',
                             nextButton: 'Siguiente: Ética y protección de los datos personales'
                         },
                         {
@@ -5904,6 +5902,7 @@ Sábado         94   183    186    123
                                 <li>En el cuaderno <code>Tema_5.ipynb</code>, buscar la celda del ejercicio 5.5.</li>
                                 <li>Extraer de <code>clinica.db</code> las citas con su especialidad y limpiarlas.</li>
                                 <li>Calcular tres indicadores: citas atendidas, porcentaje de ausencias e ingreso perdido por ausencias. Use como precio la mediana del <code>monto</code> de las citas atendidas de cada especialidad.</li>
+                                <li>Crear un tablero de 2 × 2 con cuatro gráficos de al menos tres tipos distintos. El título de cada uno debe ser una pregunta.</li>
                                 <li>Crear un tablero de 2 × 2 con cuatro gráficos de al menos tres tipos distintos. El título de cada uno debe ser una pregunta.</li>
                                 <li>Generar <code>salidas/reporte_clinica.html</code> con los indicadores, el tablero, una tabla resumen y una recomendación.</li>
                             </ol>
