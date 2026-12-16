@@ -311,76 +311,6 @@ print("Hola,", nombre)
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
                             En un cuaderno, la última línea de una celda se muestra aunque no tenga <code>print()</code>. En el curso se usa <code>print()</code> para que el mismo código funcione también en un archivo <code>.py</code>.</p>
                             `,
-                            nextButton: 'Siguiente: Cuadernos del curso'
-                        },
-                        {
-                            title: 'Cuadernos del curso',
-                            content: `<p>El micrositio y Colab se usan juntos: aquí se estudia el tema y en el cuaderno se ejecuta el código. Cada pestaña tiene su cuaderno, con los mismos títulos y en el mismo orden.</p>
-                            <div style="overflow-x:auto; margin-top:14px; border:1px solid #9cc8ff; border-radius:14px; box-shadow:0 6px 20px rgba(0,110,174,.12);">
-                            <table style="width:100%; margin:0; border-collapse:collapse; font-family:Arial, sans-serif;">
-                            <thead>
-                            <tr>
-                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">En el micrositio</th>
-                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">En el cuaderno de Colab</th>
-                            </tr>
-                            </thead>
-                            <tbody>
-                            <tr>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Explicaciones, tablas y resultados interpretados</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Los ejemplos, listos para ejecutar y modificar</td>
-                            </tr>
-                            <tr style="background:#f3f9ff;">
-                                <td style="padding:13px 12px;">Enunciado, pista y resultado esperado de cada ejercicio</td>
-                                <td style="padding:13px 12px;">Una celda vacía para resolver cada ejercicio</td>
-                            </tr>
-                            </tbody>
-                            </table>
-                            </div>
-                            <p>Abra el cuaderno del tema que va a estudiar:</p>
-                            <div style="overflow-x:auto; margin-top:14px; border:1px solid #9cc8ff; border-radius:14px; box-shadow:0 6px 20px rgba(0,110,174,.12);">
-                            <table style="width:100%; margin:0; border-collapse:collapse; font-family:Arial, sans-serif;">
-                            <thead>
-                            <tr>
-                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Tema</th>
-                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Cuaderno</th>
-                            </tr>
-                            </thead>
-                            <tbody>
-                            <tr>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">1. Ciencia de datos y Python</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><a href="https://colab.research.google.com/github/vi-micrositios/cenfotec/blob/main/Microcursos/SINT-665/cuadernos/Tema_1.ipynb" target="_blank" rel="noopener">Abrir Tema_1.ipynb en Colab</a></td>
-                            </tr>
-                            <tr style="background:#f3f9ff;">
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">2. Exploración con Pandas</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><a href="https://colab.research.google.com/github/vi-micrositios/cenfotec/blob/main/Microcursos/SINT-665/cuadernos/Tema_2.ipynb" target="_blank" rel="noopener">Abrir Tema_2.ipynb en Colab</a></td>
-                            </tr>
-                            <tr>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">3. Python y bases de datos SQL</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><a href="https://colab.research.google.com/github/vi-micrositios/cenfotec/blob/main/Microcursos/SINT-665/cuadernos/Tema_3.ipynb" target="_blank" rel="noopener">Abrir Tema_3.ipynb en Colab</a></td>
-                            </tr>
-                            <tr style="background:#f3f9ff;">
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">4. Estadística y modelado</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><a href="https://colab.research.google.com/github/vi-micrositios/cenfotec/blob/main/Microcursos/SINT-665/cuadernos/Tema_4.ipynb" target="_blank" rel="noopener">Abrir Tema_4.ipynb en Colab</a></td>
-                            </tr>
-                            <tr>
-                                <td style="padding:13px 12px;">5. Visualización de datos</td>
-                                <td style="padding:13px 12px;"><a href="https://colab.research.google.com/github/vi-micrositios/cenfotec/blob/main/Microcursos/SINT-665/cuadernos/Tema_5.ipynb" target="_blank" rel="noopener">Abrir Tema_5.ipynb en Colab</a></td>
-                            </tr>
-                            </tbody>
-                            </table>
-                            </div>
-                            <p><strong>Cómo trabajar en cada tema</strong></p>
-                            <ol>
-                                <li>Abrir el cuaderno y elegir <em>Archivo → Guardar una copia en Drive</em>. Los cambios se guardan solo en su copia.</li>
-                                <li>Ejecutar la primera celda, que carga los datos.</li>
-                                <li>Leer un paso en el micrositio, ejecutar ese ejemplo en el cuaderno y comparar el resultado.</li>
-                                <li>Cambiar algún valor del ejemplo y observar qué ocurre.</li>
-                                <li>Resolver los ejercicios y comparar con el resultado esperado.</li>
-                            </ol>
-                            <p class="nota">
-                            <i class="fa-solid fa-triangle-exclamation" style="color: #c81f66;" aria-hidden="true"></i>
-                            Si trabaja sobre el cuaderno original y no sobre su copia, los cambios se pierden al cerrarlo.</p>
-                            `,
                             nextButton: 'Siguiente: Librerías esenciales'
                         },
                         {
@@ -463,132 +393,7 @@ for libreria in [numpy, pandas, sqlalchemy, sklearn, matplotlib, seaborn]:
 </pre>
                             <p class="nota">
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
-                            Google actualiza las versiones de Colab cada cierto tiempo. Por eso un resultado puede verse un poco distinto al del micrositio: por ejemplo, una columna de texto aparece como <code>object</code> en Pandas 2 y como <code>str</code> en Pandas 3.</p>
-                            `,
-                            nextButton: 'Siguiente: Cargar los datos del curso'
-                        },
-                        {
-                            title: 'Cargar los datos del curso',
-                            content: `<p>Esta celda descarga los datos del curso y los descomprime en la carpeta <code>datos</code> de la sesión. Es la primera celda de todos los cuadernos.</p>
-                            <pre class="codigo">
-from pathlib import Path
-from urllib.request import urlretrieve
-from zipfile import ZipFile
-
-URL = ("https://raw.githubusercontent.com/vi-micrositios/cenfotec/"
-       "main/Microcursos/SINT-665/datos.zip")
-
-if not Path("datos").exists():
-    if not Path("datos.zip").exists():
-        urlretrieve(URL, "datos.zip")
-    with ZipFile("datos.zip") as archivo:
-        archivo.extractall()
-
-for ruta in sorted(Path("datos").iterdir()):
-    print(ruta.name)
-</pre>
-                            <p style="margin-top:14px; font-weight:600; color:#164a98;">Resultado</p>
-                            <pre class="codigo" style="background:#f3f9ff; color:#1f2d3d; border:1px solid #9cc8ff; margin-top:6px;">
-agua_limpia.csv
-alquileres.csv
-clientes.json
-clinica.db
-consumo_agua.csv
-envios.csv
-envios_limpios.csv
-mensajeria.db
-metas_clinica.csv
-penguins.csv
-tarifas.xlsx
-titanic.csv
-</pre>
-                            <p>Después, cualquier archivo se lee a partir de esa carpeta:</p>
-                            <pre class="codigo">
-DATOS = Path("datos")
-df = pd.read_csv(DATOS / "envios.csv")
-</pre>
-                            <div style="overflow-x:auto; margin-top:14px; border:1px solid #9cc8ff; border-radius:14px; box-shadow:0 6px 20px rgba(0,110,174,.12);">
-                            <table style="width:100%; margin:0; border-collapse:collapse; font-family:Arial, sans-serif;">
-                            <thead>
-                            <tr>
-                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Archivo</th>
-                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Contenido</th>
-                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Se usa en</th>
-                            </tr>
-                            </thead>
-                            <tbody>
-                            <tr>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>envios.csv</code></td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Envíos de una empresa de mensajería en 2025, con errores por limpiar</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Ejemplos, tema 2</td>
-                            </tr>
-                            <tr style="background:#f3f9ff;">
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>envios_limpios.csv</code></td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Los mismos envíos, ya corregidos</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Ejemplos, temas 4 y 5</td>
-                            </tr>
-                            <tr>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>tarifas.xlsx</code>, <code>clientes.json</code></td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Tarifas, metas y clientes de la misma empresa</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Ejemplos, temas 2 y 3</td>
-                            </tr>
-                            <tr style="background:#f3f9ff;">
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>mensajeria.db</code></td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Base de datos SQLite de la empresa</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Ejemplos, temas 3 y 4</td>
-                            </tr>
-                            <tr>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>titanic.csv</code></td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Pasajeros del Titanic</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Ejemplos, tema 4</td>
-                            </tr>
-                            <tr style="background:#f3f9ff;">
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>consumo_agua.csv</code>, <code>agua_limpia.csv</code></td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Lecturas de medidores de agua, originales y corregidas</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Ejercicios, temas 2 y 5</td>
-                            </tr>
-                            <tr>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>clinica.db</code>, <code>metas_clinica.csv</code></td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Citas de una clínica</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Ejercicios, temas 3, 4 y 5</td>
-                            </tr>
-                            <tr style="background:#f3f9ff;">
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>alquileres.csv</code></td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Apartamentos en alquiler</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Ejercicios, temas 4 y 5</td>
-                            </tr>
-                            <tr>
-                                <td style="padding:13px 12px;"><code>penguins.csv</code></td>
-                                <td style="padding:13px 12px;">Medidas de pingüinos de tres especies</td>
-                                <td style="padding:13px 12px;">Ejercicios, temas 4 y 5</td>
-                            </tr>
-                            </tbody>
-                            </table>
-                            </div>
-                            <p class="nota">
-                            <i class="fa-solid fa-triangle-exclamation" style="color: #c81f66;" aria-hidden="true"></i>
-                            Los archivos de la sesión son <strong>temporales</strong>: Colab los borra al desconectarse. El cuaderno sí queda en Drive. Cuando vuelva a abrirlo, ejecute de nuevo la celda de datos.</p>
-                            <p>Para usar archivos propios hay dos opciones:</p>
-                            <div style="overflow-x:auto; margin-top:14px; border:1px solid #9cc8ff; border-radius:14px; box-shadow:0 6px 20px rgba(0,110,174,.12);">
-                            <table style="width:100%; margin:0; border-collapse:collapse; font-family:Arial, sans-serif;">
-                            <thead>
-                            <tr>
-                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Opción</th>
-                                <th scope="col" style="padding:14px 12px; background:#1f6fa3; color:#fff; text-align:left;">Código</th>
-                            </tr>
-                            </thead>
-                            <tbody>
-                            <tr>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;">Subirlos desde la computadora, solo para esa sesión</td>
-                                <td style="padding:13px 12px; border-bottom:1px solid #dceeff;"><code>from google.colab import files</code> y luego <code>files.upload()</code></td>
-                            </tr>
-                            <tr style="background:#f3f9ff;">
-                                <td style="padding:13px 12px;">Leerlos desde Google Drive</td>
-                                <td style="padding:13px 12px;"><code>from google.colab import drive</code> y luego <code>drive.mount("/content/drive")</code></td>
-                            </tr>
-                            </tbody>
-                            </table>
-                            </div>
+                            Google actualiza las versiones de Colab cada cierto tiempo. Por eso un resultado puede verse un poco distinto al ejemplo de este material: por ejemplo, una columna de texto aparece como <code>object</code> en Pandas 2 y como <code>str</code> en Pandas 3.</p>
                             `,
                             nextButton: 'Siguiente: Buenas prácticas y problemas frecuentes'
                         },
@@ -645,8 +450,6 @@ files.download("salidas.zip")
                             <i class="fa-solid fa-triangle-exclamation" style="color: #c81f66;" aria-hidden="true"></i>
                             No suba a Colab datos personales ni información confidencial de una empresa sin autorización.</p>
                             `,
-                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Microcursos/SINT-665/imgs/buenasPracticas.png',
-                            imageAlt: '',
                             nextButton: 'Siguiente: Adicional: Jupyter en la computadora'
                         },
                         {
@@ -778,8 +581,6 @@ print(tardios)
 </pre>
                             <p>Si los valores no deben cambiar se usa una <strong>tupla</strong>, <code>(9.93, -84.08)</code>. Para obtener los valores sin repetir se usa un <strong>conjunto</strong>, <code>set(lista)</code>.</p>
                             `,
-                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Microcursos/SINT-665/imgs/estructurasDatos.png',
-                            imageAlt: '',
                             nextButton: 'Siguiente: Diccionarios'
                         },
                         {

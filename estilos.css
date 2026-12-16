@@ -10,6 +10,16 @@
 }
 
 .microsite-wrapper {
+    /* ----- Colores de los menús: se cambian solo aquí ----- */
+    --seleccionado: #c81f66;        /* texto, línea y viñeta de la opción abierta */
+    --menu-fondo: #eaeaea;          /* barra superior (temas) */
+    --menu-texto: #164a98;          /* texto y líneas divisorias */
+    --menu-hover: #d2d2d2;
+    --sub-fondo: #f5f8fc;           /* menú lateral (subtemas): gris original */
+    --sub-texto: #164a98;
+    --sub-hover: #e9edf3;
+    --sub-linea: #dce6f0;           /* líneas entre subtemas */
+
     font-family: 'Poppins', sans-serif;
     font-size: 16px;
     max-width: 1400px;
@@ -30,9 +40,8 @@
 /* ===== ENCABEZADO: menú principal + botones de acción ===== */
 .microsite-wrapper .microsite-header {
     display: flex;
-    align-items: flex-end;
-    background-color: #e8edf5;
-    border-bottom: 2px solid #dce6f0;
+    align-items: stretch;
+    background-color: var(--menu-fondo);
 }
 
 .microsite-wrapper .microsite-header nav {
@@ -45,51 +54,70 @@
     display: flex;
     align-items: center;
     gap: 8px;
-    padding: 8px 16px 8px 8px;
-    align-self: flex-start;
+    padding: 8px 16px;
+    align-self: center;
 }
 
 /* ===== MENÚ PRINCIPAL (horizontal) ===== */
 .microsite-wrapper .main-menu {
-    padding: 0 20px;
+    padding: 0;
     display: flex;
     flex-wrap: wrap;
-    gap: 4px 8px;
+    gap: 0;
+    height: 100%;
     list-style: none;
     margin: 0;
 }
 
 .microsite-wrapper .main-menu li {
+    display: flex;
+    flex: 1 1 110px;        /* todos los temas con un ancho parecido */
+    min-width: min-content;
+    position: relative;
     margin: 0;
     padding: 0;
 }
 
 .microsite-wrapper .main-menu button {
+    width: 100%;
     background: transparent;
     border: none;
+    border-top: 4px solid transparent;
     border-bottom: 4px solid transparent;
-    padding: 14px 18px;
+    padding: 12px 10px;
     font-family: 'Poppins', sans-serif;
-    font-weight: 600;
+    font-weight: 500;
     font-size: 0.95rem;
-    color: #3a4a6e;
+    line-height: 1.3;
+    text-align: center;
+    color: var(--menu-texto);
     cursor: pointer;
-    transition: all 0.2s ease;
-    white-space: nowrap;
+    transition: background-color 0.2s ease;
+    white-space: normal;    /* los nombres largos pasan a dos líneas */
+    text-wrap: balance;     /* y se reparten parejo */
 }
 
 .microsite-wrapper .main-menu button:hover {
-    color: #1a3d7a;
-    background-color: #c5d4e8;
-    border-radius: 8px 8px 0 0;
+    background-color: var(--menu-hover);
 }
 
 .microsite-wrapper .main-menu button.active {
-    color: #c81f66;
-    border-bottom-color: #c81f66;
     font-weight: 700;
-    background-color: #ffffff;
-    border-radius: 8px 8px 0 0;
+    color: var(--seleccionado);
+    background-color: transparent;
+    border-bottom-color: var(--seleccionado);
+}
+
+/* Línea divisoria entre temas */
+.microsite-wrapper .main-menu li::after {
+    content: "";
+    position: absolute;
+    top: 20%;
+    bottom: 20%;
+    right: 0;
+    width: 2px;
+    background: var(--menu-texto);
+    pointer-events: none;
 }
 
 /* ===== ÁREA DE CONTENIDO ===== */
@@ -159,9 +187,9 @@
 .microsite-wrapper .submenu-side {
     width: 280px;
     min-width: 200px;
-    background: #f5f8fc;
-    border-right: 1px solid #dce6f0;
-    padding: 20px 0;
+    background: var(--sub-fondo);
+    border-right: 1px solid var(--sub-linea);
+    padding: 0;
     flex-shrink: 0;
 }
 
@@ -175,6 +203,7 @@
 .microsite-wrapper .submenu-side li {
     margin: 0;
     padding: 0;
+    border-bottom: 1px solid var(--sub-linea);
 }
 
 .microsite-wrapper .submenu-side button {
@@ -183,27 +212,36 @@
     text-align: left;
     background: transparent;
     border: none;
-    border-left: 4px solid transparent;
-    padding: 12px 24px;
+    position: relative;
+    padding: 16px 20px 16px 42px;   /* a la izquierda queda el espacio de la viñeta */
+    line-height: 1.5;
     font-family: 'Poppins', sans-serif;
     font-weight: 500;
-    font-size: 1.05rem !important;
-    color: #333;
+    font-size: 1rem !important;
+    color: var(--sub-texto);
     cursor: pointer;
-    transition: all 0.15s;
+    transition: background-color 0.15s;
 }
 
 .microsite-wrapper .submenu-side button:hover {
-    background: #e9edf3;
-    color: #1a3d7a;
-    font-weight: 600;
+    background: var(--sub-hover);
 }
 
 .microsite-wrapper .submenu-side button.active {
-    background: #e9edf3;
-    border-left-color: #c81f66;
-    font-weight: 600;
-    color: #c81f66;
+    font-weight: 700;
+    color: var(--seleccionado);
+}
+
+/* Viñeta que marca el subtema abierto */
+.microsite-wrapper .submenu-side button.active::before {
+    content: "";
+    position: absolute;
+    left: 20px;
+    top: calc(16px + 0.75em - 5px);     /* alineada con la primera línea del texto */
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--seleccionado);
 }
 
 /* --- Panel de contenido (derecha) --- */
@@ -425,7 +463,7 @@
 
 .microsite-wrapper #appContainer:fullscreen .submenu-side button {
     font-size: 1.3rem !important;
-    padding: 15px 24px;
+    padding: 16px 20px 16px 42px;
 }
 
 .microsite-wrapper #appContainer:fullscreen .content-panel h2 {
@@ -528,6 +566,15 @@
     outline-offset: 2px;
 }
 
+/* Borde de foco hacia adentro, para que no se corte */
+.microsite-wrapper .main-menu button:focus-visible {
+    outline-offset: -3px;
+}
+
+.microsite-wrapper .submenu-side button:focus-visible {
+    outline-offset: -3px;
+}
+
 .microsite-wrapper .fullscreen-btn:hover,
 .microsite-wrapper .header-action-btn:hover {
     background: #fce8f0;
@@ -584,6 +631,19 @@
 
 /* ===== RESPONSIVE ===== */
 @media (max-width: 992px) {
+    /* El menú superior pasa a varias filas: sin líneas divisorias */
+    .microsite-wrapper .main-menu li {
+        flex: 0 1 auto;
+    }
+
+    .microsite-wrapper .main-menu li::after {
+        display: none;
+    }
+
+    .microsite-wrapper .header-actions {
+        align-self: flex-start;
+    }
+
     .microsite-wrapper .welcome-panel {
         flex-direction: column;
         aspect-ratio: auto;
@@ -595,8 +655,7 @@
     .microsite-wrapper .submenu-side {
         width: 100%;
         border-right: none;
-        border-bottom: 1px solid #dce6f0;
-        padding: 10px 0;
+        padding: 0;
         display: flex;
         flex-wrap: wrap;
         gap: 4px;
@@ -606,26 +665,29 @@
     .microsite-wrapper .submenu-side ol {
         display: flex;
         flex-wrap: wrap;
-        gap: 4px;
-        padding: 0 10px;
+        gap: 0;
+        width: 100%;
     }
 
     .microsite-wrapper .submenu-side li {
         flex: 1 1 auto;
+        max-width: 100%;
+        display: flex;          /* el botón ocupa todo el alto de su fila */
     }
 
     .microsite-wrapper .submenu-side button {
-        border-left: none;
-        border-bottom: 3px solid transparent;
-        padding: 10px 16px;
+        padding: 12px 16px;
         text-align: center;
         font-size: 0.85rem;
-        white-space: nowrap;
+        white-space: normal;    /* los subtemas largos no se cortan en el celular */
     }
 
-    .microsite-wrapper .submenu-side button.active {
-        border-left: none;
-        border-bottom-color: #164a98;
+    /* Con el texto centrado, la viñeta va junto a la primera palabra */
+    .microsite-wrapper .submenu-side button.active::before {
+        position: static;
+        display: inline-block;
+        margin-right: 10px;
+        vertical-align: 0.05em;
     }
 
     .microsite-wrapper .welcome-col-text h3 {
