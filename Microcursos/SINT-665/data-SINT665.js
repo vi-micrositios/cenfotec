@@ -1041,8 +1041,7 @@ Estándar: 2700
                     steps: [
                         {
                             title: 'Ejercicio 1.1. De preguntas generales a preguntas medibles',
-                            content: `<div style="border-left:6px solid #c81f66; padding:4px 0 4px 22px;">
-                            <p><strong>Objetivo.</strong> Aplicar las etapas del flujo de trabajo de la ciencia de datos a un caso.</p>
+                            content: `<p><strong>Objetivo.</strong> Aplicar las etapas del flujo de trabajo de la ciencia de datos a un caso.</p>
                             <p><strong>Contexto.</strong> Una cafetería de San Pedro quiere «vender más». Guarda de cada venta la fecha, la hora, el producto, la cantidad, el precio y la forma de pago.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
@@ -1051,10 +1050,6 @@ Estándar: 2700
                                 <li>Verificar con código que todas las columnas que se mencionan existan en los datos de la cafetería.</li>
                                 <li>Imprimir cada pregunta con su medida y su decisión.</li>
                             </ol>
-                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
-                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver pista</summary>
-                            <p>Guarde las columnas disponibles en un conjunto y use <code>set(columnas) &lt;= disponibles</code> para saber si todas existen. Las preguntas del resultado esperado son un ejemplo: las suyas deben ser distintas.</p>
-                            </details>
                             <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
                             <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver resultado esperado</summary>
                             <pre class="codigo" style="background:#f3f9ff; color:#1f2d3d; border:1px solid #9cc8ff; margin-top:6px;">
@@ -1072,14 +1067,42 @@ Estándar: 2700
   ¿Hay datos para responderla? Sí
 </pre>
                             </details>
-                            </div>
+                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
+                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver solución</summary>
+                            <p>Esta solución es un ejemplo: sus preguntas deben ser distintas.</p>
+                            <pre class="codigo">
+disponibles = {"fecha", "hora", "producto", "cantidad", "precio", "forma_pago"}
+
+preguntas = [
+    {"pregunta": "¿En qué horas se vende menos entre semana?",
+     "medida": "Ingreso promedio por hora",
+     "columnas": ["fecha", "hora", "cantidad", "precio"],
+     "decision": "En qué horario ofrecer una promoción"},
+    {"pregunta": "¿Qué productos generan el 80 % del ingreso del mes?",
+     "medida": "Porcentaje acumulado del ingreso",
+     "columnas": ["fecha", "producto", "cantidad", "precio"],
+     "decision": "Qué productos no deben faltar"},
+    {"pregunta": "¿La venta promedio es mayor con tarjeta que en efectivo?",
+     "medida": "Monto promedio por forma de pago",
+     "columnas": ["cantidad", "precio", "forma_pago"],
+     "decision": "Si conviene incentivar el pago con tarjeta"},
+]
+
+for p in preguntas:
+    # &lt;= entre conjuntos: ¿todas las columnas están disponibles?
+    valida = set(p["columnas"]) &lt;= disponibles
+    print(p["pregunta"])
+    print("  Medida:", p["medida"])
+    print("  Decisión:", p["decision"])
+    print("  ¿Hay datos para responderla?", "Sí" if valida else "No")
+</pre>
+                            </details>
                             `,
                             nextButton: 'Siguiente: Ejercicio 1.2'
                         },
                         {
                             title: 'Ejercicio 1.2. Inventario de una ferretería',
-                            content: `<div style="border-left:6px solid #c81f66; padding:4px 0 4px 22px;">
-                            <p><strong>Objetivo.</strong> Utilizar listas, diccionarios y funciones para procesar registros.</p>
+                            content: `<p><strong>Objetivo.</strong> Utilizar listas, diccionarios y funciones para procesar registros.</p>
                             <p><strong>Contexto.</strong> Una ferretería de Grecia exportó parte de su inventario, pero los precios llegaron como texto y hay existencias sin dato.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
@@ -1090,24 +1113,48 @@ Estándar: 2700
                                 <li>Imprimir los productos con 5 unidades o menos y el valor total del inventario.</li>
                             </ol>
                             <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
-                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver pista</summary>
-                            <p>En <code>limpiar_precio</code> quite el símbolo <code>₡</code> y los espacios con <code>replace()</code> antes de usar <code>int()</code>. Para el faltante sirve <code>e["existencias"] or 0</code>.</p>
-                            </details>
-                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
                             <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver resultado esperado</summary>
                             <pre class="codigo" style="background:#f3f9ff; color:#1f2d3d; border:1px solid #9cc8ff; margin-top:6px;">
 Por reponer: ['Taladro', 'Brocha', 'Sierra']
 Valor del inventario: 232200
 </pre>
                             </details>
-                            </div>
+                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
+                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver solución</summary>
+                            <pre class="codigo">
+inventario = [
+    {"producto": "Martillo", "precio": "₡4 500", "existencias": 12},
+    {"producto": "Taladro", "precio": "₡38 900", "existencias": 3},
+    {"producto": "Brocha", "precio": "₡1 250", "existencias": None},
+    {"producto": "Sierra", "precio": "₡12 300", "existencias": 5},
+]
+
+
+def limpiar_precio(texto):
+    """Convierte un texto como '₡4 500' en el entero 4500."""
+    return int(texto.replace("₡", "").replace(" ", ""))
+
+
+limpio = []
+for e in inventario:
+    precio = limpiar_precio(e["precio"])
+    existencias = e["existencias"] or 0      # None se convierte en 0
+    limpio.append({"producto": e["producto"], "precio": precio,
+                   "existencias": existencias, "valor": precio * existencias})
+
+por_reponer = [p["producto"] for p in limpio if p["existencias"] &lt;= 5]
+total = sum(p["valor"] for p in limpio)
+
+print("Por reponer:", por_reponer)
+print("Valor del inventario:", total)
+</pre>
+                            </details>
                             `,
                             nextButton: 'Siguiente: Ejercicio 1.3'
                         },
                         {
                             title: 'Ejercicio 1.3. Temperaturas de estaciones meteorológicas',
-                            content: `<div style="border-left:6px solid #c81f66; padding:4px 0 4px 22px;">
-                            <p><strong>Objetivo.</strong> Aplicar selección, máscaras y estadísticas por eje con NumPy.</p>
+                            content: `<p><strong>Objetivo.</strong> Aplicar selección, máscaras y estadísticas por eje con NumPy.</p>
                             <p><strong>Contexto.</strong> Cuatro estaciones registraron la temperatura máxima durante 30 días. Algunos sensores fallaron y dejaron días sin dato.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
@@ -1119,10 +1166,6 @@ Valor del inventario: 232200
                                 <li>Reemplazar cada faltante por la media de su estación y comprobar que ya no queden.</li>
                             </ol>
                             <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
-                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver pista</summary>
-                            <p>Las estaciones son filas, por eso se usa <code>axis=1</code>. Para reemplazar, <code>np.where(np.isnan(temp), medias, temp)</code> funciona si <code>medias</code> tiene forma (4, 1); se logra con <code>keepdims=True</code>.</p>
-                            </details>
-                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
                             <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver resultado esperado</summary>
                             <pre class="codigo" style="background:#f3f9ff; color:#1f2d3d; border:1px solid #9cc8ff; margin-top:6px;">
 Forma: (4, 30)
@@ -1133,14 +1176,35 @@ Días sobre 33 °C: [ 0  2  0 15]
 Faltantes al final: 0
 </pre>
                             </details>
-                            </div>
+                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
+                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver solución</summary>
+                            <pre class="codigo">
+import numpy as np
+
+rng = np.random.default_rng(10)
+temp = rng.normal([[24], [31], [19], [33]], 2, size=(4, 30)).round(1)
+temp[0, 5] = temp[2, 11] = temp[3, 20] = np.nan
+
+print("Forma:", temp.shape)
+print("Faltantes por estación:", np.isnan(temp).sum(axis=1))
+print("Media:", np.nanmean(temp, axis=1).round(2))
+print("Máximo:", np.nanmax(temp, axis=1))
+
+# Comparar con nan da False, así que los faltantes no se cuentan
+print("Días sobre 33 °C:", (temp &gt; 33).sum(axis=1))
+
+# keepdims conserva la forma (4, 1) para que se aplique a cada fila
+medias = np.nanmean(temp, axis=1, keepdims=True)
+completo = np.where(np.isnan(temp), medias, temp)
+print("Faltantes al final:", np.isnan(completo).sum())
+</pre>
+                            </details>
                             `,
                             nextButton: 'Siguiente: Ejercicio 1.4'
                         },
                         {
                             title: 'Ejercicio 1.4. Planilla con producto de matrices',
-                            content: `<div style="border-left:6px solid #c81f66; padding:4px 0 4px 22px;">
-                            <p><strong>Objetivo.</strong> Resolver un problema con operaciones vectorizadas y álgebra lineal.</p>
+                            content: `<p><strong>Objetivo.</strong> Resolver un problema con operaciones vectorizadas y álgebra lineal.</p>
                             <p><strong>Contexto.</strong> Un taller paga a 3 personas según las horas dedicadas a 3 tareas. Quiere probar dos tablas de tarifas antes de decidir cuál usar.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
@@ -1151,10 +1215,6 @@ Faltantes al final: 0
                                 <li>Indicar cuánto paga en total cada opción y cuál conviene a cada persona.</li>
                                 <li>Encontrar las tarifas de corte, costura y acabado con las que Ana ganaría ₡120 000, Luis ₡124 000 y Sofía ₡130 000.</li>
                             </ol>
-                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
-                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver pista</summary>
-                            <p>Horas es (3, 3) y tarifas es (3, 2): el producto <code>horas @ tarifas</code> da (3, 2). Para el último punto use <code>np.linalg.solve(horas, pagos)</code>. <code>argmax(axis=1)</code> da la posición del mayor de cada fila.</p>
-                            </details>
                             <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
                             <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver resultado esperado</summary>
                             <pre class="codigo" style="background:#f3f9ff; color:#1f2d3d; border:1px solid #9cc8ff; margin-top:6px;">
@@ -1169,14 +1229,35 @@ Tarifas necesarias: [2757. 3157. 3503.]
 Comprobación: [120000. 124000. 130000.]
 </pre>
                             </details>
-                            </div>
+                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
+                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver solución</summary>
+                            <pre class="codigo">
+import numpy as np
+
+personas = ["Ana", "Luis", "Sofía"]
+horas = np.array([[20, 15, 5], [10, 25, 5], [8, 12, 20]])
+tarifas = np.array([[2500, 2800], [3000, 2900], [3500, 3300]])
+
+pagos = horas @ tarifas                  # (3, 3) @ (3, 2) = (3, 2)
+print(pagos)
+print("Total por opción:", pagos.sum(axis=0))
+
+opciones = np.array(["A", "B"])
+for persona, mejor in zip(personas, opciones[pagos.argmax(axis=1)]):
+    print(persona, "gana más con la opción", mejor)
+
+deseados = np.array([120000, 124000, 130000])
+nuevas = np.linalg.solve(horas, deseados)
+print("Tarifas necesarias:", nuevas.round(0))
+print("Comprobación:", (horas @ nuevas).round(0))
+</pre>
+                            </details>
                             `,
                             nextButton: 'Siguiente: Ejercicio 1.5'
                         },
                         {
                             title: 'Ejercicio 1.5. Simular antes de decidir',
-                            content: `<div style="border-left:6px solid #c81f66; padding:4px 0 4px 22px;">
-                            <p><strong>Objetivo.</strong> Utilizar números aleatorios con semilla y percentiles para estimar un riesgo.</p>
+                            content: `<p><strong>Objetivo.</strong> Utilizar números aleatorios con semilla y percentiles para estimar un riesgo.</p>
                             <p><strong>Contexto.</strong> Un food truck vende en promedio 80 almuerzos por día, con una desviación de 15. Cada almuerzo cuesta ₡1800 prepararlo y se vende a ₡3500. Lo que sobra se pierde. ¿Cuántos conviene preparar?</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
@@ -1187,10 +1268,6 @@ Comprobación: [120000. 124000. 130000.]
                                 <li>Escribir en un comentario cuántos recomienda preparar y por qué.</li>
                             </ol>
                             <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
-                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver pista</summary>
-                            <p><code>np.minimum(demanda, preparados)</code> compara elemento por elemento. Ganancia = ventas × 3500 − preparados × 1800.</p>
-                            </details>
-                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
                             <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver resultado esperado</summary>
                             <pre class="codigo" style="background:#f3f9ff; color:#1f2d3d; border:1px solid #9cc8ff; margin-top:6px;">
 70: promedio 110,954  percentil 5 66,500
@@ -1199,7 +1276,30 @@ Comprobación: [120000. 124000. 130000.]
 100: promedio 97,175  percentil 5 12,500
 </pre>
                             </details>
-                            </div>
+                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
+                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver solución</summary>
+                            <pre class="codigo">
+import numpy as np
+
+rng = np.random.default_rng(665)
+demanda = np.clip(rng.normal(80, 15, 10_000).round(), 0, None)
+
+
+def ganancia(preparados):
+    """Ganancia de cada día simulado si se prepara esa cantidad."""
+    ventas = np.minimum(demanda, preparados)
+    return ventas * 3500 - preparados * 1800
+
+
+for cantidad in [70, 80, 90, 100]:
+    g = ganancia(cantidad)
+    print(f"{cantidad}: promedio {g.mean():,.0f}  percentil 5 {np.percentile(g, 5):,.0f}")
+
+# Recomendación: 80. Da el mayor promedio de las cuatro opciones. Preparar 70
+# reduce poco el promedio y protege más en un día malo, así que sería la
+# opción si se quiere evitar el riesgo.
+</pre>
+                            </details>
                             `,
                             nextButton: ''
                         }
@@ -2066,7 +2166,7 @@ print(limpio.shape)
 </pre>
                             <p class="nota">
                             <i class="fa-solid fa-triangle-exclamation" style="color: #c81f66;" aria-hidden="true"></i>
-                            Los temas 4 y 5 usan <code>envios_limpios.csv</code>. Como Colab borra los archivos al cerrar la sesión, <code>datos.zip</code> ya incluye una copia idéntica a la que se crea aquí.</p>
+                            Los temas 4 y 5 usan <code>envios_limpios.csv</code>. Como Colab borra los archivos al cerrar la sesión, los datos del curso ya incluyen una copia idéntica a la que se crea aquí.</p>
                             `,
                             nextButton: ''
                         }
@@ -2347,8 +2447,7 @@ Name: count, dtype: int64
                     steps: [
                         {
                             title: 'Ejercicio 2.1. Leer y diagnosticar un archivo',
-                            content: `<div style="border-left:6px solid #c81f66; padding:4px 0 4px 22px;">
-                            <p><strong>Objetivo.</strong> Importar un archivo con formato regional y diagnosticar su calidad.</p>
+                            content: `<p><strong>Objetivo.</strong> Importar un archivo con formato regional y diagnosticar su calidad.</p>
                             <p><strong>Contexto.</strong> Una municipalidad registró el consumo mensual de 500 medidores de agua durante un año.</p>
                             <p><strong>Datos.</strong> <code>consumo_agua.csv</code>: medidor, distrito, tipo, mes, consumo_m3.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
@@ -2360,10 +2459,6 @@ Name: count, dtype: int64
                                 <li>Imprimir las distintas formas en que está escrito <code>distrito</code>.</li>
                                 <li>Escribir en comentarios la lista de problemas que encontró.</li>
                             </ol>
-                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
-                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver pista</summary>
-                            <p>Necesita los parámetros <code>sep</code> y <code>decimal</code> de <code>read_csv()</code>. Si la tabla queda con una sola columna, el separador es incorrecto.</p>
-                            </details>
                             <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
                             <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver resultado esperado</summary>
                             <pre class="codigo" style="background:#f3f9ff; color:#1f2d3d; border:1px solid #9cc8ff; margin-top:6px;">
@@ -2389,14 +2484,33 @@ Faltantes: 185
 'Tirrases'
 </pre>
                             </details>
-                            </div>
+                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
+                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver solución</summary>
+                            <pre class="codigo">
+from pathlib import Path
+
+import pandas as pd
+
+DATOS = Path("datos")
+agua = pd.read_csv(DATOS / "consumo_agua.csv", sep=";", decimal=",")
+
+print("Tipo de consumo_m3:", agua["consumo_m3"].dtype)
+print("Filas:", len(agua))
+print("Duplicados:", agua.duplicated().sum())
+print("Faltantes:", agua["consumo_m3"].isna().sum())
+for nombre in sorted(agua["distrito"].unique()):
+    print(repr(nombre))          # repr muestra los espacios
+
+# Problemas: filas duplicadas, consumos faltantes y distritos escritos
+# en mayúscula o con un espacio al inicio.
+</pre>
+                            </details>
                             `,
                             nextButton: 'Siguiente: Ejercicio 2.2'
                         },
                         {
                             title: 'Ejercicio 2.2. Limpiar el consumo de agua',
-                            content: `<div style="border-left:6px solid #c81f66; padding:4px 0 4px 22px;">
-                            <p><strong>Objetivo.</strong> Corregir duplicados, textos, faltantes y valores atípicos, y justificar las decisiones.</p>
+                            content: `<p><strong>Objetivo.</strong> Corregir duplicados, textos, faltantes y valores atípicos, y justificar las decisiones.</p>
                             <p><strong>Contexto.</strong> Una municipalidad registró el consumo mensual de 500 medidores de agua durante un año. En el ejercicio anterior se encontraron sus problemas.</p>
                             <p><strong>Datos.</strong> <code>consumo_agua.csv</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
@@ -2409,10 +2523,6 @@ Faltantes: 185
                                 <li>Comprobar con <code>assert</code> que no queden faltantes y que haya 4 distritos.</li>
                                 <li>Guardar el resultado en <code>datos/agua_limpia.csv</code>.</li>
                             </ol>
-                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
-                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver pista</summary>
-                            <p><code>agua.groupby("medidor")["consumo_m3"].transform("median")</code> devuelve una columna del mismo largo que la tabla, con la mediana que corresponde a cada fila.</p>
-                            </details>
                             <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
                             <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver resultado esperado</summary>
                             <pre class="codigo" style="background:#f3f9ff; color:#1f2d3d; border:1px solid #9cc8ff; margin-top:6px;">
@@ -2427,14 +2537,47 @@ Sánchez       1068
 Name: count, dtype: int64
 </pre>
                             </details>
-                            </div>
+                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
+                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver solución</summary>
+                            <pre class="codigo">
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+DATOS = Path("datos")
+
+
+def limpiar_agua(ruta):
+    agua = pd.read_csv(ruta, sep=";", decimal=",").drop_duplicates()
+    agua["distrito"] = agua["distrito"].str.strip().str.title()
+
+    # transform repite la mediana del medidor en cada una de sus filas
+    mediana = agua.groupby("medidor")["consumo_m3"].transform("median")
+    print("Faltantes rellenados:", agua["consumo_m3"].isna().sum())
+    agua["consumo_m3"] = agua["consumo_m3"].fillna(mediana)
+
+    error = agua["consumo_m3"] &gt; 5 * mediana
+    print("Consumos corregidos:", error.sum())
+    agua.loc[error, "consumo_m3"] = agua["consumo_m3"] / 10
+    return agua
+
+
+agua = limpiar_agua(DATOS / "consumo_agua.csv")
+assert agua["consumo_m3"].isna().sum() == 0
+assert agua["distrito"].nunique() == 4
+
+agua.to_csv(DATOS / "agua_limpia.csv", index=False)
+print(agua.shape)
+print(agua["distrito"].value_counts())
+</pre>
+                            </details>
                             `,
                             nextButton: 'Siguiente: Ejercicio 2.3'
                         },
                         {
                             title: 'Ejercicio 2.3. Crear variables para la tarifa',
-                            content: `<div style="border-left:6px solid #c81f66; padding:4px 0 4px 22px;">
-                            <p><strong>Objetivo.</strong> Crear variables con condiciones e intervalos.</p>
+                            content: `<p><strong>Objetivo.</strong> Crear variables con condiciones e intervalos.</p>
                             <p><strong>Contexto.</strong> La municipalidad cobra según el tramo de consumo: ₡450 por m³ hasta 15 m³, ₡700 por m³ hasta 30 m³ y ₡1100 por m³ si el consumo es mayor. El precio del tramo se aplica a todo el consumo.</p>
                             <p><strong>Datos.</strong> <code>agua_limpia.csv</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
@@ -2446,10 +2589,6 @@ Name: count, dtype: int64
                                 <li>Crear la columna <code>trimestre</code> a partir del mes.</li>
                                 <li>Mostrar cuántos recibos hay en cada tramo y el cobro total por trimestre.</li>
                             </ol>
-                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
-                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver pista</summary>
-                            <p>Use <code>pd.cut()</code> con <code>bins=[-1, 15, 30, np.inf]</code>. Al convertir el tramo a precio con <code>map()</code>, agregue <code>.astype(float)</code>. El trimestre es <code>(mes - 1) // 3 + 1</code>.</p>
-                            </details>
                             <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
                             <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver resultado esperado</summary>
                             <pre class="codigo" style="background:#f3f9ff; color:#1f2d3d; border:1px solid #9cc8ff; margin-top:6px;">
@@ -2466,14 +2605,34 @@ trimestre
 Name: cobro, dtype: int64
 </pre>
                             </details>
-                            </div>
+                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
+                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver solución</summary>
+                            <pre class="codigo">
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+DATOS = Path("datos")
+agua = pd.read_csv(DATOS / "agua_limpia.csv")
+
+# El -1 permite incluir los consumos de 0 m³
+agua["tramo"] = pd.cut(agua["consumo_m3"], bins=[-1, 15, 30, np.inf],
+                       labels=["Bajo", "Medio", "Alto"])
+precio = agua["tramo"].map({"Bajo": 450, "Medio": 700, "Alto": 1100}).astype(float)
+agua["cobro"] = agua["consumo_m3"] * precio
+agua["trimestre"] = (agua["mes"] - 1) // 3 + 1
+
+print(agua["tramo"].value_counts(sort=False))
+print(agua.groupby("trimestre")["cobro"].sum().round(0).astype(int))
+</pre>
+                            </details>
                             `,
                             nextButton: 'Siguiente: Ejercicio 2.4'
                         },
                         {
                             title: 'Ejercicio 2.4. Resumir y comparar grupos',
-                            content: `<div style="border-left:6px solid #c81f66; padding:4px 0 4px 22px;">
-                            <p><strong>Objetivo.</strong> Utilizar medidas de tendencia central y de dispersión para comparar grupos.</p>
+                            content: `<p><strong>Objetivo.</strong> Utilizar medidas de tendencia central y de dispersión para comparar grupos.</p>
                             <p><strong>Contexto.</strong> El concejo municipal quiere saber dónde enfocar una campaña de ahorro de agua.</p>
                             <p><strong>Datos.</strong> <code>agua_limpia.csv</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
@@ -2485,10 +2644,6 @@ Name: cobro, dtype: int64
                                 <li>Calcular qué porcentaje del consumo total corresponde al 10 % de los medidores que más gastan.</li>
                                 <li>Escribir en comentarios una recomendación de dos oraciones.</li>
                             </ol>
-                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
-                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver pista</summary>
-                            <p>Para el último cálculo, sume el consumo por medidor, ordene de mayor a menor y tome los primeros 50 con <code>head(50)</code>.</p>
-                            </details>
                             <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
                             <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver resultado esperado</summary>
                             <pre class="codigo" style="background:#f3f9ff; color:#1f2d3d; border:1px solid #9cc8ff; margin-top:6px;">
@@ -2510,14 +2665,41 @@ Name: consumo_m3, dtype: float64
 El 10 % de los medidores consume el 31.4 % del agua
 </pre>
                             </details>
-                            </div>
+                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
+                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver solución</summary>
+                            <pre class="codigo">
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+DATOS = Path("datos")
+agua = pd.read_csv(DATOS / "agua_limpia.csv")
+
+resumen = agua.groupby("tipo")["consumo_m3"].agg(["count", "mean", "median", "std"])
+resumen["cv"] = resumen["std"] / resumen["mean"]
+print(resumen.round(2))
+
+print(pd.pivot_table(agua, values="consumo_m3", index="distrito",
+                     columns="tipo", aggfunc="median").round(1))
+
+print(agua.groupby("mes")["consumo_m3"].sum().nlargest(3).round(0))
+
+por_medidor = agua.groupby("medidor")["consumo_m3"].sum().sort_values(ascending=False)
+porcentaje = por_medidor.head(50).sum() / por_medidor.sum() * 100
+print(f"El 10 % de los medidores consume el {porcentaje:.1f} % del agua")
+
+# Recomendación: enfocar la campaña en los locales comerciales, que consumen
+# cerca de tres veces más que las viviendas. Conviene hacerla antes de
+# febrero, porque el consumo más alto ocurre de febrero a abril.
+</pre>
+                            </details>
                             `,
                             nextButton: 'Siguiente: Ejercicio 2.5'
                         },
                         {
                             title: 'Ejercicio 2.5. Combinar CSV, Excel y JSON',
-                            content: `<div style="border-left:6px solid #c81f66; padding:4px 0 4px 22px;">
-                            <p><strong>Objetivo.</strong> Integrar archivos de distintos formatos en un mismo análisis.</p>
+                            content: `<p><strong>Objetivo.</strong> Integrar archivos de distintos formatos en un mismo análisis.</p>
                             <p><strong>Contexto.</strong> La gerencia de la empresa de mensajería quiere saber qué centros cumplieron la meta de envíos de diciembre, y cómo prefieren comunicarse sus clientes.</p>
                             <p><strong>Datos.</strong> <code>envios_limpios.csv</code> (se crea en <em>Reunir la limpieza en una función</em>), <code>tarifas.xlsx</code> y <code>clientes.json</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
@@ -2529,10 +2711,6 @@ El 10 % de los medidores consume el 31.4 % del agua
                                 <li>Calcular el porcentaje de cumplimiento e indicar quién cumplió.</li>
                                 <li>Mostrar el porcentaje de clientes que prefiere cada canal según su tipo.</li>
                             </ol>
-                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
-                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver pista</summary>
-                            <p><code>groupby("centro").size().reset_index(name="envios")</code> deja el conteo como tabla. Luego use <code>merge(..., on="centro")</code>. Para el último punto, <code>pd.crosstab()</code> con <code>normalize="index"</code>.</p>
-                            </details>
                             <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
                             <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver resultado esperado</summary>
                             <pre class="codigo" style="background:#f3f9ff; color:#1f2d3d; border:1px solid #9cc8ff; margin-top:6px;">
@@ -2550,7 +2728,32 @@ Institución         32.3    32.3      35.5
 Persona             32.1    32.1      35.7
 </pre>
                             </details>
-                            </div>
+                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
+                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver solución</summary>
+                            <pre class="codigo">
+import json
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+DATOS = Path("datos")
+
+envios = pd.read_csv(DATOS / "envios_limpios.csv")
+metas = pd.read_excel(DATOS / "tarifas.xlsx", sheet_name="Metas")
+with open(DATOS / "clientes.json", encoding="utf-8") as archivo:
+    clientes = pd.json_normalize(json.load(archivo))
+
+diciembre = envios[envios["mes"] == 12].groupby("centro").size().reset_index(name="envios")
+tabla = diciembre.merge(metas[metas["mes"] == 12], on="centro")
+tabla["cumplimiento"] = (tabla["envios"] / tabla["meta_envios"] * 100).round(1)
+tabla["cumplio"] = np.where(tabla["cumplimiento"] &gt;= 100, "Sí", "No")
+print(tabla.drop(columns="mes").sort_values("cumplimiento", ascending=False))
+
+canal = pd.crosstab(clientes["tipo"], clientes["contacto.canal"], normalize="index")
+print((canal * 100).round(1))
+</pre>
+                            </details>
                             `,
                             nextButton: ''
                         }
@@ -3500,8 +3703,7 @@ with salida.connect() as con:
                     steps: [
                         {
                             title: 'Ejercicio 3.1. Conocer una base de datos nueva',
-                            content: `<div style="border-left:6px solid #c81f66; padding:4px 0 4px 22px;">
-                            <p><strong>Objetivo.</strong> Conectarse a una base SQL desde Python e identificar su estructura.</p>
+                            content: `<p><strong>Objetivo.</strong> Conectarse a una base SQL desde Python e identificar su estructura.</p>
                             <p><strong>Contexto.</strong> Una clínica guarda sus citas de 2025 en una base de datos. La administración quiere reducir las ausencias de pacientes.</p>
                             <p><strong>Datos.</strong> <code>clinica.db</code>: tablas medicos, pacientes y citas.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
@@ -3513,10 +3715,6 @@ with salida.connect() as con:
                                 <li>Escribir en comentarios cuál es la clave primaria y cuáles son las claves foráneas de <code>citas</code>.</li>
                             </ol>
                             <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
-                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver pista</summary>
-                            <p>La consulta <code>PRAGMA table_info(citas)</code> devuelve una fila por columna; el nombre está en la posición 1. El nombre de una tabla no se puede enviar como parámetro: aquí es seguro usar un f-string porque los nombres vienen de la misma base, no de un usuario.</p>
-                            </details>
-                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
                             <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver resultado esperado</summary>
                             <pre class="codigo" style="background:#f3f9ff; color:#1f2d3d; border:1px solid #9cc8ff; margin-top:6px;">
 medicos: 12 filas
@@ -3527,14 +3725,36 @@ citas: 4000 filas
    id_cita, id_paciente, id_medico, fecha, hora, dias_anticipacion, estado, monto
 </pre>
                             </details>
-                            </div>
+                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
+                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver solución</summary>
+                            <pre class="codigo">
+import sqlite3
+from contextlib import closing
+from pathlib import Path
+
+DATOS = Path("datos")
+
+with closing(sqlite3.connect(DATOS / "clinica.db")) as con:
+    tablas = [f[0] for f in con.execute(
+        "SELECT name FROM sqlite_master WHERE type = 'table'")]
+    for tabla in tablas:
+        # El f-string es seguro aquí: los nombres de las tablas vienen de la misma
+        # base, no de un usuario. Con datos de un usuario se usan parámetros.
+        filas = con.execute(f"SELECT COUNT(*) FROM {tabla}").fetchone()[0]
+        columnas = [c[1] for c in con.execute(f"PRAGMA table_info({tabla})")]
+        print(f"{tabla}: {filas} filas")
+        print("  ", ", ".join(columnas))
+
+# citas: la clave primaria es id_cita. Las claves foráneas son id_paciente
+# (tabla pacientes) e id_medico (tabla medicos).
+</pre>
+                            </details>
                             `,
                             nextButton: 'Siguiente: Ejercicio 3.2'
                         },
                         {
                             title: 'Ejercicio 3.2. Consultas para la administración',
-                            content: `<div style="border-left:6px solid #c81f66; padding:4px 0 4px 22px;">
-                            <p><strong>Objetivo.</strong> Extraer y resumir datos con SELECT, JOIN y GROUP BY.</p>
+                            content: `<p><strong>Objetivo.</strong> Extraer y resumir datos con SELECT, JOIN y GROUP BY.</p>
                             <p><strong>Contexto.</strong> Una clínica guarda sus citas de 2025 en una base de datos. La administración quiere reducir las ausencias de pacientes.</p>
                             <p><strong>Datos.</strong> <code>clinica.db</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
@@ -3545,10 +3765,6 @@ citas: 4000 filas
                                 <li>Consulta 2: los 3 médicos con más citas, con su especialidad.</li>
                                 <li>Consulta 3: cantidad de pacientes registrados que nunca han tenido una cita.</li>
                             </ol>
-                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
-                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver pista</summary>
-                            <p>Una las tablas con <code>JOIN medicos AS m ON m.id_medico = c.id_medico</code>. Para la consulta 3 use <code>LEFT JOIN</code> y <code>WHERE c.id_cita IS NULL</code>.</p>
-                            </details>
                             <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
                             <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver resultado esperado</summary>
                             <pre class="codigo" style="background:#f3f9ff; color:#1f2d3d; border:1px solid #9cc8ff; margin-top:6px;">
@@ -3569,14 +3785,50 @@ Pacientes sin citas
          2
 </pre>
                             </details>
-                            </div>
+                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
+                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver solución</summary>
+                            <pre class="codigo">
+from pathlib import Path
+
+import pandas as pd
+from sqlalchemy import create_engine, text
+
+DATOS = Path("datos")
+motor = create_engine(f"sqlite:///{DATOS / 'clinica.db'}")
+
+consultas = {
+    "Ingreso por especialidad": """
+        SELECT m.especialidad, COUNT(*) AS citas, SUM(c.monto) AS ingreso
+        FROM citas AS c
+        JOIN medicos AS m ON m.id_medico = c.id_medico
+        GROUP BY m.especialidad
+        ORDER BY ingreso DESC""",
+    "Médicos con más citas": """
+        SELECT m.medico, m.especialidad, COUNT(*) AS citas
+        FROM citas AS c
+        JOIN medicos AS m ON m.id_medico = c.id_medico
+        GROUP BY m.id_medico
+        ORDER BY citas DESC
+        LIMIT 3""",
+    "Pacientes sin citas": """
+        SELECT COUNT(*) AS pacientes
+        FROM pacientes AS p
+        LEFT JOIN citas AS c ON c.id_paciente = p.id_paciente
+        WHERE c.id_cita IS NULL""",
+}
+
+with motor.connect() as con:
+    for titulo, consulta in consultas.items():
+        print(titulo)
+        print(pd.read_sql(text(consulta), con).to_string(index=False))
+</pre>
+                            </details>
                             `,
                             nextButton: 'Siguiente: Ejercicio 3.3'
                         },
                         {
                             title: 'Ejercicio 3.3. Buscador de citas seguro',
-                            content: `<div style="border-left:6px solid #c81f66; padding:4px 0 4px 22px;">
-                            <p><strong>Objetivo.</strong> Utilizar parámetros para evitar la inyección SQL.</p>
+                            content: `<p><strong>Objetivo.</strong> Utilizar parámetros para evitar la inyección SQL.</p>
                             <p><strong>Contexto.</strong> Una clínica guarda sus citas de 2025 en una base de datos. La administración quiere reducir las ausencias de pacientes. La recepción necesita buscar citas por especialidad y hora.</p>
                             <p><strong>Datos.</strong> <code>clinica.db</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
@@ -3588,10 +3840,6 @@ Pacientes sin citas
                                 <li>Probarla con el texto <code>Cardiología' OR '1'='1</code> y explicar en un comentario por qué no devuelve toda la tabla.</li>
                             </ol>
                             <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
-                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver pista</summary>
-                            <p>En la consulta escriba <code>WHERE m.especialidad = :esp AND c.hora &gt;= :hora</code> y pase los valores en <code>params</code>.</p>
-                            </details>
-                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
                             <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver resultado esperado</summary>
                             <pre class="codigo" style="background:#f3f9ff; color:#1f2d3d; border:1px solid #9cc8ff; margin-top:6px;">
 Citas encontradas: 219
@@ -3602,14 +3850,47 @@ Citas encontradas: 219
 Con el texto malicioso: 0
 </pre>
                             </details>
-                            </div>
+                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
+                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver solución</summary>
+                            <pre class="codigo">
+from pathlib import Path
+
+import pandas as pd
+from sqlalchemy import create_engine, text
+
+DATOS = Path("datos")
+motor = create_engine(f"sqlite:///{DATOS / 'clinica.db'}")
+
+
+def buscar_citas(especialidad, hora_desde):
+    consulta = text("""
+        SELECT c.fecha, c.hora, m.medico, c.estado
+        FROM citas AS c
+        JOIN medicos AS m ON m.id_medico = c.id_medico
+        WHERE m.especialidad = :esp AND c.hora &gt;= :hora
+        ORDER BY c.id_cita
+    """)
+    with motor.connect() as con:
+        return pd.read_sql(consulta, con, params={"esp": especialidad, "hora": hora_desde})
+
+
+resultado = buscar_citas("Cardiología", 14)
+print("Citas encontradas:", len(resultado))
+print(resultado.head(3))
+
+ataque = buscar_citas("Cardiología' OR '1'='1", 14)
+print("Con el texto malicioso:", len(ataque))
+
+# El parámetro se trata como un texto completo, no como parte de la consulta:
+# se busca una especialidad que se llame exactamente así, y no existe.
+</pre>
+                            </details>
                             `,
                             nextButton: 'Siguiente: Ejercicio 3.4'
                         },
                         {
                             title: 'Ejercicio 3.4. ¿Qué se relaciona con las ausencias?',
-                            content: `<div style="border-left:6px solid #c81f66; padding:4px 0 4px 22px;">
-                            <p><strong>Objetivo.</strong> Limpiar y normalizar datos de SQL, y analizarlos con Pandas.</p>
+                            content: `<p><strong>Objetivo.</strong> Limpiar y normalizar datos de SQL, y analizarlos con Pandas.</p>
                             <p><strong>Contexto.</strong> Una clínica guarda sus citas de 2025 en una base de datos. La administración quiere reducir las ausencias de pacientes.</p>
                             <p><strong>Datos.</strong> <code>clinica.db</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
@@ -3622,10 +3903,6 @@ Con el texto malicioso: 0
                                 <li>Calcular el porcentaje de ausencias según los días de anticipación (0–7, 8–21, 22–35 y más de 35) y según el seguro.</li>
                                 <li>Escribir en un comentario una recomendación.</li>
                             </ol>
-                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
-                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver pista</summary>
-                            <p><code>pd.cut()</code> con <code>bins=[-1, 7, 21, 35, 100]</code> crea los rangos. El promedio de una columna de 1 y 0 es la proporción. Con <code>groupby()</code> sobre una categoría use <code>observed=True</code>.</p>
-                            </details>
                             <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
                             <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver resultado esperado</summary>
                             <pre class="codigo" style="background:#f3f9ff; color:#1f2d3d; border:1px solid #9cc8ff; margin-top:6px;">
@@ -3642,14 +3919,49 @@ Sí    20.9
 Name: ausente, dtype: float64
 </pre>
                             </details>
-                            </div>
+                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
+                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver solución</summary>
+                            <pre class="codigo">
+from pathlib import Path
+
+import pandas as pd
+from sqlalchemy import create_engine, text
+
+DATOS = Path("datos")
+motor = create_engine(f"sqlite:///{DATOS / 'clinica.db'}")
+
+consulta = text("""
+    SELECT c.*, m.especialidad, p.seguro, p.anio_nacimiento
+    FROM citas AS c
+    JOIN medicos   AS m ON m.id_medico = c.id_medico
+    JOIN pacientes AS p ON p.id_paciente = c.id_paciente
+""")
+with motor.connect() as con:
+    citas = pd.read_sql(consulta, con)
+
+citas["estado"] = citas["estado"].str.strip().str.capitalize()
+citas["fecha"] = pd.to_datetime(citas["fecha"], format="%d/%m/%Y")
+assert citas["estado"].nunique() == 3
+
+citas["ausente"] = (citas["estado"] == "Ausente").astype(int)
+print(f"Ausencias: {citas['ausente'].mean():.1%}")
+
+citas["anticipacion"] = pd.cut(citas["dias_anticipacion"], bins=[-1, 7, 21, 35, 100],
+                               labels=["0-7", "8-21", "22-35", "Más de 35"])
+print((citas.groupby("anticipacion", observed=True)["ausente"].mean() * 100).round(1))
+print((citas.groupby("seguro")["ausente"].mean() * 100).round(1))
+
+# Recomendación: enviar un recordatorio dos días antes a las citas que se
+# programaron con más de 21 días de anticipación, porque son las que
+# más se pierden.
+</pre>
+                            </details>
                             `,
                             nextButton: 'Siguiente: Ejercicio 3.5'
                         },
                         {
                             title: 'Ejercicio 3.5. Integrar SQL, CSV y guardar el resultado',
-                            content: `<div style="border-left:6px solid #c81f66; padding:4px 0 4px 22px;">
-                            <p><strong>Objetivo.</strong> Integrar datos de SQL con archivos y escribir el resultado en una base.</p>
+                            content: `<p><strong>Objetivo.</strong> Integrar datos de SQL con archivos y escribir el resultado en una base.</p>
                             <p><strong>Contexto.</strong> Una clínica guarda sus citas de 2025 en una base de datos. La administración quiere reducir las ausencias de pacientes. Las metas mensuales de citas atendidas están en un archivo CSV.</p>
                             <p><strong>Datos.</strong> <code>clinica.db</code> y <code>metas_clinica.csv</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
@@ -3662,10 +3974,6 @@ Name: ausente, dtype: float64
                                 <li>Leerla de nuevo desde la base para comprobar que se guardó.</li>
                             </ol>
                             <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
-                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver pista</summary>
-                            <p>En SQL, <code>WHERE UPPER(TRIM(c.estado)) = 'ATENDIDA'</code> reúne todas las variantes. El promedio mensual es el total entre 12.</p>
-                            </details>
-                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
                             <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver resultado esperado</summary>
                             <pre class="codigo" style="background:#f3f9ff; color:#1f2d3d; border:1px solid #9cc8ff; margin-top:6px;">
        especialidad  meta_citas_mes  atendidas  promedio_mes  cumplimiento
@@ -3676,7 +3984,39 @@ Name: ausente, dtype: float64
 4         Nutrición              30        216          18.0          60.0
 </pre>
                             </details>
-                            </div>
+                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
+                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver solución</summary>
+                            <pre class="codigo">
+from pathlib import Path
+
+import pandas as pd
+from sqlalchemy import create_engine, text
+
+DATOS = Path("datos")
+motor = create_engine(f"sqlite:///{DATOS / 'clinica.db'}")
+
+consulta = text("""
+    SELECT m.especialidad, COUNT(*) AS atendidas
+    FROM citas AS c
+    JOIN medicos AS m ON m.id_medico = c.id_medico
+    WHERE UPPER(TRIM(c.estado)) = 'ATENDIDA'
+    GROUP BY m.especialidad
+""")
+with motor.connect() as con:
+    atendidas = pd.read_sql(consulta, con)
+
+metas = pd.read_csv(DATOS / "metas_clinica.csv")
+tabla = metas.merge(atendidas, on="especialidad", how="left", validate="one_to_one")
+tabla["promedio_mes"] = (tabla["atendidas"] / 12).round(1)
+tabla["cumplimiento"] = (tabla["promedio_mes"] / tabla["meta_citas_mes"] * 100).round(1)
+
+salida = create_engine(f"sqlite:///{DATOS / 'resultados_clinica.db'}")
+tabla.to_sql("cumplimiento", salida, if_exists="replace", index=False)
+
+with salida.connect() as con:
+    print(pd.read_sql(text("SELECT * FROM cumplimiento ORDER BY cumplimiento DESC"), con))
+</pre>
+                            </details>
                             `,
                             nextButton: ''
                         }
@@ -4520,8 +4860,7 @@ print(cargado.predict(nuevos))
                     steps: [
                         {
                             title: 'Ejercicio 4.1. Iris: del análisis al modelo',
-                            content: `<div style="border-left:6px solid #c81f66; padding:4px 0 4px 22px;">
-                            <p><strong>Objetivo.</strong> Realizar un análisis exploratorio y entrenar un primer modelo de clasificación.</p>
+                            content: `<p><strong>Objetivo.</strong> Realizar un análisis exploratorio y entrenar un primer modelo de clasificación.</p>
                             <p><strong>Contexto.</strong> <strong>Iris</strong> es un conjunto clásico con medidas de 150 flores de tres especies. Viene incluido en scikit-learn.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
                             <ol>
@@ -4532,10 +4871,6 @@ print(cargado.predict(nuevos))
                                 <li>Entrenar un árbol de decisión con <code>max_depth=2</code> y mostrar sus reglas con <code>export_text</code>.</li>
                                 <li>Mostrar la exactitud y la matriz de confusión.</li>
                             </ol>
-                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
-                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver pista</summary>
-                            <p><code>iris.frame</code> es el DataFrame completo y la columna <code>target</code> indica la especie. Use <code>export_text(arbol, feature_names=iris.feature_names)</code>.</p>
-                            </details>
                             <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
                             <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver resultado esperado</summary>
                             <pre class="codigo" style="background:#f3f9ff; color:#1f2d3d; border:1px solid #9cc8ff; margin-top:6px;">
@@ -4558,14 +4893,36 @@ Exactitud: 0.889
  [ 0  2 13]]
 </pre>
                             </details>
-                            </div>
+                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
+                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver solución</summary>
+                            <pre class="codigo">
+from sklearn.datasets import load_iris
+from sklearn.metrics import confusion_matrix
+from sklearn.model_selection import train_test_split
+from sklearn.tree import DecisionTreeClassifier, export_text
+
+iris = load_iris(as_frame=True)
+datos = iris.frame
+datos["especie"] = datos["target"].map(dict(enumerate(iris.target_names)))
+print(datos.groupby("especie")[iris.feature_names].mean().T.round(2))
+
+# El largo del pétalo separa mejor: 1.46, 4.26 y 5.55 cm.
+
+X_train, X_test, y_train, y_test = train_test_split(
+    iris.data, iris.target, test_size=0.3, stratify=iris.target, random_state=42
+)
+arbol = DecisionTreeClassifier(max_depth=2, random_state=42).fit(X_train, y_train)
+print(export_text(arbol, feature_names=iris.feature_names))
+print("Exactitud:", round(arbol.score(X_test, y_test), 3))
+print(confusion_matrix(y_test, arbol.predict(X_test)))
+</pre>
+                            </details>
                             `,
                             nextButton: 'Siguiente: Ejercicio 4.2'
                         },
                         {
                             title: 'Ejercicio 4.2. Estimar el precio de un alquiler',
-                            content: `<div style="border-left:6px solid #c81f66; padding:4px 0 4px 22px;">
-                            <p><strong>Objetivo.</strong> Entrenar y evaluar un modelo de regresión con scikit-learn.</p>
+                            content: `<p><strong>Objetivo.</strong> Entrenar y evaluar un modelo de regresión con scikit-learn.</p>
                             <p><strong>Contexto.</strong> Una aplicación de vivienda para estudiantes quiere sugerir un precio justo a quien publica un apartamento.</p>
                             <p><strong>Datos.</strong> <code>alquileres.csv</code>: zona, area_m2, habitaciones, amueblado, parqueos, antiguedad, km_universidad, alquiler_miles.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
@@ -4577,10 +4934,6 @@ Exactitud: 0.889
                                 <li>Calcular MAE y R² en prueba, y comparar el MAE con el de predecir siempre el promedio.</li>
                                 <li>Estimar el precio de un apartamento de 60 m² en San Pedro, 2 habitaciones, sin amueblar, 1 parqueo, 10 años y a 1 km de la universidad.</li>
                             </ol>
-                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
-                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver pista</summary>
-                            <p>Para el caso nuevo, cree una fila con ceros en todas las columnas de <code>X</code> (<code>pd.DataFrame(0.0, index=[0], columns=X.columns)</code>) y cambie solo las que correspondan.</p>
-                            </details>
                             <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
                             <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver resultado esperado</summary>
                             <pre class="codigo" style="background:#f3f9ff; color:#1f2d3d; border:1px solid #9cc8ff; margin-top:6px;">
@@ -4601,14 +4954,43 @@ MAE de la referencia: 100.2
 Alquiler estimado (miles de colones): 427
 </pre>
                             </details>
-                            </div>
+                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
+                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver solución</summary>
+                            <pre class="codigo">
+from pathlib import Path
+
+import pandas as pd
+from sklearn.linear_model import LinearRegression
+from sklearn.metrics import mean_absolute_error
+from sklearn.model_selection import train_test_split
+
+DATOS = Path("datos")
+alquileres = pd.read_csv(DATOS / "alquileres.csv")
+
+y = alquileres["alquiler_miles"]
+X = pd.get_dummies(alquileres.drop(columns="alquiler_miles"),
+                   columns=["zona", "amueblado"], drop_first=True, dtype=int)
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
+
+modelo = LinearRegression().fit(X_train, y_train)
+print(pd.Series(modelo.coef_, index=X.columns).round(1))
+
+print("R²: ", round(modelo.score(X_test, y_test), 3))
+print("MAE:", round(mean_absolute_error(y_test, modelo.predict(X_test)), 1))
+print("MAE de la referencia:", round(mean_absolute_error(y_test, [y_train.mean()] * len(y_test)), 1))
+
+nuevo = pd.DataFrame(0.0, index=[0], columns=X.columns)
+nuevo[["area_m2", "habitaciones", "parqueos", "antiguedad", "km_universidad"]] = [60, 2, 1, 10, 1]
+nuevo["zona_San Pedro"] = 1
+print("Alquiler estimado (miles de colones):", round(modelo.predict(nuevo)[0]))
+</pre>
+                            </details>
                             `,
                             nextButton: 'Siguiente: Ejercicio 4.3'
                         },
                         {
                             title: 'Ejercicio 4.3. Clasificar pingüinos con un pipeline',
-                            content: `<div style="border-left:6px solid #c81f66; padding:4px 0 4px 22px;">
-                            <p><strong>Objetivo.</strong> Construir un pipeline con datos faltantes y comparar modelos con validación cruzada.</p>
+                            content: `<p><strong>Objetivo.</strong> Construir un pipeline con datos faltantes y comparar modelos con validación cruzada.</p>
                             <p><strong>Contexto.</strong> Un equipo de biología quiere identificar la especie de un pingüino a partir de sus medidas, sin intervención de especialistas.</p>
                             <p><strong>Datos.</strong> <code>penguins.csv</code>: species, island, bill_length_mm y bill_depth_mm (pico), flipper_length_mm (aleta), body_mass_g (masa), sex.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
@@ -4620,10 +5002,6 @@ Alquiler estimado (miles de colones): 427
                                 <li>Comparar la regresión logística y un bosque aleatorio con validación cruzada de 5 partes y la métrica <code>f1_macro</code>.</li>
                                 <li>Evaluar el mejor en el 20 % de prueba con <code>classification_report</code>.</li>
                             </ol>
-                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
-                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver pista</summary>
-                            <p><code>f1_macro</code> calcula el F1 de cada especie y los promedia. Use <code>stratify=y</code> al separar.</p>
-                            </details>
                             <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
                             <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver resultado esperado</summary>
                             <pre class="codigo" style="background:#f3f9ff; color:#1f2d3d; border:1px solid #9cc8ff; margin-top:6px;">
@@ -4649,14 +5027,60 @@ Mejor: LogisticRegression
 weighted avg       1.00      1.00      1.00        69
 </pre>
                             </details>
-                            </div>
+                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
+                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver solución</summary>
+                            <pre class="codigo">
+from pathlib import Path
+
+import pandas as pd
+from sklearn.compose import ColumnTransformer
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.impute import SimpleImputer
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import classification_report
+from sklearn.model_selection import cross_val_score, train_test_split
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import OneHotEncoder, StandardScaler
+
+DATOS = Path("datos")
+pinguinos = pd.read_csv(DATOS / "penguins.csv")
+print(pinguinos.isna().sum())
+
+# island no se usa: algunas especies viven en una sola isla. El modelo
+# aprendería el lugar y no las características del animal.
+numericas = ["bill_length_mm", "bill_depth_mm", "flipper_length_mm", "body_mass_g"]
+X = pinguinos[numericas + ["sex"]]
+y = pinguinos["species"]
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.2, stratify=y, random_state=42
+)
+
+preparacion = ColumnTransformer([
+    ("num", make_pipeline(SimpleImputer(strategy="median"), StandardScaler()), numericas),
+    ("cat", make_pipeline(SimpleImputer(strategy="most_frequent"), OneHotEncoder()), ["sex"])
+])
+modelos = {"Logística": LogisticRegression(max_iter=1000),
+           "Bosque": RandomForestClassifier(random_state=42)}
+
+mejor_puntaje = 0
+for nombre, modelo in modelos.items():
+    flujo = make_pipeline(preparacion, modelo)
+    puntajes = cross_val_score(flujo, X_train, y_train, cv=5, scoring="f1_macro")
+    print(f"{nombre}: {puntajes.mean():.3f} ± {puntajes.std():.3f}")
+    if puntajes.mean() &gt; mejor_puntaje:
+        mejor_puntaje, mejor = puntajes.mean(), flujo
+
+mejor.fit(X_train, y_train)
+print("Mejor:", mejor[-1].__class__.__name__)
+print(classification_report(y_test, mejor.predict(X_test)))
+</pre>
+                            </details>
                             `,
                             nextButton: 'Siguiente: Ejercicio 4.4'
                         },
                         {
                             title: 'Ejercicio 4.4. Predecir ausencias con datos de SQL',
-                            content: `<div style="border-left:6px solid #c81f66; padding:4px 0 4px 22px;">
-                            <p><strong>Objetivo.</strong> Integrar una consulta SQL con un modelo de clasificación y elegir un umbral según el costo del error.</p>
+                            content: `<p><strong>Objetivo.</strong> Integrar una consulta SQL con un modelo de clasificación y elegir un umbral según el costo del error.</p>
                             <p><strong>Contexto.</strong> La clínica del tema 3 quiere llamar a los pacientes con mayor riesgo de faltar a su cita. Una llamada cuesta poco; una cita perdida cuesta mucho.</p>
                             <p><strong>Datos.</strong> <code>clinica.db</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
@@ -4669,10 +5093,6 @@ weighted avg       1.00      1.00      1.00        69
                                 <li>Escribir en un comentario qué umbral recomienda y por qué.</li>
                             </ol>
                             <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
-                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver pista</summary>
-                            <p><code>predict_proba(X_test)[:, 1]</code> da la probabilidad de ausencia. La predicción con otro umbral es <code>(probabilidad &gt;= umbral).astype(int)</code>. No use <code>monto</code>: solo se cobra si la persona asistió.</p>
-                            </details>
-                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
                             <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver resultado esperado</summary>
                             <pre class="codigo" style="background:#f3f9ff; color:#1f2d3d; border:1px solid #9cc8ff; margin-top:6px;">
 Citas de prueba: 759  ausencias: 188
@@ -4681,14 +5101,60 @@ Umbral 0.3: exactitud 0.69  sensibilidad 0.55  llamadas 256
 Umbral 0.2: exactitud 0.57  sensibilidad 0.71  llamadas 403
 </pre>
                             </details>
-                            </div>
+                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
+                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver solución</summary>
+                            <pre class="codigo">
+import sqlite3
+from pathlib import Path
+
+import pandas as pd
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import accuracy_score, recall_score
+from sklearn.model_selection import train_test_split
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+
+DATOS = Path("datos")
+
+conexion = sqlite3.connect(DATOS / "clinica.db")
+citas = pd.read_sql("""
+    SELECT c.dias_anticipacion, c.hora, UPPER(TRIM(c.estado)) AS estado,
+           p.seguro, p.anio_nacimiento
+    FROM citas AS c JOIN pacientes AS p ON p.id_paciente = c.id_paciente
+""", conexion)
+conexion.close()
+
+citas = citas[citas["estado"] != "CANCELADA"]
+y = (citas["estado"] == "AUSENTE").astype(int)
+
+# No se usa el monto: solo se cobra si la persona asistió (fuga de información)
+X = pd.DataFrame({"dias_anticipacion": citas["dias_anticipacion"], "hora": citas["hora"],
+                  "sin_seguro": (citas["seguro"] == "No").astype(int),
+                  "edad": 2025 - citas["anio_nacimiento"]})
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.2, stratify=y, random_state=42
+)
+
+modelo = make_pipeline(StandardScaler(), LogisticRegression()).fit(X_train, y_train)
+probabilidad = modelo.predict_proba(X_test)[:, 1]
+
+print("Citas de prueba:", len(y_test), " ausencias:", y_test.sum())
+for umbral in [0.5, 0.3, 0.2]:
+    prediccion = (probabilidad &gt;= umbral).astype(int)
+    print(f"Umbral {umbral}: exactitud {accuracy_score(y_test, prediccion):.2f}  "
+          f"sensibilidad {recall_score(y_test, prediccion):.2f}  llamadas {prediccion.sum()}")
+
+# Recomendación: 0.3. Con 0.5 la exactitud es la más alta, pero se escapa la
+# gran mayoría de las ausencias. Como una llamada cuesta poco, conviene
+# aceptar llamadas de más para detectar muchas más ausencias.
+</pre>
+                            </details>
                             `,
                             nextButton: 'Siguiente: Ejercicio 4.5'
                         },
                         {
                             title: 'Ejercicio 4.5. Grupos sin etiquetas',
-                            content: `<div style="border-left:6px solid #c81f66; padding:4px 0 4px 22px;">
-                            <p><strong>Objetivo.</strong> Aplicar un modelo no supervisado y contrastarlo con la realidad.</p>
+                            content: `<p><strong>Objetivo.</strong> Aplicar un modelo no supervisado y contrastarlo con la realidad.</p>
                             <p><strong>Contexto.</strong> Suponga que nadie ha identificado todavía las especies de los pingüinos. ¿Los grupos naturales de los datos coinciden con ellas?</p>
                             <p><strong>Datos.</strong> <code>penguins.csv</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
@@ -4700,10 +5166,6 @@ Umbral 0.2: exactitud 0.57  sensibilidad 0.71  llamadas 403
                                 <li>Agrupar con k = 3 y cruzar los grupos con la especie real usando <code>crosstab</code>.</li>
                                 <li>Explicar en un comentario por qué la mejor silueta no está en k = 3.</li>
                             </ol>
-                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
-                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver pista</summary>
-                            <p>Guarde la especie antes de quitarla de los datos; el modelo no debe verla. Use <code>dropna(subset=medidas)</code>.</p>
-                            </details>
                             <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
                             <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver resultado esperado</summary>
                             <pre class="codigo" style="background:#f3f9ff; color:#1f2d3d; border:1px solid #9cc8ff; margin-top:6px;">
@@ -4719,7 +5181,33 @@ Chinstrap  63    0    5
 Gentoo      0  123    0
 </pre>
                             </details>
-                            </div>
+                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
+                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver solución</summary>
+                            <pre class="codigo">
+from pathlib import Path
+
+import pandas as pd
+from sklearn.cluster import KMeans
+from sklearn.metrics import silhouette_score
+from sklearn.preprocessing import StandardScaler
+
+DATOS = Path("datos")
+medidas = ["bill_length_mm", "bill_depth_mm", "flipper_length_mm", "body_mass_g"]
+pinguinos = pd.read_csv(DATOS / "penguins.csv").dropna(subset=medidas)
+escalados = StandardScaler().fit_transform(pinguinos[medidas])
+
+for k in range(2, 7):
+    grupos = KMeans(n_clusters=k, n_init=10, random_state=42).fit_predict(escalados)
+    print(k, round(silhouette_score(escalados, grupos), 3))
+
+pinguinos["grupo"] = KMeans(n_clusters=3, n_init=10, random_state=42).fit_predict(escalados)
+print(pd.crosstab(pinguinos["species"], pinguinos["grupo"]))
+
+# Con k = 2 la silueta es mayor porque Gentoo es muy distinta, mientras que
+# Adelie y Chinstrap se parecen entre sí. Aun así, con k = 3 cerca del
+# 92 % de los pingüinos queda en el grupo de su especie.
+</pre>
+                            </details>
                             `,
                             nextButton: ''
                         }
@@ -5562,8 +6050,7 @@ Reporte creado en salidas
                     steps: [
                         {
                             title: 'Ejercicio 5.1. Transformar y graficar el consumo de agua',
-                            content: `<div style="border-left:6px solid #c81f66; padding:4px 0 4px 22px;">
-                            <p><strong>Objetivo.</strong> Transformar datos entre formato largo y ancho, y mostrar su evolución con Matplotlib.</p>
+                            content: `<p><strong>Objetivo.</strong> Transformar datos entre formato largo y ancho, y mostrar su evolución con Matplotlib.</p>
                             <p><strong>Contexto.</strong> La municipalidad quiere publicar cómo cambió el consumo residencial de cada distrito durante el año.</p>
                             <p><strong>Datos.</strong> <code>agua_limpia.csv</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
@@ -5576,10 +6063,6 @@ Reporte creado en salidas
                                 <li>Guardar la figura en <code>salidas/agua.png</code>.</li>
                             </ol>
                             <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
-                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver pista</summary>
-                            <p>Recorra las columnas de la tabla ancha con un <code>for</code> y llame a <code>ax.plot()</code> en cada vuelta con <code>label=distrito</code>.</p>
-                            </details>
-                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
                             <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver resultado esperado</summary>
                             <pre class="codigo" style="background:#f3f9ff; color:#1f2d3d; border:1px solid #9cc8ff; margin-top:6px;">
 distrito  Curridabat  Granadilla  Sánchez  Tirrases
@@ -5591,14 +6074,43 @@ mes
 </pre>
                             <img src="https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Microcursos/SINT-665/imgs/ej_5_1.png" alt="" style="display:block; width:100%; max-width:720px; height:auto; margin-top:14px; border:1px solid #dceeff; border-radius:12px;">
                             </details>
-                            </div>
+                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
+                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver solución</summary>
+                            <pre class="codigo">
+from pathlib import Path
+
+import matplotlib.pyplot as plt
+import pandas as pd
+
+DATOS = Path("datos")
+SALIDAS = Path("salidas")
+SALIDAS.mkdir(exist_ok=True)
+
+agua = pd.read_csv(DATOS / "agua_limpia.csv")
+viviendas = agua[agua["tipo"] == "Residencial"]
+ancho = viviendas.pivot_table(values="consumo_m3", index="mes", columns="distrito")
+print(ancho.head(4).round(1))
+
+fig, ax = plt.subplots(figsize=(9, 4.5))
+for distrito in ancho.columns:
+    ax.plot(ancho.index, ancho[distrito], marker="o", label=distrito)
+ax.axvspan(1.5, 4.5, color="#ffc63e", alpha=0.2)      # resaltar febrero a abril
+ax.set_title("El consumo de agua aumenta de febrero a abril en todos los distritos")
+ax.set_xlabel("Mes")
+ax.set_ylabel("Consumo promedio por vivienda (m³)")
+ax.set_xticks(range(1, 13))
+ax.set_ylim(0)
+ax.legend(ncols=4, loc="lower center")
+fig.savefig(SALIDAS / "agua.png", dpi=150, bbox_inches="tight")
+plt.show()
+</pre>
+                            </details>
                             `,
                             nextButton: 'Siguiente: Ejercicio 5.2'
                         },
                         {
                             title: 'Ejercicio 5.2. Corregir un gráfico',
-                            content: `<div style="border-left:6px solid #c81f66; padding:4px 0 4px 22px;">
-                            <p><strong>Objetivo.</strong> Mejorar un gráfico que comunica mal, aplicando criterios de visualización.</p>
+                            content: `<p><strong>Objetivo.</strong> Mejorar un gráfico que comunica mal, aplicando criterios de visualización.</p>
                             <p><strong>Contexto.</strong> Un colega graficó el alquiler promedio por zona con este código: <code>medias = alquileres.groupby("zona")["alquiler_miles"].mean()</code>, <code>plt.bar(medias.index, medias.values, color=["red", "blue", "green", "yellow", "purple"])</code>, <code>plt.ylim(380, 600)</code>, <code>plt.title("Gráfico 1")</code>.</p>
                             <p><strong>Datos.</strong> <code>alquileres.csv</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
@@ -5609,22 +6121,49 @@ mes
                                 <li>Agregar el valor de cada barra.</li>
                             </ol>
                             <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
-                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver pista</summary>
-                            <p>Revise el inicio del eje, el orden, los colores, el título y las unidades.</p>
-                            </details>
-                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
                             <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver resultado esperado</summary>
 
                             <img src="https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Microcursos/SINT-665/imgs/ej_5_2.png" alt="" style="display:block; width:100%; max-width:720px; height:auto; margin-top:14px; border:1px solid #dceeff; border-radius:12px;">
                             </details>
-                            </div>
+                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
+                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver solución</summary>
+                            <pre class="codigo">
+from pathlib import Path
+
+import matplotlib.pyplot as plt
+import pandas as pd
+import seaborn as sns
+
+DATOS = Path("datos")
+SALIDAS = Path("salidas")
+SALIDAS.mkdir(exist_ok=True)
+
+alquileres = pd.read_csv(DATOS / "alquileres.csv")
+
+# Problemas: 1) el eje empieza en 380 y exagera las diferencias; 2) las barras
+# no están ordenadas; 3) los colores no significan nada; 4) el título no
+# informa; 5) el eje no tiene nombre ni unidades.
+
+medias = alquileres.groupby("zona")["alquiler_miles"].mean().sort_values()
+colores = ["#9aa5b1"] * (len(medias) - 1) + ["#c81f66"]
+
+fig, ax = plt.subplots(figsize=(8, 4))
+barras = ax.barh(medias.index, medias.values, color=colores)
+ax.bar_label(barras, fmt="₡%.0f mil", padding=4)
+ax.set_xlim(0, medias.max() * 1.15)
+diferencia = medias.iloc[-1] / medias.iloc[:-1].mean() - 1
+ax.set_title(f"Alquilar en {medias.index[-1]} cuesta {diferencia:.0%} más que en las otras zonas")
+ax.set_xlabel("Alquiler mensual promedio (miles de colones)")
+sns.despine()
+plt.show()
+</pre>
+                            </details>
                             `,
                             nextButton: 'Siguiente: Ejercicio 5.3'
                         },
                         {
                             title: 'Ejercicio 5.3. La correlación que cambia de signo',
-                            content: `<div style="border-left:6px solid #c81f66; padding:4px 0 4px 22px;">
-                            <p><strong>Objetivo.</strong> Detectar relaciones entre variables y analizarlas por grupo con Seaborn.</p>
+                            content: `<p><strong>Objetivo.</strong> Detectar relaciones entre variables y analizarlas por grupo con Seaborn.</p>
                             <p><strong>Contexto.</strong> Al estudiar pingüinos, alguien afirmó: «los que tienen el pico más largo lo tienen menos alto».</p>
                             <p><strong>Datos.</strong> <code>penguins.csv</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
@@ -5636,10 +6175,6 @@ mes
                                 <li>Explicar en un comentario por qué la afirmación es engañosa.</li>
                             </ol>
                             <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
-                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver pista</summary>
-                            <p>Para el gráfico de la derecha, recorra <code>pinguinos.groupby("species")</code> y llame a <code>sns.regplot(..., label=especie, ax=ax2)</code> en cada vuelta.</p>
-                            </details>
-                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
                             <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver resultado esperado</summary>
                             <pre class="codigo" style="background:#f3f9ff; color:#1f2d3d; border:1px solid #9cc8ff; margin-top:6px;">
 General: -0.24
@@ -5649,14 +6184,48 @@ Gentoo 0.64
 </pre>
                             <img src="https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Microcursos/SINT-665/imgs/ej_5_3.png" alt="" style="display:block; width:100%; max-width:720px; height:auto; margin-top:14px; border:1px solid #dceeff; border-radius:12px;">
                             </details>
-                            </div>
+                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
+                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver solución</summary>
+                            <pre class="codigo">
+from pathlib import Path
+
+import matplotlib.pyplot as plt
+import pandas as pd
+import seaborn as sns
+
+DATOS = Path("datos")
+SALIDAS = Path("salidas")
+SALIDAS.mkdir(exist_ok=True)
+
+pinguinos = pd.read_csv(DATOS / "penguins.csv").dropna(subset=["bill_length_mm"])
+largo, alto = "bill_length_mm", "bill_depth_mm"
+
+print("General:", round(pinguinos[largo].corr(pinguinos[alto]), 2))
+
+fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12, 4.5), sharey=True)
+sns.regplot(data=pinguinos, x=largo, y=alto, color="#7c7b75", scatter_kws={"s": 15}, ax=ax1)
+ax1.set(title="Todos juntos: la relación parece negativa", xlabel="Largo del pico (mm)", ylabel="Alto del pico (mm)")
+
+for (especie, grupo), color in zip(pinguinos.groupby("species"), ["#164a98", "#c81f66", "#00928d"]):
+    print(especie, round(grupo[largo].corr(grupo[alto]), 2))
+    sns.regplot(data=grupo, x=largo, y=alto, color=color, label=especie,
+                scatter_kws={"s": 15}, ax=ax2)
+ax2.set(title="Por especie: la relación es positiva", xlabel="Largo del pico (mm)", ylabel="")
+ax2.legend()
+fig.tight_layout()
+plt.show()
+
+# La afirmación es engañosa: Gentoo tiene el pico largo y bajo, y Adelie lo
+# tiene corto y alto. Al mezclarlas aparece una relación negativa que no
+# existe dentro de ninguna especie. Se conoce como paradoja de Simpson.
+</pre>
+                            </details>
                             `,
                             nextButton: 'Siguiente: Ejercicio 5.4'
                         },
                         {
                             title: 'Ejercicio 5.4. Patrones de ausencia en la clínica',
-                            content: `<div style="border-left:6px solid #c81f66; padding:4px 0 4px 22px;">
-                            <p><strong>Objetivo.</strong> Integrar SQL, transformación y mapas de calor para detectar patrones.</p>
+                            content: `<p><strong>Objetivo.</strong> Integrar SQL, transformación y mapas de calor para detectar patrones.</p>
                             <p><strong>Contexto.</strong> La clínica quiere saber en qué combinaciones de día y anticipación se pierden más citas, para decidir cuándo enviar recordatorios.</p>
                             <p><strong>Datos.</strong> <code>clinica.db</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
@@ -5668,10 +6237,6 @@ Gentoo 0.64
                                 <li>Crear una tabla con el porcentaje de ausencias por día y rango, y otra con la cantidad de citas.</li>
                                 <li>Mostrar el porcentaje en un mapa de calor.</li>
                             </ol>
-                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
-                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver pista</summary>
-                            <p><code>dt.dayofweek</code> da 0 para lunes. Cree una columna de categorías con orden usando <code>pd.Categorical(nombres, categories=dias, ordered=True)</code> para que los días no queden en orden alfabético.</p>
-                            </details>
                             <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
                             <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver resultado esperado</summary>
                             <pre class="codigo" style="background:#f3f9ff; color:#1f2d3d; border:1px solid #9cc8ff; margin-top:6px;">
@@ -5686,14 +6251,54 @@ Sábado         94   183    186    123
 </pre>
                             <img src="https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Microcursos/SINT-665/imgs/ej_5_4.png" alt="" style="display:block; width:100%; max-width:720px; height:auto; margin-top:14px; border:1px solid #dceeff; border-radius:12px;">
                             </details>
-                            </div>
+                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
+                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver solución</summary>
+                            <pre class="codigo">
+import sqlite3
+from pathlib import Path
+
+import matplotlib.pyplot as plt
+import pandas as pd
+import seaborn as sns
+
+DATOS = Path("datos")
+SALIDAS = Path("salidas")
+SALIDAS.mkdir(exist_ok=True)
+
+conexion = sqlite3.connect(DATOS / "clinica.db")
+citas = pd.read_sql("SELECT fecha, dias_anticipacion, estado FROM citas", conexion)
+conexion.close()
+
+citas["estado"] = citas["estado"].str.strip().str.capitalize()
+citas["fecha"] = pd.to_datetime(citas["fecha"], format="%d/%m/%Y")
+citas = citas[citas["estado"] != "Cancelada"].copy()
+citas["ausente"] = (citas["estado"] == "Ausente") * 100
+
+dias = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado"]
+nombres = citas["fecha"].dt.dayofweek.map(dict(enumerate(dias)))
+citas["dia"] = pd.Categorical(nombres, categories=dias, ordered=True)
+citas["anticipacion"] = pd.cut(citas["dias_anticipacion"], bins=[-1, 7, 21, 35, 45],
+                               labels=["0-7", "8-21", "22-35", "36-45"])
+
+porcentaje = citas.pivot_table(values="ausente", index="dia", columns="anticipacion", observed=True)
+cantidad = pd.crosstab(citas["dia"], citas["anticipacion"])
+print(cantidad)
+
+fig, ax = plt.subplots(figsize=(8, 4.5))
+sns.heatmap(porcentaje, annot=True, fmt=".0f", cmap="PuRd", linewidths=1,
+            cbar_kws={"label": "Ausencias (%)"}, ax=ax)
+ax.set(title="Las ausencias aumentan con los días de anticipación",
+       xlabel="Días entre la reserva y la cita", ylabel="")
+ax.tick_params(axis="y", rotation=0)
+plt.show()
+</pre>
+                            </details>
                             `,
                             nextButton: 'Siguiente: Ejercicio 5.5'
                         },
                         {
                             title: 'Ejercicio 5.5. Reporte integrador',
-                            content: `<div style="border-left:6px solid #c81f66; padding:4px 0 4px 22px;">
-                            <p><strong>Objetivo.</strong> Crear un reporte visual completo que comunique hallazgos y apoye una decisión.</p>
+                            content: `<p><strong>Objetivo.</strong> Crear un reporte visual completo que comunique hallazgos y apoye una decisión.</p>
                             <p><strong>Contexto.</strong> La dirección de la clínica pide una página con la situación de 2025 y una recomendación. Este ejercicio une los cinco temas del curso.</p>
                             <p><strong>Datos.</strong> <code>clinica.db</code>.</p>
                             <p style="margin-top:16px; font-weight:600; color:#164a98;">Qué debe hacer</p>
@@ -5702,13 +6307,8 @@ Sábado         94   183    186    123
                                 <li>Extraer de <code>clinica.db</code> las citas con su especialidad y limpiarlas.</li>
                                 <li>Calcular tres indicadores: citas atendidas, porcentaje de ausencias e ingreso perdido por ausencias. Use como precio la mediana del <code>monto</code> de las citas atendidas de cada especialidad.</li>
                                 <li>Crear un tablero de 2 × 2 con cuatro gráficos de al menos tres tipos distintos. El título de cada uno debe ser una pregunta.</li>
-                                <li>Crear un tablero de 2 × 2 con cuatro gráficos de al menos tres tipos distintos. El título de cada uno debe ser una pregunta.</li>
                                 <li>Generar <code>salidas/reporte_clinica.html</code> con los indicadores, el tablero, una tabla resumen y una recomendación.</li>
                             </ol>
-                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
-                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver pista</summary>
-                            <p>Divida el código en funciones: <code>cargar()</code>, <code>calcular_indicadores()</code>, <code>crear_tablero()</code> y <code>crear_reporte()</code>. Así puede probar cada parte por separado. El tablero del resultado es una opción: el suyo puede tener otros gráficos.</p>
-                            </details>
                             <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
                             <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver resultado esperado</summary>
                             <pre class="codigo" style="background:#f3f9ff; color:#1f2d3d; border:1px solid #9cc8ff; margin-top:6px;">
@@ -5718,7 +6318,104 @@ Ingreso perdido: ₡30.6 millones
 </pre>
                             <img src="https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Microcursos/SINT-665/imgs/ej_5_5.png" alt="" style="display:block; width:100%; max-width:720px; height:auto; margin-top:14px; border:1px solid #dceeff; border-radius:12px;">
                             </details>
-                            </div>
+                            <details style="margin-top:14px; border:1px solid #9cc8ff; border-radius:10px; padding:12px 16px; background:#ffffff;">
+                            <summary style="cursor:pointer; font-weight:600; color:#164a98;">Ver solución</summary>
+                            <p>Esta es una de varias soluciones posibles: su tablero puede tener otros gráficos.</p>
+                            <pre class="codigo">
+import sqlite3
+from pathlib import Path
+
+import matplotlib.pyplot as plt
+import pandas as pd
+import seaborn as sns
+
+DATOS = Path("datos")
+SALIDAS = Path("salidas")
+SALIDAS.mkdir(exist_ok=True)
+
+
+def cargar():
+    """Extrae las citas con su especialidad y normaliza los formatos."""
+    conexion = sqlite3.connect(DATOS / "clinica.db")
+    datos = pd.read_sql("""
+        SELECT c.fecha, c.dias_anticipacion, c.estado, c.monto, m.especialidad
+        FROM citas AS c JOIN medicos AS m ON m.id_medico = c.id_medico
+    """, conexion)
+    conexion.close()
+    datos["estado"] = datos["estado"].str.strip().str.capitalize()
+    datos["fecha"] = pd.to_datetime(datos["fecha"], format="%d/%m/%Y")
+    datos["mes"] = datos["fecha"].dt.month
+    datos["ausente"] = (datos["estado"] == "Ausente").astype(int)
+
+    # Precio de cada especialidad según lo cobrado en las citas atendidas
+    precios = datos[datos["estado"] == "Atendida"].groupby("especialidad")["monto"].median()
+    datos["perdido"] = datos["especialidad"].map(precios) * datos["ausente"]
+    return datos
+
+
+def calcular_indicadores(datos):
+    return {
+        "Citas atendidas": f"{(datos['estado'] == 'Atendida').sum()}",
+        "Ausencias": f"{datos['ausente'].mean():.1%}",
+        "Ingreso perdido": f"₡{datos['perdido'].sum() / 1e6:.1f} millones"
+    }
+
+
+def crear_tablero(datos):
+    sns.set_theme(style="whitegrid")
+    fig, ejes = plt.subplots(2, 2, figsize=(14, 9))
+
+    mensual = datos.groupby("mes")["ausente"].mean() * 100
+    ejes[0, 0].plot(mensual.index, mensual.values, marker="o", color="#164a98")
+    ejes[0, 0].set(title="¿Cambian las ausencias durante el año?", xlabel="Mes",
+                   ylabel="Ausencias (%)", ylim=(0, 40), xticks=range(1, 13))
+
+    perdido = datos.groupby("especialidad")["perdido"].sum().sort_values() / 1e6
+    barras = ejes[0, 1].barh(perdido.index, perdido.values, color="#c81f66")
+    ejes[0, 1].bar_label(barras, fmt="%.1f", padding=3)
+    ejes[0, 1].set(title="¿Dónde se pierde más ingreso?", xlabel="Millones de colones")
+
+    sns.boxplot(data=datos, x="estado", y="dias_anticipacion", color="#9cc8ff", ax=ejes[1, 0])
+    ejes[1, 0].set(title="¿Influye la anticipación?", xlabel="", ylabel="Días de anticipación")
+
+    cruce = pd.crosstab(datos["especialidad"], datos["estado"], normalize="index") * 100
+    sns.heatmap(cruce, annot=True, fmt=".0f", cmap="Blues", cbar=False, ax=ejes[1, 1])
+    ejes[1, 1].set(title="¿Cómo terminan las citas? (%)", xlabel="", ylabel="")
+
+    fig.suptitle("Clínica 2025: ¿cómo reducir las ausencias?", fontsize=18, fontweight="bold")
+    fig.tight_layout()
+    fig.savefig(SALIDAS / "tablero_clinica.png", dpi=150)
+
+
+def crear_reporte(datos, indicadores):
+    resumen = datos.groupby("especialidad").agg(
+        Citas=("estado", "count"), Ausencias=("ausente", "sum"), Perdido=("perdido", "sum"))
+    lista = "".join(f"&lt;li&gt;{n}: &lt;strong&gt;{v}&lt;/strong&gt;&lt;/li&gt;" for n, v in indicadores.items())
+    html = f"""&lt;!DOCTYPE html&gt;
+&lt;html lang="es"&gt;
+&lt;head&gt;&lt;meta charset="UTF-8"&gt;&lt;title&gt;Reporte de la clínica 2025&lt;/title&gt;&lt;/head&gt;
+&lt;body style="font-family: Arial, sans-serif; max-width: 960px; margin: 40px auto;"&gt;
+  &lt;h1&gt;Reporte de la clínica 2025&lt;/h1&gt;
+  &lt;ul&gt;{lista}&lt;/ul&gt;
+  &lt;img src="tablero_clinica.png" style="width: 100%"
+       alt="Las citas con ausencia se reservaron con más anticipación que las atendidas"&gt;
+  {resumen.to_html()}
+  &lt;h2&gt;Recomendación&lt;/h2&gt;
+  &lt;p&gt;Enviar un recordatorio a las citas reservadas con más de 21 días de anticipación.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;"""
+    (SALIDAS / "reporte_clinica.html").write_text(html, encoding="utf-8")
+
+
+citas = cargar()
+indicadores = calcular_indicadores(citas)
+for nombre, valor in indicadores.items():
+    print(f"{nombre}: {valor}")
+crear_tablero(citas)
+crear_reporte(citas, indicadores)
+plt.show()
+</pre>
+                            </details>
                             `,
                             nextButton: ''
                         }
