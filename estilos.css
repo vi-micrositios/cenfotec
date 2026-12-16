@@ -12,12 +12,12 @@
 .microsite-wrapper {
     /* ----- Colores de los menús: se cambian solo aquí ----- */
     --seleccionado: #c81f66;        /* texto, línea y viñeta de la opción abierta */
-    --menu-fondo: #eaeaea;          /* barra superior (temas) */
+    --menu-fondo: #eaeaea;          /* barra superior dentro de un tema (en la principal no lleva fondo) */
     --menu-texto: #164a98;          /* texto y líneas divisorias */
-    --menu-hover: #d2d2d2;
+    --menu-hover: #c5d4e8;          /* fondo con el mouse encima */
     --sub-fondo: #f5f8fc;           /* menú lateral (subtemas): gris original */
-    --sub-texto: #164a98;
-    --sub-hover: #e9edf3;
+    --sub-texto: #333333;           /* subtemas: color normal */
+    --sub-hover: #164a98;           /* subtemas: texto con el mouse encima (en negrita) */
     --sub-linea: #dce6f0;           /* líneas entre subtemas */
 
     font-family: 'Poppins', sans-serif;
@@ -41,6 +41,17 @@
 .microsite-wrapper .microsite-header {
     display: flex;
     align-items: stretch;
+}
+
+/* Micrositios sin .microsite-header: los botones van flotando arriba a la derecha,
+   así que el menú les deja libre ese espacio para que no tapen el texto */
+.microsite-wrapper .microsite-container > nav {
+    padding-right: 156px;
+}
+
+/* El fondo gris solo aparece al abrir un tema; en la principal la barra va sin color */
+.microsite-wrapper .microsite-container:has(.main-menu button.active) > nav,
+.microsite-wrapper .microsite-container:has(.main-menu button.active) > .microsite-header {
     background-color: var(--menu-fondo);
 }
 
@@ -86,7 +97,7 @@
     border-bottom: 4px solid transparent;
     padding: 12px 10px;
     font-family: 'Poppins', sans-serif;
-    font-weight: 500;
+    font-weight: 600;       /* la página carga Poppins 400, 600, 700 y 800 (no 500) */
     font-size: 0.95rem;
     line-height: 1.3;
     text-align: center;
@@ -216,20 +227,22 @@
     padding: 16px 20px 16px 42px;   /* a la izquierda queda el espacio de la viñeta */
     line-height: 1.5;
     font-family: 'Poppins', sans-serif;
-    font-weight: 500;
-    font-size: 1rem !important;
+    font-weight: 400;
+    font-size: 1.05rem !important;
     color: var(--sub-texto);
     cursor: pointer;
-    transition: background-color 0.15s;
+    transition: color 0.15s;
 }
 
 .microsite-wrapper .submenu-side button:hover {
-    background: var(--sub-hover);
+    color: var(--sub-hover);
+    -webkit-text-stroke: 0.6px currentColor;    /* negrita sin ensanchar el texto: el menú no salta */
 }
 
 .microsite-wrapper .submenu-side button.active {
     font-weight: 700;
     color: var(--seleccionado);
+    -webkit-text-stroke: 0;
 }
 
 /* Viñeta que marca el subtema abierto */
@@ -577,7 +590,7 @@
 
 .microsite-wrapper .fullscreen-btn:hover,
 .microsite-wrapper .header-action-btn:hover {
-    background: #fce8f0;
+    background: #fce8f0 !important;     /* el HTML trae el fondo en línea */
     transform: translateY(-1px);
     box-shadow: 0 4px 0 #c81f66;
 }

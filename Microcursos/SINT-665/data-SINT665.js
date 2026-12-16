@@ -2225,8 +2225,6 @@ Moda:    Estándar
                             <i class="fa-regular fa-lightbulb" style="color: #c81f66;" aria-hidden="true"></i>
                             Si la media es mayor que la mediana, como aquí, hay valores altos que la empujan hacia arriba: pocos envíos muy caros y muchos económicos. La mediana describe mejor el envío típico.</p>
                             `,
-                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Microcursos/SINT-665/imgs/estadisticaDescriptiva.png',
-                            imageAlt: '',
                             nextButton: 'Siguiente: Medidas de dispersión'
                         },
                         {
@@ -3500,8 +3498,6 @@ dtype: int64
                             </table>
                             </div>
                             `,
-                            image: 'https://raw.githubusercontent.com/vi-micrositios/cenfotec/main/Microcursos/SINT-665/imgs/revisarDatos.png',
-                            imageAlt: '',
                             nextButton: 'Siguiente: Normalizar formatos'
                         },
                         {
